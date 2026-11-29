@@ -1,0 +1,131 @@
+{
+  "status": "INCUMBENT PRICE EXCLUDED",
+  "source": 5971,
+  "exact_credit": "77258374763066687/10000000000000000000000",
+  "rows_tested": 960,
+  "profiles": [
+    {
+      "row": [
+        72,
+        498,
+        31,
+        1045
+      ],
+      "degrees": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        6,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        6,
+        3
+      ],
+      "signature": null,
+      "census": {
+        "base_orbits": 424,
+        "histogram": [
+          0,
+          0,
+          6,
+          3
+        ],
+        "raw_placement_bound": 15688,
+        "uncolored_placements": 7665,
+        "uncolored_orbits": 1165,
+        "status": "EXHAUSTIVE",
+        "placements": 10166,
+        "independence_feasible": 6709,
+        "signatures": 197
+      },
+      "survives": false,
+      "incomplete": false,
+      "prior_signature_count": 0,
+      "core_checks": [],
+      "surviving_signatures": 0
+    },
+    {
+      "row": [
+        72,
+        493,
+        26,
+        1045
+      ],
+      "degrees": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "histogram": [
+        0,
+        1,
+        1,
+        8
+      ],
+      "signature": null,
+      "census": {
+        "base_orbits": 424,
+        "histogram": [
+          0,
+          1,
+          1,
+          8
+        ],
+        "raw_placement_bound": 175536,
+        "mutual_tag_placements": 2572,
+        "status": "EXHAUSTIVE",
+        "placements": 50021,
+        "independence_feasible": 24355,
+        "signatures": 365
+      },
+      "survives": false,
+      "incomplete": false,
+      "prior_signature_count": 0,
+      "core_checks": [],
+      "surviving_signatures": 0
+    }
+  ],
+  "survivors": 0,
+  "search_nodes": 342255
+}

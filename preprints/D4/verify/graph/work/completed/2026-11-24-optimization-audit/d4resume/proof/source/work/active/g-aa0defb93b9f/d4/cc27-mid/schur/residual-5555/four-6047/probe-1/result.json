@@ -1,0 +1,316 @@
+{
+  "status": "INCUMBENT PRICE EXCLUDED",
+  "source": 5975,
+  "exact_credit": "19325176965500659/2500000000000000000000",
+  "rows_tested": 967,
+  "profiles": [
+    {
+      "row": [
+        69,
+        424,
+        31,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        5,
+        5,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "signature": [
+        6,
+        2,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spectrum": {
+        "status": "EXHAUSTIVE",
+        "orbits": 19,
+        "placements": 19,
+        "signatures": 14
+      },
+      "survives": false,
+      "incomplete": false,
+      "core_checks": [
+        {
+          "signature": [
+            6,
+            2,
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "crosses": 0,
+          "core_edges": 63,
+          "core_alpha": 3,
+          "core_triangle_allowance": 29,
+          "core_nodes": 18,
+          "survives": false,
+          "incomplete": false,
+          "core_allocations": 1,
+          "passing_allocations": 0,
+          "min_triangle_floor": 47,
+          "min_incident_triangle_sum": 103,
+          "first_core_witness": null,
+          "failures": {
+            "graph/complement triangle budget": 1
+          }
+        }
+      ],
+      "surviving_signatures": 0
+    },
+    {
+      "row": [
+        69,
+        424,
+        31,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "signature": [
+        6,
+        2,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spectrum": {
+        "status": "EXHAUSTIVE",
+        "orbits": 19,
+        "placements": 19,
+        "signatures": 14
+      },
+      "survives": false,
+      "incomplete": false,
+      "core_checks": [
+        {
+          "signature": [
+            6,
+            2,
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "crosses": 0,
+          "core_edges": 63,
+          "core_alpha": 3,
+          "core_triangle_allowance": 29,
+          "core_nodes": 18,
+          "survives": false,
+          "incomplete": false,
+          "core_allocations": 1,
+          "passing_allocations": 0,
+          "min_triangle_floor": 47,
+          "min_incident_triangle_sum": 103,
+          "first_core_witness": null,
+          "failures": {
+            "graph/complement triangle budget": 1
+          }
+        }
+      ],
+      "surviving_signatures": 0
+    },
+    {
+      "row": [
+        69,
+        422,
+        29,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "signature": null,
+      "spectrum": {
+        "orbits": 11,
+        "tag_masks": 41,
+        "placements": 149445,
+        "placement_budget": 250000,
+        "status": "EXHAUSTIVE",
+        "signatures": 311,
+        "independence_feasible": 141941
+      },
+      "survives": false,
+      "incomplete": false,
+      "core_checks": [],
+      "surviving_signatures": 0
+    },
+    {
+      "row": [
+        69,
+        409,
+        16,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "signature": [
+        3,
+        1,
+        [
+          0,
+          0
+        ]
+      ],
+      "spectrum": {
+        "status": "EXHAUSTIVE",
+        "orbits": 4,
+        "placements": 4,
+        "signatures": 4
+      },
+      "survives": false,
+      "incomplete": false,
+      "core_checks": [
+        {
+          "signature": [
+            3,
+            1,
+            [
+              0,
+              0
+            ]
+          ],
+          "crosses": 0,
+          "core_edges": 66,
+          "core_alpha": 4,
+          "core_triangle_allowance": 15,
+          "core_nodes": 21,
+          "survives": false,
+          "incomplete": false,
+          "core_allocations": 1,
+          "passing_allocations": 0,
+          "min_triangle_floor": 10,
+          "min_incident_triangle_sum": 52,
+          "first_core_witness": null,
+          "failures": {
+            "exact core vertex sums": 1
+          }
+        }
+      ],
+      "surviving_signatures": 0
+    }
+  ],
+  "survivors": 0,
+  "search_nodes": 345086
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "cert": "<repo>/work/d4/simplified-truncated-voronoi/package/data/order_stat/OS25_a14.json",
+  "D": 12,
+  "r": 4,
+  "dmax": "22403/10000",
+  "theta": "1",
+  "t": "875899737687/549755813888",
+  "bounds": [
+    {
+      "lo": "2",
+      "hi": "20161/10000",
+      "alpha": "1",
+      "m": "101585363/1000000000",
+      "intervals": 14,
+      "least_room": 1.0089934133179199e-07
+    },
+    {
+      "lo": "20161/10000",
+      "hi": "22403/10000",
+      "alpha": "1",
+      "m": "2300529/25000000",
+      "intervals": 407,
+      "least_room": 1.0019095027376686e-07
+    }
+  ],
+  "pair_check": {
+    "closed": 56415,
+    "grad_closed": 54378,
+    "dropped": 2253,
+    "arb_calls": 112037,
+    "worst_margin": -7.433614061759172e-10,
+    "seconds": 11.42
+  },
+  "total_seconds": 11.63
+}

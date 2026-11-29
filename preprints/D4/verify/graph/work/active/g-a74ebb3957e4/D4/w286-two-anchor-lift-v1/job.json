@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "owner": "p-818ccf6f55a9",
+  "goal": "g-a74ebb3957e4",
+  "fleet": "f-b29b10391140",
+  "wrapper_pid": 30129,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "/bin/zsh",
+    "-c",
+    "\"$1\" -B \"$2/w286_lift.py\" generate \"$3\" && \"$1\" -B \"$2/w286_lift.py\" verify \"$3\"",
+    "w286",
+    "python3",
+    "work/active/g-a74ebb3957e4/D4",
+    "work/active/g-a74ebb3957e4/D4/w286-two-anchor-lift-v1"
+  ],
+  "log": "<repo>/work/active/g-a74ebb3957e4/D4/w286-two-anchor-lift-v1/run.log",
+  "stop_file": "<repo>/work/active/g-a74ebb3957e4/D4/w286-two-anchor-lift-v1/STOP",
+  "max_bytes": 8388608,
+  "minimum_free_bytes": 2147483648,
+  "max_rss_bytes": 1073741824,
+  "peak_bytes": 27513,
+  "peak_rss_bytes": 124157952,
+  "min_free_bytes": 39731003392,
+  "child_pid": 30134,
+  "child_created": 1795719882.507609,
+  "reason": null,
+  "child_returncode": 0,
+  "elapsed_seconds": 9.711
+}

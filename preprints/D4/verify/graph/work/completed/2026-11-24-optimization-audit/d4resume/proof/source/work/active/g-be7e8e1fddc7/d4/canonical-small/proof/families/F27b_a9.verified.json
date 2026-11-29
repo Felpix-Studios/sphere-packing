@@ -1,0 +1,76 @@
+{
+ "status": "PASS",
+ "cert": "<repo>/work/active/g-be7e8e1fddc7/d4/canonical-small/source/data/families/F27b_a9_0.cert.json",
+ "cert_sha256": "df3ad5c9ad45334adb28ff8857d96ebcf93fcfb02e2d4152a2a30cd9371fcd76",
+ "M": 26,
+ "lo": [
+  "2.0",
+  "2.0161"
+ ],
+ "hi": [
+  "2.0161",
+  "2.3"
+ ],
+ "cls": [
+  0,
+  1
+ ],
+ "vectors": [
+  [
+   9,
+   17
+  ]
+ ],
+ "level": "58615494384812017591/18446744073709551616",
+ "level_float": 3.1775523176662537,
+ "at": [
+  9,
+  17
+ ],
+ "checks": {
+  "0,0": {
+   "boxes": 667,
+   "closed": 232,
+   "grad_closed": 155,
+   "dropped": 102,
+   "arb_calls": 323,
+   "worst_margin": -4.740957851995242e-09,
+   "seconds": 0.08
+  },
+  "0,1": {
+   "boxes": 11779,
+   "closed": 4310,
+   "grad_closed": 2576,
+   "dropped": 1580,
+   "arb_calls": 3737,
+   "worst_margin": -3.236922535565512e-11,
+   "seconds": 1.16
+  },
+  "1,1": {
+   "boxes": 3151,
+   "closed": 1073,
+   "grad_closed": 141,
+   "dropped": 503,
+   "arb_calls": 500,
+   "worst_margin": -8.090199305615942e-09,
+   "seconds": 0.26
+  },
+  "0,0,0": {
+   "boxes": 2801,
+   "seconds": 0.11
+  },
+  "0,0,1": {
+   "boxes": 6869,
+   "seconds": 0.18
+  },
+  "0,1,1": {
+   "boxes": 5921,
+   "seconds": 0.17
+  },
+  "1,1,1": {
+   "boxes": 1959,
+   "seconds": 0.09
+  }
+ },
+ "seconds": 2.1
+}

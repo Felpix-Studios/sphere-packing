@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "cert": "<repo>/work/d4/simplified-truncated-voronoi/package/data/families/F27b_a8_0.cert.json",
+  "M": 26,
+  "lo": [
+    "2.0",
+    "2.0161"
+  ],
+  "hi": [
+    "2.0161",
+    "2.3"
+  ],
+  "cls": [
+    0,
+    1
+  ],
+  "vectors": [
+    [
+      8,
+      18
+    ]
+  ],
+  "level": "58517941329865039831/18446744073709551616",
+  "level_float": 3.1722639559609482,
+  "at": [
+    8,
+    18
+  ],
+  "checks": {
+    "0,0": {
+      "boxes": 519,
+      "closed": 178,
+      "grad_closed": 100,
+      "dropped": 82,
+      "arb_calls": 247,
+      "worst_margin": -4.0521678026927965e-09,
+      "seconds": 0.07
+    },
+    "0,1": {
+      "boxes": 11497,
+      "closed": 4215,
+      "grad_closed": 2605,
+      "dropped": 1534,
+      "arb_calls": 3766,
+      "worst_margin": -1.4472664733311547e-10,
+      "seconds": 1.16
+    },
+    "1,1": {
+      "boxes": 3139,
+      "closed": 1068,
+      "grad_closed": 144,
+      "dropped": 502,
+      "arb_calls": 497,
+      "worst_margin": -5.347317314635669e-09,
+      "seconds": 0.26
+    },
+    "0,0,0": {
+      "boxes": 2401,
+      "seconds": 0.09
+    },
+    "0,0,1": {
+      "boxes": 4715,
+      "seconds": 0.13
+    },
+    "0,1,1": {
+      "boxes": 4953,
+      "seconds": 0.13
+    },
+    "1,1,1": {
+      "boxes": 2151,
+      "seconds": 0.08
+    }
+  },
+  "seconds": 2.0
+}

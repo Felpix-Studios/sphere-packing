@@ -1,0 +1,375 @@
+{
+  "status": "EXACT_W286_EMPTY_FREE_PART_EXCLUSIONS_AND_NONEMPTY_COVERS",
+  "context": [
+    61,
+    286,
+    13
+  ],
+  "table_digest": "80c7fb4c794e4bbd4aa325e3870cb8342e077a28d5422f81b9d8bbd182ec5df5",
+  "cover_source": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/t13_W287_freepart_cover.py",
+  "catalog_maps": 10089,
+  "profiles": [
+    {
+      "degrees": [
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "required_degree_six_leaves_when_U_empty": 20,
+      "available_degree_six_vertices": 15,
+      "empty_U_excluded": true,
+      "cover_counts": {
+        "assignments": 326,
+        "cases": 1,
+        "degree_rejected": 267,
+        "union_rejected": 58
+      },
+      "nonempty_cases": 0,
+      "first_nonempty_case": null,
+      "full_profile_excluded": true
+    },
+    {
+      "degrees": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4
+      ],
+      "required_degree_six_leaves_when_U_empty": 16,
+      "available_degree_six_vertices": 12,
+      "empty_U_excluded": true,
+      "cover_counts": {
+        "assignments": 19637,
+        "cases": 797,
+        "degree_rejected": 10240,
+        "union_rejected": 8600
+      },
+      "nonempty_cases": 796,
+      "first_nonempty_case": {
+        "u": 2,
+        "h": 20,
+        "catalog_graph": 1,
+        "ambient": [
+          5,
+          5
+        ],
+        "ext": [
+          4,
+          4
+        ],
+        "degrees_U": [
+          1,
+          1
+        ],
+        "independent": [
+          0,
+          1,
+          2
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              4
+            ]
+          ],
+          [
+            2,
+            [
+              4
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 52,
+        "H_incidence_budgets": [
+          4,
+          4
+        ]
+      },
+      "full_profile_excluded": false
+    },
+    {
+      "degrees": [
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4
+      ],
+      "required_degree_six_leaves_when_U_empty": 12,
+      "available_degree_six_vertices": 9,
+      "empty_U_excluded": true,
+      "cover_counts": {
+        "assignments": 95194,
+        "cases": 10734,
+        "degree_rejected": 15196,
+        "union_rejected": 69264
+      },
+      "nonempty_cases": 10733,
+      "first_nonempty_case": {
+        "u": 2,
+        "h": 20,
+        "catalog_graph": 1,
+        "ambient": [
+          5,
+          5
+        ],
+        "ext": [
+          4,
+          4
+        ],
+        "degrees_U": [
+          1,
+          1
+        ],
+        "independent": [
+          0,
+          1,
+          2
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              4
+            ]
+          ],
+          [
+            2,
+            [
+              4
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 52,
+        "H_incidence_budgets": [
+          4,
+          4
+        ]
+      },
+      "full_profile_excluded": false
+    },
+    {
+      "degrees": [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "required_degree_six_leaves_when_U_empty": 8,
+      "available_degree_six_vertices": 6,
+      "empty_U_excluded": true,
+      "cover_counts": {
+        "assignments": 48293,
+        "cases": 8891,
+        "degree_rejected": 4972,
+        "union_rejected": 34430
+      },
+      "nonempty_cases": 8890,
+      "first_nonempty_case": {
+        "u": 2,
+        "h": 20,
+        "catalog_graph": 1,
+        "ambient": [
+          5,
+          5
+        ],
+        "ext": [
+          4,
+          4
+        ],
+        "degrees_U": [
+          1,
+          1
+        ],
+        "independent": [
+          0,
+          1,
+          2
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              4
+            ]
+          ],
+          [
+            2,
+            [
+              4
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 52,
+        "H_incidence_budgets": [
+          4,
+          4
+        ]
+      },
+      "full_profile_excluded": false
+    }
+  ]
+}

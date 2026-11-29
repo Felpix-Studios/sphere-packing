@@ -1,0 +1,60 @@
+{
+  "status": "W286_TWO_ANCHOR_COMPLETE_COVER_PARTIAL_EXCLUSION",
+  "context": [
+    61,
+    286,
+    13
+  ],
+  "degrees": [
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "cover_sha256": "4d492b3ee25acfd39c7706cda5134f85dd85025b96311492878b07ed9f55932d",
+  "checkpoint_sha256": "3badfcbf05ed7a1f0e419b676c678ec032ba95fada0b03c96330979825df095b",
+  "representatives_by_result": {
+    "analytic_K2": 1,
+    "scalar": 413,
+    "analytic_star": 3,
+    "residual": 5,
+    "capacity_edgeflow": 4
+  },
+  "labeled_nonempty_by_result": {
+    "analytic_K2": 1,
+    "scalar": 772,
+    "analytic_star": 3,
+    "residual": 14,
+    "capacity_edgeflow": 5
+  },
+  "empty_excluded": 1,
+  "profile_closed": false,
+  "reused_duals": 2,
+  "residual_shapes": {
+    "4,4": 1,
+    "5,12": 2,
+    "5,9": 2
+  },
+  "residual_flow_outcomes": {
+    "no_negative_proposal": 1,
+    "rationalization_miss": 4
+  }
+}

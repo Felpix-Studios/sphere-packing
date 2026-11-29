@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "owner": "p-818ccf6f55a9",
+  "goal": "g-a74ebb3957e4",
+  "fleet": "f-b29b10391140",
+  "wrapper_pid": 31300,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "python3",
+    "-B",
+    "work/active/g-a74ebb3957e4/D4/w286_profiles.py",
+    "matching",
+    "work/active/g-a74ebb3957e4/D4/w286-matching-review-v1"
+  ],
+  "log": "<repo>/work/active/g-a74ebb3957e4/D4/w286-matching-review-v1/run.log",
+  "stop_file": "<repo>/work/active/g-a74ebb3957e4/D4/w286-matching-review-v1/STOP",
+  "max_bytes": 16777216,
+  "minimum_free_bytes": 2147483648,
+  "max_rss_bytes": 1073741824,
+  "peak_bytes": 601144,
+  "peak_rss_bytes": 476168192,
+  "min_free_bytes": 39735308288,
+  "child_pid": 31307,
+  "child_created": 1795720082.942675,
+  "reason": null,
+  "child_returncode": 0,
+  "elapsed_seconds": 42.871
+}

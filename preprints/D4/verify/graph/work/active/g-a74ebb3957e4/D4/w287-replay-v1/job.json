@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "owner": "p-818ccf6f55a9",
+  "goal": "g-a74ebb3957e4",
+  "fleet": "f-b29b10391140",
+  "wrapper_pid": 5254,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "python3",
+    "-B",
+    "<repo>/work/active/g-a74ebb3957e4/D4/replay_w287.py",
+    "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1"
+  ],
+  "log": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/run.log",
+  "stop_file": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/STOP",
+  "max_bytes": 939524096,
+  "minimum_free_bytes": 2147483648,
+  "max_rss_bytes": 1073741824,
+  "peak_bytes": 76685150,
+  "peak_rss_bytes": 525271040,
+  "min_free_bytes": 39222038528,
+  "child_pid": 5266,
+  "child_created": 1795717324.097277,
+  "reason": null,
+  "child_returncode": 0,
+  "elapsed_seconds": 915.473
+}

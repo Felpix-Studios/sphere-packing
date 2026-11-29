@@ -1,0 +1,33 @@
+{
+  "owner": "p-c1d6b7608148",
+  "goal": "g-aa0defb93b9f",
+  "fleet": "f-b0fcd67ce548",
+  "wrapper_pid": 64539,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "python3",
+    "-B",
+    "work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/incidence-6144/cohort-6170/price_cohort.py",
+    "--out",
+    "work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/incidence-6144/cohort-stage-1"
+  ],
+  "log": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/incidence-6144/cohort-stage-1/run.log",
+  "stop_file": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/incidence-6144/cohort-stage-1/STOP",
+  "max_bytes": 1073741824,
+  "file_cap_bytes": 16777216,
+  "minimum_free_bytes": 2147483648,
+  "max_rss_bytes": 1073741824,
+  "peak_bytes": 29869,
+  "peak_rss_bytes": 91160576,
+  "min_free_bytes": 40118734848,
+  "child_pid": 64542,
+  "child_created": 1795397928.914004,
+  "status": "PASS",
+  "reason": null,
+  "signal_errors": [],
+  "unresolved_pids": [],
+  "child_returncode": 0,
+  "elapsed_seconds": 46.964
+}

@@ -1,0 +1,33 @@
+{
+  "owner": "p-98389b91d347",
+  "goal": "g-aa0defb93b9f",
+  "fleet": "f-1a298d32a872",
+  "wrapper_pid": 41209,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "python3",
+    "-B",
+    "work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/four-6047/assemble_four.py",
+    "--out",
+    "work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/four-6047/stage-6051"
+  ],
+  "log": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/four-6047/stage-6051/run.log",
+  "stop_file": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/four-6047/stage-6051/STOP",
+  "max_bytes": 1073741824,
+  "file_cap_bytes": 16777216,
+  "minimum_free_bytes": 2147483648,
+  "max_rss_bytes": 1073741824,
+  "peak_bytes": 18113,
+  "peak_rss_bytes": 90669056,
+  "min_free_bytes": 45139099648,
+  "child_pid": 41211,
+  "child_created": 1795391722.10341,
+  "status": "PASS",
+  "reason": null,
+  "signal_errors": [],
+  "unresolved_pids": [],
+  "child_returncode": 0,
+  "elapsed_seconds": 26.232
+}

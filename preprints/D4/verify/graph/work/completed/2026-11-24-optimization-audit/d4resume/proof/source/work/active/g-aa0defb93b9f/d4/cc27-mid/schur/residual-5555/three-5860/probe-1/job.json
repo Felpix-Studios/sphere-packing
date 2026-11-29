@@ -1,0 +1,33 @@
+{
+  "owner": "p-567227f0bc57",
+  "goal": "g-aa0defb93b9f",
+  "fleet": "f-1a298d32a872",
+  "wrapper_pid": 19220,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "python3",
+    "-B",
+    "work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/three-5860/price_three.py",
+    "--out",
+    "work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/three-5860/probe-1"
+  ],
+  "log": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/three-5860/probe-1/run.log",
+  "stop_file": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/schur/residual-5555/three-5860/probe-1/STOP",
+  "max_bytes": 1073741824,
+  "file_cap_bytes": 16777216,
+  "minimum_free_bytes": 2147483648,
+  "max_rss_bytes": 1073741824,
+  "peak_bytes": 3421,
+  "peak_rss_bytes": 64258048,
+  "min_free_bytes": 40858062848,
+  "child_pid": 19276,
+  "child_created": 1795387458.590212,
+  "status": "PASS",
+  "reason": null,
+  "signal_errors": [],
+  "unresolved_pids": [],
+  "child_returncode": 0,
+  "elapsed_seconds": 3.65
+}

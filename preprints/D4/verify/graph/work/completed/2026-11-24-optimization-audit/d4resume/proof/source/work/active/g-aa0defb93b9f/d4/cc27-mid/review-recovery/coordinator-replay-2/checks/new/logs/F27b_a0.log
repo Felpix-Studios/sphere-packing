@@ -1,0 +1,8 @@
+$ python3 -u <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/verify/truncated_cell/verify_typed.py <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/data/families/F27b_a0_0.cert.json [[0,26]] <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/checks/new/families/F27b_a0.verified.json
+  W[0] = 1.152875534170 holds (1 intervals)
+  W[1] = 0.191182268009 holds (3 intervals)
+  pair (1, 1): beta = 1.0380397765e-02 holds (3163 boxes, 1073 closed, 136 by the linear minorant, 509 dropped, 500 Arb calls, 0.27 s)
+  triple (1, 1, 1): kappa = 5.8527985677e-04 holds (3069 boxes, 0.1 s)
+level over 1 count vectors: 3.118837322136 at (0, 26) (B = 3.118837322136, cap sum = 3.310551)
+PASS: U <= 3.118837322136 [0.4 s]
+exit 0

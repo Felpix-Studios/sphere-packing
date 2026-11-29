@@ -1,0 +1,916 @@
+{
+  "context": [
+    61,
+    286,
+    13
+  ],
+  "cover_sha256": "4d492b3ee25acfd39c7706cda5134f85dd85025b96311492878b07ed9f55932d",
+  "cases": [
+    {
+      "case": 6,
+      "case_sha256": "f4142b554a58920967c8d7274ddba782c68463ce459e4b063d19bf8d49165522",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "b8449cb179d38ee6bc72f0e5f228d3b7455b3992f59f2c061bd898c6f3b62223",
+          "width": 24,
+          "height": 70,
+          "nonzeros": 748,
+          "outcome": "no_negative_proposal"
+        },
+        {
+          "model": "capacity_edgeflow",
+          "matrix_sha256": "86f56c2ee7af6773584287a71a49cd94fc22925b9eac68d83efc2262275a3e03",
+          "width": 189,
+          "height": 554,
+          "nonzeros": 3090,
+          "outcome": "no_negative_proposal"
+        }
+      ],
+      "decision": "residual",
+      "labeled_assignments": 1,
+      "necessary_pattern": {
+        "u": 4,
+        "h": 18,
+        "catalog_graph": 4,
+        "ambient": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "ext": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "degrees_U": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "independent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          12
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              4
+            ]
+          ],
+          [
+            2,
+            [
+              4
+            ]
+          ],
+          [
+            3,
+            [
+              6,
+              7,
+              8
+            ]
+          ],
+          [
+            4,
+            [
+              4
+            ]
+          ],
+          [
+            6,
+            [
+              6,
+              7,
+              8
+            ]
+          ],
+          [
+            8,
+            [
+              4
+            ]
+          ],
+          [
+            9,
+            [
+              6,
+              7,
+              8
+            ]
+          ],
+          [
+            12,
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          4,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 43,
+        "H_incidence_budgets": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "case": 19,
+      "case_sha256": "c596703345e8b01073e489f3d63a96eb4ebfdb8669204128ff08dcd6304dc5f9",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "a08a62fca2f3ab1c1b696ba1ab52887a6914b8e191944c0c5b60079e9f57a7a2",
+          "width": 38,
+          "height": 103,
+          "nonzeros": 1569,
+          "outcome": "no_negative_proposal"
+        },
+        {
+          "model": "capacity_edgeflow",
+          "matrix_sha256": "03b607e30544846748cf6a954609a29a3693871445419b3ef8e45e234fe09152",
+          "width": 450,
+          "height": 1167,
+          "nonzeros": 7228,
+          "outcome": "rationalization_miss"
+        }
+      ],
+      "decision": "residual",
+      "labeled_assignments": 2,
+      "necessary_pattern": {
+        "u": 5,
+        "h": 17,
+        "catalog_graph": 9,
+        "ambient": [
+          5,
+          5,
+          5,
+          5,
+          4
+        ],
+        "ext": [
+          3,
+          4,
+          4,
+          3,
+          2
+        ],
+        "degrees_U": [
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "independent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          16,
+          18,
+          24
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              3
+            ]
+          ],
+          [
+            2,
+            [
+              4
+            ]
+          ],
+          [
+            3,
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          [
+            4,
+            [
+              4
+            ]
+          ],
+          [
+            5,
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          [
+            6,
+            [
+              5,
+              6,
+              7,
+              8
+            ]
+          ],
+          [
+            7,
+            [
+              9,
+              10,
+              11
+            ]
+          ],
+          [
+            8,
+            [
+              3
+            ]
+          ],
+          [
+            12,
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          [
+            16,
+            [
+              2
+            ]
+          ],
+          [
+            18,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            24,
+            [
+              5
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 41,
+        "H_incidence_budgets": [
+          4,
+          4,
+          4,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "case": 21,
+      "case_sha256": "565f11b86e14d97d60bc76bce4d88e44ed703fcefc83fc59e5de579df3134712",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "07416498a0f90b98d54c68804f32e3b01a70162874d8e9a318b0308420fcdae9",
+          "width": 40,
+          "height": 103,
+          "nonzeros": 1660,
+          "outcome": "no_negative_proposal"
+        },
+        {
+          "model": "capacity_edgeflow",
+          "matrix_sha256": "86692dfb19ea5a8d342b9a214fe105d2344cf6869bfeaad6e3e2735bf579d82a",
+          "width": 491,
+          "height": 1254,
+          "nonzeros": 7845,
+          "outcome": "rationalization_miss"
+        }
+      ],
+      "decision": "residual",
+      "labeled_assignments": 1,
+      "necessary_pattern": {
+        "u": 5,
+        "h": 17,
+        "catalog_graph": 9,
+        "ambient": [
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "ext": [
+          2,
+          4,
+          4,
+          3,
+          3
+        ],
+        "degrees_U": [
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "independent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          16,
+          18,
+          24
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              2
+            ]
+          ],
+          [
+            2,
+            [
+              4
+            ]
+          ],
+          [
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            4,
+            [
+              4
+            ]
+          ],
+          [
+            5,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            6,
+            [
+              5,
+              6,
+              7,
+              8
+            ]
+          ],
+          [
+            7,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            8,
+            [
+              3
+            ]
+          ],
+          [
+            12,
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          [
+            16,
+            [
+              3
+            ]
+          ],
+          [
+            18,
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          [
+            24,
+            [
+              5,
+              6
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 41,
+        "H_incidence_budgets": [
+          2,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "case": 24,
+      "case_sha256": "1d56eacb0eaeca719c37d8fb230cf4d9a353456b4648a02b1ee1c527b178bfc5",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "21611fa313484c4261db664903449dfba8fa15cc4da32a01ec5baf28c5d97823",
+          "width": 58,
+          "height": 92,
+          "nonzeros": 2046,
+          "outcome": "no_negative_proposal"
+        },
+        {
+          "model": "capacity_edgeflow",
+          "matrix_sha256": "1477ed4d363d5af3d217a89d1fb4410fc60d73b711a751f8160689f1d0bbe93a",
+          "width": 1047,
+          "height": 2386,
+          "nonzeros": 15054,
+          "outcome": "rationalization_miss"
+        }
+      ],
+      "decision": "residual",
+      "labeled_assignments": 5,
+      "necessary_pattern": {
+        "u": 5,
+        "h": 17,
+        "catalog_graph": 12,
+        "ambient": [
+          5,
+          5,
+          4,
+          5,
+          4
+        ],
+        "ext": [
+          3,
+          3,
+          2,
+          3,
+          2
+        ],
+        "degrees_U": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "independent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          12,
+          16,
+          17,
+          24
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              3
+            ]
+          ],
+          [
+            2,
+            [
+              3
+            ]
+          ],
+          [
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            4,
+            [
+              2
+            ]
+          ],
+          [
+            6,
+            [
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              3
+            ]
+          ],
+          [
+            12,
+            [
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              2
+            ]
+          ],
+          [
+            17,
+            [
+              5
+            ]
+          ],
+          [
+            24,
+            [
+              5
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 43,
+        "H_incidence_budgets": [
+          4,
+          4,
+          2,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "case": 29,
+      "case_sha256": "36d4f34492190e9979a008ca22cd49c46019324102acb16e14f856081316ab4e",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "50da83d19f960040d3e1f99823512299f0f1bb9eba145bd84e673fff35007da1",
+          "width": 47,
+          "height": 101,
+          "nonzeros": 1796,
+          "outcome": "no_negative_proposal"
+        },
+        {
+          "model": "capacity_edgeflow",
+          "matrix_sha256": "9242864ef804afa5356d4d8a24173b97bdba810afa6a5e4338936b0bfb10b3e4",
+          "width": 674,
+          "height": 1626,
+          "nonzeros": 10231,
+          "outcome": "rationalization_miss"
+        }
+      ],
+      "decision": "residual",
+      "labeled_assignments": 5,
+      "necessary_pattern": {
+        "u": 5,
+        "h": 17,
+        "catalog_graph": 12,
+        "ambient": [
+          5,
+          5,
+          5,
+          5,
+          4
+        ],
+        "ext": [
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        "degrees_U": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "independent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          12,
+          16,
+          17,
+          24
+        ],
+        "allowed_unions": [
+          [
+            1,
+            [
+              3
+            ]
+          ],
+          [
+            2,
+            [
+              3
+            ]
+          ],
+          [
+            3,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            4,
+            [
+              3
+            ]
+          ],
+          [
+            6,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            8,
+            [
+              3
+            ]
+          ],
+          [
+            12,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            16,
+            [
+              2
+            ]
+          ],
+          [
+            17,
+            [
+              5
+            ]
+          ],
+          [
+            24,
+            [
+              5
+            ]
+          ]
+        ],
+        "hdeg": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          4,
+          4
+        ],
+        "u_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "T": 13,
+        "alphaH": 5,
+        "eh": 42,
+        "H_incidence_budgets": [
+          4,
+          4,
+          4,
+          4,
+          2
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "cert": "<repo>/work/active/g-be7e8e1fddc7/d4/canonical-small/source/data/order_stat/CC27_mid.json",
+  "cert_sha256": "e2cc64c01ebe6390ace90d1f120a79c0312c89caeec7822c5fc44930b1a6a367",
+  "D": 12,
+  "r": 4,
+  "dmax": "12247449/5000000",
+  "theta": "1589/10000",
+  "t": "1209508348821/549755813888",
+  "bounds": [
+    {
+      "lo": "2",
+      "hi": "20161/10000",
+      "alpha": "theta",
+      "m": "-1373993/62500000",
+      "intervals": 35,
+      "least_room": 1.4626962147253178e-08
+    },
+    {
+      "lo": "20161/10000",
+      "hi": "22403/10000",
+      "alpha": "theta",
+      "m": "-5631841/250000000",
+      "intervals": 78,
+      "least_room": 2.225869120507573e-08
+    },
+    {
+      "lo": "23/10",
+      "hi": "12247449/5000000",
+      "alpha": "1",
+      "m": "-3109603/250000000",
+      "intervals": 25,
+      "least_room": 3.710925825762756e-08
+    }
+  ],
+  "pair_check": {
+    "closed": 289738,
+    "grad_closed": 151042,
+    "dropped": 63079,
+    "arb_calls": 282561,
+    "worst_margin": -4.1570710090400864e-12,
+    "seconds": 69.45
+  },
+  "total_seconds": 69.54
+}

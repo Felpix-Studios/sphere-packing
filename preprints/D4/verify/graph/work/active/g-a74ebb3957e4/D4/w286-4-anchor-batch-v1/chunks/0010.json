@@ -1,0 +1,6895 @@
+{
+  "cover_sha256": "871017f7c67ad0d0da7dc17d092bae4e33f6df86434f61fcaacb0b74815dac96",
+  "chunk": 10,
+  "first_offset": 1280,
+  "records": [
+    {
+      "case": 1898,
+      "case_sha256": "33d11a43cc756339ef6d491c03d064cd75236007b68cf4d03a2a27c40db54ad7",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "e4add07745d42b9dbb65410d22694ae5f0c289c27e16c165f80a5817befc6426",
+          "width": 174,
+          "height": 281,
+          "nonzeros": 18657,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          11
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          24,
+          11
+        ],
+        [
+          123,
+          27
+        ],
+        [
+          151,
+          27
+        ],
+        [
+          280,
+          1
+        ]
+      ],
+      "b_dot_dual": -125,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1899,
+      "case_sha256": "02b324c5375f1e3023b243e60f167e7959a2cf7f44db6697c358c56e8c9fba07",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "c0b0e6bb06ff6d88cc88fefc28d25a17406216003da991b84debd740d137cc92",
+          "width": 159,
+          "height": 286,
+          "nonzeros": 17132,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          123,
+          3
+        ],
+        [
+          151,
+          2
+        ]
+      ],
+      "b_dot_dual": -11,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1900,
+      "case_sha256": "115556892adc677f1653e59707a972b9ab11cb59b8d4e8a8360f8a8eefc9161e",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4654a9407c287dabf518377a8a6f2ef54b0a66128c571f0f01384ec5c002b18b",
+          "width": 161,
+          "height": 287,
+          "nonzeros": 17507,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          118,
+          1
+        ],
+        [
+          123,
+          3
+        ],
+        [
+          151,
+          2
+        ]
+      ],
+      "b_dot_dual": -13,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1901,
+      "case_sha256": "5c823e4357af04163faa86ad1a52341d584f04e452ab1f87c4b1f9b5fee7f52a",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2771a995c3ec3ac1a96aeb0a8ab84ad0643ec5860de66a176b6859d0eff0e0b1",
+          "width": 159,
+          "height": 287,
+          "nonzeros": 17302,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          68
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          24,
+          28
+        ],
+        [
+          98,
+          28
+        ],
+        [
+          106,
+          40
+        ],
+        [
+          107,
+          80
+        ],
+        [
+          123,
+          184
+        ],
+        [
+          151,
+          64
+        ],
+        [
+          277,
+          3
+        ],
+        [
+          286,
+          9
+        ]
+      ],
+      "b_dot_dual": -796,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1902,
+      "case_sha256": "579e2fae7b66178699c09f171f30255f6cecafd1bed5fc62fd136a09f786eee1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "3b443c2fd3e126957038469b689694902bd33016b64d0558bbbcd05f7ee50749",
+          "width": 156,
+          "height": 290,
+          "nonzeros": 17004,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          123,
+          4
+        ],
+        [
+          151,
+          4
+        ],
+        [
+          153,
+          2
+        ]
+      ],
+      "b_dot_dual": -16,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1903,
+      "case_sha256": "9d17c9f318d4410fc69560860be0fbc9bcc6c98db0d567aec096d4607e996664",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2ce7712ed363078e73f1288abc363934f280191f83515143eff677607479cb6f",
+          "width": 156,
+          "height": 287,
+          "nonzeros": 16867,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          115,
+          1
+        ],
+        [
+          123,
+          1
+        ],
+        [
+          151,
+          4
+        ],
+        [
+          153,
+          1
+        ],
+        [
+          167,
+          1
+        ]
+      ],
+      "b_dot_dual": -18,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1904,
+      "case_sha256": "36f6026879fef5d0e57ad9b705be4c534a96c615be5a78497e8bd1c016e18dd6",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "f1bb7b73def78038400d18bc2f3d683b9ecd42128ef710354f960be9fb4d9c61",
+          "width": 146,
+          "height": 292,
+          "nonzeros": 15931,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          3
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          115,
+          1
+        ],
+        [
+          123,
+          6
+        ],
+        [
+          151,
+          6
+        ]
+      ],
+      "b_dot_dual": -29,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1905,
+      "case_sha256": "b75cba6fd2c83962fe5669619729c441ff79112aa031cbba086704dbd92cc85f",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "56d83d544fba530371a6d51c3639b1945a7275cec91882ca60657d8865a40d86",
+          "width": 143,
+          "height": 292,
+          "nonzeros": 15573,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          3
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          118,
+          3
+        ],
+        [
+          123,
+          9
+        ],
+        [
+          151,
+          6
+        ]
+      ],
+      "b_dot_dual": -35,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1906,
+      "case_sha256": "1b63d744ee73f450ce5616bed4f209bfb55b7e4b3c22f0f714a6fd00b30e433c",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "e86ef4e8d1548f739a7e0ae67670a4f7abb9cc248267e0498c4846119742f3bc",
+          "width": 148,
+          "height": 292,
+          "nonzeros": 16211,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          192
+        ],
+        [
+          15,
+          60
+        ],
+        [
+          24,
+          36
+        ],
+        [
+          98,
+          36
+        ],
+        [
+          107,
+          392
+        ],
+        [
+          115,
+          36
+        ],
+        [
+          123,
+          168
+        ],
+        [
+          151,
+          204
+        ],
+        [
+          153,
+          120
+        ],
+        [
+          167,
+          36
+        ],
+        [
+          282,
+          1
+        ],
+        [
+          290,
+          3
+        ]
+      ],
+      "b_dot_dual": -1816,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1907,
+      "case_sha256": "2868e400c1ceffa6823dc7559b21fcf7d49146dc515168f86086f189593b6f78",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "b42802cf8283e5f00331692984b1a111ae058c4323f1f65f2995b08902196a86",
+          "width": 159,
+          "height": 288,
+          "nonzeros": 17302,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          1
+        ],
+        [
+          151,
+          2
+        ]
+      ],
+      "b_dot_dual": -11,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1908,
+      "case_sha256": "2731cdeb72b0f08386322b602ab41b45b4887cbe702376fc1752c3f600adbd30",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "8170d8a32a72a30a35e66e5e726eefeb3513240992c28ba968248a987a7f6890",
+          "width": 212,
+          "height": 419,
+          "nonzeros": 27215,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          125,
+          4
+        ],
+        [
+          153,
+          4
+        ],
+        [
+          155,
+          2
+        ]
+      ],
+      "b_dot_dual": -16,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1909,
+      "case_sha256": "a6b71f1c007dbfde757ed23c32589b3cc9ad36a9cea483791f10af03e7f5970a",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "1bad9d8998c588afb877a0d10609c7912a69d8472103afc7f97b93289fd36ecb",
+          "width": 212,
+          "height": 419,
+          "nonzeros": 27333,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          125,
+          4
+        ],
+        [
+          153,
+          4
+        ],
+        [
+          155,
+          2
+        ]
+      ],
+      "b_dot_dual": -18,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1910,
+      "case_sha256": "79a475aea216995d143f79099cfe38767fb9f2c50af3dc1eca4d62086b137583",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4511948c733c419619122d137c998729b3c5e57c47b314a9527190bda0404a9b",
+          "width": 196,
+          "height": 410,
+          "nonzeros": 24892,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          117,
+          1
+        ],
+        [
+          125,
+          6
+        ],
+        [
+          153,
+          6
+        ]
+      ],
+      "b_dot_dual": -29,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1911,
+      "case_sha256": "c1f14de930266f5e28437db482929e6897c795c28e5f5dc75551a1db7afe8fdc",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "a4049b7096eed09de80278e57cb38398b2783e63860d222e2f1dbd42d69d5b50",
+          "width": 198,
+          "height": 411,
+          "nonzeros": 25209,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          109,
+          3
+        ],
+        [
+          120,
+          3
+        ],
+        [
+          125,
+          6
+        ],
+        [
+          153,
+          6
+        ]
+      ],
+      "b_dot_dual": -35,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1912,
+      "case_sha256": "0f630d1c1f9f68f490a6784899efc9b926c2364b96a66603b68415c1e621ab3f",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "6da521379a6f2bb6ad7e5fb250357c9dfa8722378c63f9ad8f38c867a20cb053",
+          "width": 196,
+          "height": 409,
+          "nonzeros": 24881,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          192
+        ],
+        [
+          17,
+          60
+        ],
+        [
+          26,
+          36
+        ],
+        [
+          100,
+          36
+        ],
+        [
+          109,
+          192
+        ],
+        [
+          117,
+          36
+        ],
+        [
+          125,
+          368
+        ],
+        [
+          153,
+          204
+        ],
+        [
+          155,
+          120
+        ],
+        [
+          169,
+          36
+        ],
+        [
+          396,
+          1
+        ],
+        [
+          408,
+          3
+        ]
+      ],
+      "b_dot_dual": -1816,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1913,
+      "case_sha256": "50c8e3d97356810aac67c5da4b3d6af7d1f0efb8da2dd7fab44055a9b648a377",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "67a32177ca9ccc1fe65646c8cea04fad0b0710f32d6bf3363708159710514b36",
+          "width": 215,
+          "height": 418,
+          "nonzeros": 27632,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          125,
+          3
+        ],
+        [
+          153,
+          2
+        ]
+      ],
+      "b_dot_dual": -11,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1914,
+      "case_sha256": "177e7305346b949d53071a97070f2280bb383e7afb39f9ae4c9408492626553b",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "be6c5af29f4313aab76eee04bd30758fe4a3dcd7ebe52149b8c5a4e1781a0b10",
+          "width": 196,
+          "height": 411,
+          "nonzeros": 24925,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          117,
+          1
+        ],
+        [
+          125,
+          6
+        ],
+        [
+          153,
+          6
+        ]
+      ],
+      "b_dot_dual": -29,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1915,
+      "case_sha256": "615f206b3db09c87599eac8f11712b309c8c73259be91aa8ed8cdd4694bdf5f1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "6044eac72bf01d3f8305920a9d1ac76d9523d7b1584f98e908ec246e89c0f50e",
+          "width": 218,
+          "height": 461,
+          "nonzeros": 29359,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          109,
+          3
+        ],
+        [
+          117,
+          1
+        ],
+        [
+          125,
+          5
+        ],
+        [
+          153,
+          6
+        ]
+      ],
+      "b_dot_dual": -29,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1916,
+      "case_sha256": "84af2e642548f15128b515e6053becad4678828aa835252ee2a095e6e2285b59",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "d01af47622a1c1e1a24ae0169b22800bbf989ba51f261267bd40e5811413a051",
+          "width": 145,
+          "height": 294,
+          "nonzeros": 15434,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          3
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          116,
+          3
+        ],
+        [
+          121,
+          3
+        ],
+        [
+          149,
+          9
+        ]
+      ],
+      "b_dot_dual": -35,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1917,
+      "case_sha256": "a958cfcb2b6fb424dea33b704d0ebd5a5861d4eb70cf3cebf96198e9a5fb5bb1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "5ca3b9782b3b3cbae99994ff8a453f4693452c4adc0298c60c284c0ad775346d",
+          "width": 197,
+          "height": 410,
+          "nonzeros": 24222,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          118,
+          3
+        ],
+        [
+          123,
+          6
+        ],
+        [
+          151,
+          9
+        ]
+      ],
+      "b_dot_dual": -35,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1918,
+      "case_sha256": "2968c9c904c040fb4c62791fa1eda8cdd21c0d9188d7032611e42f14dc798150",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "d955475bcbb29e324d8d41455e1068a63f609631615b180774af5fe4c0f9a541",
+          "width": 211,
+          "height": 416,
+          "nonzeros": 26234,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          4
+        ],
+        [
+          151,
+          4
+        ]
+      ],
+      "b_dot_dual": -20,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1920,
+      "case_sha256": "ad63678fa58f4901701ef85c06a97a2eb5840c00f189e7c8db75b34f07a5ba61",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "bf0e6156af9a57dfa8b7960885a791119437ec9a3404403f2a2d54a4a51cf9c5",
+          "width": 197,
+          "height": 413,
+          "nonzeros": 24375,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          115,
+          1
+        ],
+        [
+          123,
+          6
+        ],
+        [
+          151,
+          6
+        ]
+      ],
+      "b_dot_dual": -29,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1921,
+      "case_sha256": "548ca0d4a098138621bf7a8f10942223189a92f9475e0657f5c0b0a746704a0d",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "620fc670431137d29daa2011264b1bb6e934741ffae0a969d9755591586f5475",
+          "width": 217,
+          "height": 463,
+          "nonzeros": 28451,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          115,
+          1
+        ],
+        [
+          123,
+          6
+        ],
+        [
+          151,
+          6
+        ]
+      ],
+      "b_dot_dual": -29,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1922,
+      "case_sha256": "fa6c91196235ab1b32aeceb3246c0028d23b3712ffd3533890a894eaeb5ae305",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "eaabc2ea023792657571df7f2fcc22a465d11a6054ac5571b1d0d5e58a97bd36",
+          "width": 140,
+          "height": 311,
+          "nonzeros": 16907,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          9
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          27,
+          5
+        ],
+        [
+          115,
+          5
+        ],
+        [
+          131,
+          5
+        ],
+        [
+          151,
+          5
+        ],
+        [
+          155,
+          5
+        ],
+        [
+          169,
+          5
+        ],
+        [
+          173,
+          5
+        ],
+        [
+          182,
+          10
+        ],
+        [
+          189,
+          15
+        ],
+        [
+          191,
+          15
+        ],
+        [
+          203,
+          3
+        ],
+        [
+          281,
+          3
+        ]
+      ],
+      "b_dot_dual": -151,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1925,
+      "case_sha256": "3268e19d2d74c1a2ed6124eaeba3a70fba69852f1984a55a3b233a0e0928fa31",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4ce59e1e643664c65a1ff3a70e29f5b109dda99c99ee06effb98ad40c6101b85",
+          "width": 135,
+          "height": 311,
+          "nonzeros": 16215,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          115,
+          5
+        ],
+        [
+          131,
+          5
+        ],
+        [
+          139,
+          5
+        ],
+        [
+          143,
+          5
+        ],
+        [
+          203,
+          1
+        ],
+        [
+          262,
+          1
+        ]
+      ],
+      "b_dot_dual": -47,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1927,
+      "case_sha256": "67223c03e0201b037edd5f20ac10636bcc4ae127b752d379cf0dae63b6b1c7db",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "166c05dee59c08cee16b90b73664e59cb05eec2b8c2d41c99b9f3068830f582c",
+          "width": 138,
+          "height": 311,
+          "nonzeros": 16612,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          139,
+          5
+        ],
+        [
+          143,
+          5
+        ],
+        [
+          189,
+          5
+        ],
+        [
+          191,
+          5
+        ],
+        [
+          203,
+          1
+        ],
+        [
+          262,
+          1
+        ]
+      ],
+      "b_dot_dual": -47,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1937,
+      "case_sha256": "b22c6fa57c1fe9a1f926892204b69315d2f2df3c6ed3e07f1d283f1a0a23bdfa",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "204e1a5fecb8e2556d0149366da05e93e87e0b97214817083cf415ec34928e97",
+          "width": 184,
+          "height": 408,
+          "nonzeros": 25446,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          33,
+          5
+        ],
+        [
+          171,
+          5
+        ],
+        [
+          175,
+          5
+        ],
+        [
+          191,
+          5
+        ],
+        [
+          193,
+          5
+        ],
+        [
+          210,
+          1
+        ],
+        [
+          333,
+          1
+        ]
+      ],
+      "b_dot_dual": -47,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1943,
+      "case_sha256": "b28e1dcaf0ec9e3b70d0c15b5bdadf129276bacf22f27ab5876b4c4c82de5ae2",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "1b5bcfc1d44e14acf69791103b31de32004cb3535c42fcbd9a07a13ad5a802b8",
+          "width": 199,
+          "height": 453,
+          "nonzeros": 28946,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          6
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          89,
+          10
+        ],
+        [
+          117,
+          5
+        ],
+        [
+          119,
+          10
+        ],
+        [
+          133,
+          5
+        ],
+        [
+          191,
+          5
+        ],
+        [
+          193,
+          5
+        ],
+        [
+          215,
+          2
+        ],
+        [
+          344,
+          2
+        ]
+      ],
+      "b_dot_dual": -84,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1944,
+      "case_sha256": "c5cffa3200325e23432d698050b62242a18d08cc4c0ad7ad7060d785cc226079",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "67bf6235f100405fe2bc327ff8e3bc86863f08456e71966881c53396ea5bd3e2",
+          "width": 164,
+          "height": 289,
+          "nonzeros": 18462,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          32
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          33,
+          15
+        ],
+        [
+          110,
+          28
+        ],
+        [
+          126,
+          36
+        ],
+        [
+          134,
+          18
+        ],
+        [
+          146,
+          12
+        ],
+        [
+          154,
+          2
+        ],
+        [
+          164,
+          12
+        ],
+        [
+          171,
+          2
+        ],
+        [
+          176,
+          52
+        ]
+      ],
+      "b_dot_dual": -256,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1946,
+      "case_sha256": "bcc3d84efec53f55c527df8d3862c2f9b049103558f762fceb6a8b1f3b3da7da",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2b3a842707083c1c09f7c493c731d1732a2b942710c3fdcb0d49b732d70e0fa3",
+          "width": 153,
+          "height": 293,
+          "nonzeros": 17316,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          126,
+          10
+        ],
+        [
+          154,
+          10
+        ],
+        [
+          175,
+          10
+        ],
+        [
+          176,
+          25
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          263,
+          1
+        ]
+      ],
+      "b_dot_dual": -92,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1947,
+      "case_sha256": "275d4866145c43775ea1ba55b87285abdc37ca991ee0d407416c553f2eedbcb5",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "fbb6c51499acabaf34dd3ec3788385a0557f770198160c2e65b8f46d07375900",
+          "width": 161,
+          "height": 287,
+          "nonzeros": 17933,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          6
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          33,
+          3
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          110,
+          6
+        ],
+        [
+          126,
+          8
+        ],
+        [
+          134,
+          2
+        ],
+        [
+          146,
+          3
+        ],
+        [
+          164,
+          2
+        ],
+        [
+          176,
+          9
+        ]
+      ],
+      "b_dot_dual": -51,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1948,
+      "case_sha256": "9ffc6c9a752ed5b6a4f0c35b7b85811c02a5f866f1b676ae08f432a2d01e0563",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "34494693d357b037934aab5376b264dce7f58c2fdc361e0e6147ec7d7855a997",
+          "width": 143,
+          "height": 292,
+          "nonzeros": 16003,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          105,
+          15
+        ],
+        [
+          110,
+          15
+        ],
+        [
+          126,
+          35
+        ],
+        [
+          176,
+          20
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          244,
+          1
+        ]
+      ],
+      "b_dot_dual": -152,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1949,
+      "case_sha256": "75188628d3adc912b05c012f5b6b8053fd7a5d6d1f06798bc4fb7c415e3ece41",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "5a53966a941398bd89a4cb1a88f545179b45f4295cb809d2cdf7a39d1f6de4ea",
+          "width": 148,
+          "height": 292,
+          "nonzeros": 16621,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          110,
+          4
+        ],
+        [
+          126,
+          3
+        ],
+        [
+          134,
+          3
+        ],
+        [
+          138,
+          4
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          176,
+          5
+        ]
+      ],
+      "b_dot_dual": -30,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1953,
+      "case_sha256": "7f9a3ea0d50bb5d49d11bbceac7fe1e27e3021c3dd31c9595bea7e318dfbee36",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "d3fc7b55f6e7d7073aaa3db6ee169c0dd51b71743e37e6a478075e5bf2fbd469",
+          "width": 148,
+          "height": 291,
+          "nonzeros": 16629,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          12
+        ],
+        [
+          9,
+          29
+        ],
+        [
+          15,
+          29
+        ],
+        [
+          105,
+          29
+        ],
+        [
+          110,
+          32
+        ],
+        [
+          126,
+          78
+        ],
+        [
+          176,
+          15
+        ],
+        [
+          184,
+          3
+        ],
+        [
+          225,
+          3
+        ],
+        [
+          247,
+          1
+        ],
+        [
+          265,
+          1
+        ]
+      ],
+      "b_dot_dual": -327,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1954,
+      "case_sha256": "e80791db34063dd3bfa828dcb32c422cef3b3589e5d087daba7749ecf92331d7",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "865ac4312ffa5fb0d8eb08ca0f8bcb94bd0deaa5488df6093ae517b6a9a5e6a3",
+          "width": 163,
+          "height": 288,
+          "nonzeros": 18267,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          110,
+          4
+        ],
+        [
+          126,
+          7
+        ],
+        [
+          134,
+          2
+        ],
+        [
+          146,
+          2
+        ],
+        [
+          164,
+          2
+        ],
+        [
+          176,
+          3
+        ]
+      ],
+      "b_dot_dual": -32,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1955,
+      "case_sha256": "0d4fe3ed182499f5f8f24d9d0094cefe0edebcad646c2b7ec191702be2ff4a9a",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "efff7f9c03cd9b26cc64769508367c8a02fc470a467150202c216d56b94df6d2",
+          "width": 145,
+          "height": 292,
+          "nonzeros": 16248,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          3,
+          1
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          110,
+          5
+        ],
+        [
+          126,
+          8
+        ],
+        [
+          134,
+          3
+        ],
+        [
+          164,
+          3
+        ],
+        [
+          176,
+          6
+        ]
+      ],
+      "b_dot_dual": -47,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1957,
+      "case_sha256": "0b2fdc0f3be97e2658c8ce7c84a4529a4d848314134caa741be09b23948f6db8",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "71af1e4049fdff1c228acd02c208de3dfc54bdac34e6172311f73dd980bd8024",
+          "width": 150,
+          "height": 291,
+          "nonzeros": 16881,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          6
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          101,
+          13
+        ],
+        [
+          110,
+          19
+        ],
+        [
+          126,
+          36
+        ],
+        [
+          247,
+          2
+        ],
+        [
+          284,
+          2
+        ]
+      ],
+      "b_dot_dual": -147,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1959,
+      "case_sha256": "8fe8779f159c448632c7dca0bc4139702a55833e2cf056564907af5af2a25a3c",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "fb08920c14d3855f617bb8b90e36843ebe03907fc6491daefe01ef94f43bafc6",
+          "width": 154,
+          "height": 289,
+          "nonzeros": 17192,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          110,
+          2
+        ],
+        [
+          126,
+          1
+        ],
+        [
+          134,
+          1
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          164,
+          1
+        ],
+        [
+          176,
+          4
+        ]
+      ],
+      "b_dot_dual": -16,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1960,
+      "case_sha256": "96f0c17902bc2aebff0a0c9b49d9f5df303f2201ccfde1e8669199af4c9e3349",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "fd02b8eb62910280ad5c416e38f3bf17856702f116672f5b2460f7e411e71733",
+          "width": 143,
+          "height": 294,
+          "nonzeros": 16121,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          110,
+          1
+        ],
+        [
+          126,
+          1
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          150,
+          1
+        ],
+        [
+          176,
+          1
+        ]
+      ],
+      "b_dot_dual": -8,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1962,
+      "case_sha256": "3282fd6d1009c7f6366360e4402128ebc2271fce0b926cc1d06c3bc252e94a9b",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "9059d764c3a5c8eb5837a505035979ab15bb8ffdad76ac75e8ce1b8e72a903b8",
+          "width": 143,
+          "height": 293,
+          "nonzeros": 16116,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          110,
+          2
+        ],
+        [
+          126,
+          1
+        ],
+        [
+          134,
+          1
+        ],
+        [
+          138,
+          1
+        ]
+      ],
+      "b_dot_dual": -9,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1964,
+      "case_sha256": "e5e0fe524b87c387c2cda8f91e1d4bd980cdabd0f3296ae6d52b24926888bfd6",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "8676a306f500030f80ff1ba1f53ed5c1c50bed3215f1dabf01c56175d4687a8f",
+          "width": 143,
+          "height": 293,
+          "nonzeros": 16111,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          110,
+          2
+        ],
+        [
+          126,
+          2
+        ],
+        [
+          134,
+          1
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          164,
+          1
+        ],
+        [
+          176,
+          3
+        ]
+      ],
+      "b_dot_dual": -18,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1965,
+      "case_sha256": "9a3e762cb07dc2b36073ce64b333ce35828e661797d757c674f8c65764ffb2f7",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "f3ab33ac8c127ec7195990409556ae4e110663781049bc587cb3064869363f0c",
+          "width": 221,
+          "height": 420,
+          "nonzeros": 29649,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          57
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          20,
+          37
+        ],
+        [
+          23,
+          37
+        ],
+        [
+          25,
+          14
+        ],
+        [
+          29,
+          3
+        ],
+        [
+          32,
+          3
+        ],
+        [
+          35,
+          20
+        ],
+        [
+          112,
+          68
+        ],
+        [
+          128,
+          74
+        ],
+        [
+          136,
+          34
+        ],
+        [
+          148,
+          34
+        ],
+        [
+          178,
+          74
+        ],
+        [
+          339,
+          1
+        ]
+      ],
+      "b_dot_dual": -431,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1966,
+      "case_sha256": "9741e7fd8c5982a2188011a40bbf3d0e9e46eeb396d015c8bc33560e31ab34b5",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "e406dcf58bf64951b2c56699e9893f9e34bf4d68e3aa7a5e947659866f5efe97",
+          "width": 202,
+          "height": 411,
+          "nonzeros": 26734,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          9
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          23,
+          6
+        ],
+        [
+          86,
+          1
+        ],
+        [
+          112,
+          8
+        ],
+        [
+          128,
+          12
+        ],
+        [
+          136,
+          6
+        ],
+        [
+          140,
+          5
+        ],
+        [
+          148,
+          2
+        ],
+        [
+          152,
+          3
+        ],
+        [
+          178,
+          8
+        ]
+      ],
+      "b_dot_dual": -62,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1968,
+      "case_sha256": "88ac8b7b49f777c31f9fb7986f8eca1bac27069cf332651fe8d1fd48c5c70639",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "313a60edcfa5e892a7032fdd9f3f6ef339c7858a3760327e2845dc56912ca631",
+          "width": 199,
+          "height": 404,
+          "nonzeros": 26052,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          4
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          112,
+          4
+        ],
+        [
+          128,
+          6
+        ],
+        [
+          136,
+          3
+        ],
+        [
+          140,
+          4
+        ],
+        [
+          148,
+          1
+        ],
+        [
+          178,
+          2
+        ]
+      ],
+      "b_dot_dual": -30,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1970,
+      "case_sha256": "f22cadb4dbf09a8b2bf14e5a16674d1eaca428f6b1fa373e34284420e12c76df",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "6755dfb99aebe71a1654ac3eaa0701359d173993f150730eea89dfc6d949b22a",
+          "width": 201,
+          "height": 406,
+          "nonzeros": 26417,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          4
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          112,
+          4
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          148,
+          2
+        ],
+        [
+          166,
+          2
+        ],
+        [
+          178,
+          6
+        ]
+      ],
+      "b_dot_dual": -32,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1971,
+      "case_sha256": "8133b4b0f6c8bc324a2f58f0fac3a44bac902cada48bc858eacb72e8f193fe6e",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "16543cf90bf0d3f678c3289fbdc7498c2c50c3efccf7cf6a3309be628e1c894f",
+          "width": 192,
+          "height": 403,
+          "nonzeros": 25113,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          112,
+          3
+        ],
+        [
+          128,
+          2
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          140,
+          1
+        ],
+        [
+          148,
+          1
+        ],
+        [
+          178,
+          1
+        ]
+      ],
+      "b_dot_dual": -16,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1972,
+      "case_sha256": "39d3574ed3dc7c6712167f30c7b206fb65062279be6fd8605f666f4b274a7186",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "122b6e33e15a3c21bd317f167315dc429ed71268bca722998ec42e510d9aa0d9",
+          "width": 224,
+          "height": 459,
+          "nonzeros": 31218,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          23,
+          14
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          112,
+          30
+        ],
+        [
+          128,
+          28
+        ],
+        [
+          136,
+          16
+        ],
+        [
+          148,
+          16
+        ],
+        [
+          156,
+          2
+        ],
+        [
+          178,
+          18
+        ]
+      ],
+      "b_dot_dual": -154,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1973,
+      "case_sha256": "f36c3ed43e1fd249fd735d75aaa93d936184021a86f4507225b5945491b822f1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "de9915c75054629e781aba441e8d1a7223dd73cef26be9b4e25d051972c6d5b4",
+          "width": 143,
+          "height": 306,
+          "nonzeros": 16756,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          7
+        ],
+        [
+          9,
+          42
+        ],
+        [
+          27,
+          14
+        ],
+        [
+          112,
+          7
+        ],
+        [
+          128,
+          7
+        ],
+        [
+          173,
+          14
+        ],
+        [
+          179,
+          42
+        ],
+        [
+          180,
+          83
+        ],
+        [
+          182,
+          83
+        ],
+        [
+          204,
+          7
+        ],
+        [
+          218,
+          4
+        ],
+        [
+          225,
+          5
+        ],
+        [
+          286,
+          7
+        ]
+      ],
+      "b_dot_dual": -526,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1975,
+      "case_sha256": "e47736ed4ebe899d374528c60730ef035b92b336dd86a7742ff70eede9f379e3",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "f164958d8c706c121732db68e4ac91ea28ae0aa22ef59645020ad8e34ba222a1",
+          "width": 137,
+          "height": 310,
+          "nonzeros": 16094,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          3
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          112,
+          2
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          155,
+          3
+        ],
+        [
+          180,
+          3
+        ],
+        [
+          182,
+          6
+        ]
+      ],
+      "b_dot_dual": -41,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1976,
+      "case_sha256": "0e8fa0e9cf04aac37764d2290e00d5571ccb7f06c2e23ebff08471d990412024",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "03468ed58eb4cce699f836ac0a1f5c929d314d8dfef5eada198ae96cea35a1eb",
+          "width": 143,
+          "height": 305,
+          "nonzeros": 16644,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          112,
+          1
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          180,
+          2
+        ],
+        [
+          182,
+          1
+        ]
+      ],
+      "b_dot_dual": -13,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1977,
+      "case_sha256": "5d714f326c67f7bf28ae16f4e478aa03c198664ed78601165fb76e67650c6325",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "6f3a5ef90407308b81a46d33c89af7aa789155eb73ba10a19127949039cf226a",
+          "width": 132,
+          "height": 310,
+          "nonzeros": 15420,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          3
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          112,
+          2
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          155,
+          3
+        ],
+        [
+          180,
+          3
+        ],
+        [
+          182,
+          6
+        ]
+      ],
+      "b_dot_dual": -38,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1978,
+      "case_sha256": "7cfc90a81222ed10186ff381136ca2eab5a9c028e12a723875493f8546f06f59",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "1968e0ca2f662f82153be27a89b02103bd7aade15a35bd88e1f4104b35bbaf12",
+          "width": 135,
+          "height": 310,
+          "nonzeros": 15805,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          2
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          112,
+          15
+        ],
+        [
+          128,
+          15
+        ],
+        [
+          136,
+          7
+        ],
+        [
+          140,
+          7
+        ],
+        [
+          155,
+          12
+        ],
+        [
+          180,
+          15
+        ],
+        [
+          182,
+          15
+        ],
+        [
+          205,
+          2
+        ],
+        [
+          268,
+          2
+        ]
+      ],
+      "b_dot_dual": -180,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1983,
+      "case_sha256": "6f97eb7ee5266b916bdf0cde9c46da92c1b85aa1d2cd10c21df1fce7b5fefd5d",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "c61063a7db33c4fc2ff1edd411620640bdfca8da21470cda5b553b2e75dda0bf",
+          "width": 154,
+          "height": 300,
+          "nonzeros": 17862,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          21,
+          5
+        ],
+        [
+          30,
+          5
+        ],
+        [
+          112,
+          5
+        ],
+        [
+          128,
+          5
+        ],
+        [
+          180,
+          5
+        ],
+        [
+          182,
+          5
+        ],
+        [
+          193,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "b_dot_dual": -57,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1988,
+      "case_sha256": "d41427001e84617183025086b5001f10a784e95b0a67d2bdf91eff6100c21382",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "cd55dedd663fb71959c6c5e125b444689bd4380b412e52a88e59e096dce6d865",
+          "width": 192,
+          "height": 420,
+          "nonzeros": 26109,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          5
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          114,
+          9
+        ],
+        [
+          130,
+          9
+        ],
+        [
+          181,
+          28
+        ],
+        [
+          182,
+          37
+        ],
+        [
+          184,
+          37
+        ],
+        [
+          222,
+          5
+        ],
+        [
+          250,
+          3
+        ],
+        [
+          358,
+          5
+        ]
+      ],
+      "b_dot_dual": -236,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1989,
+      "case_sha256": "13fd0e0ef9757ec25a5f1fabd4b7be361e770f789c4621946090010ea670c7c3",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "408fe57f842292886b848fc606ab66b87aa1a3bf9d56d5e91a468d1b4d687eab",
+          "width": 180,
+          "height": 413,
+          "nonzeros": 24145,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          2
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          86,
+          7
+        ],
+        [
+          114,
+          15
+        ],
+        [
+          116,
+          7
+        ],
+        [
+          130,
+          15
+        ],
+        [
+          157,
+          12
+        ],
+        [
+          182,
+          15
+        ],
+        [
+          184,
+          15
+        ],
+        [
+          218,
+          2
+        ],
+        [
+          350,
+          2
+        ]
+      ],
+      "b_dot_dual": -166,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1994,
+      "case_sha256": "635671d0316b0dc30fc8cb0c506c01c703438fe963f8189ddce3d6d95d96e018",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "df87e5ce4ca72d3ca655c94a59c362fbc327374e58b2577f79ed71c876cb8941",
+          "width": 195,
+          "height": 460,
+          "nonzeros": 27614,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          20
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          11,
+          154
+        ],
+        [
+          86,
+          74
+        ],
+        [
+          114,
+          140
+        ],
+        [
+          116,
+          74
+        ],
+        [
+          130,
+          140
+        ],
+        [
+          157,
+          120
+        ],
+        [
+          182,
+          140
+        ],
+        [
+          184,
+          140
+        ],
+        [
+          224,
+          20
+        ],
+        [
+          251,
+          1
+        ],
+        [
+          360,
+          20
+        ],
+        [
+          455,
+          1
+        ]
+      ],
+      "b_dot_dual": -1486,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1995,
+      "case_sha256": "e9e7e528dd350b48bc5972e8c227b4a4399d6867959413e01be5d48eeb1fe011",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "fd2a40df56bba3c69344dbffe97e19dab1f0917d2717b8fa952a2ebafe47615c",
+          "width": 129,
+          "height": 273,
+          "nonzeros": 13912,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          99,
+          1
+        ],
+        [
+          108,
+          1
+        ],
+        [
+          124,
+          2
+        ],
+        [
+          170,
+          2
+        ]
+      ],
+      "b_dot_dual": -11,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1996,
+      "case_sha256": "cc3873251afe31ad3a27ace66d1362d240ccc2fe69c18f4e9fedcf19fe273877",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "de791c8f0ee3c633249136424d7eb1df188af592e94e620fce2f21f7d7599485",
+          "width": 142,
+          "height": 293,
+          "nonzeros": 15521,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          4
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          107,
+          4
+        ],
+        [
+          108,
+          4
+        ],
+        [
+          124,
+          8
+        ],
+        [
+          170,
+          8
+        ]
+      ],
+      "b_dot_dual": -44,
+      "origin": "regenerated"
+    },
+    {
+      "case": 1997,
+      "case_sha256": "7d40e61e3936518343ededa9b6d740801940dac2d50f43722d627ec4e9f285e1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "c4d681a562fc3e625d768e3c3e6245a61d5c10f92b859d750830c6ff12b6a93e",
+          "width": 147,
+          "height": 293,
+          "nonzeros": 16131,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          4
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          99,
+          4
+        ],
+        [
+          108,
+          4
+        ],
+        [
+          124,
+          8
+        ],
+        [
+          170,
+          8
+        ]
+      ],
+      "b_dot_dual": -40,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2001,
+      "case_sha256": "4dce24027ca173e92d1e8f3387d0afea2cdc23b4a8a833adea9006c959a131b8",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "16487dc44508d1242ec05f1c7922d5253551fa3e5a1ecc878352c356a9705c1a",
+          "width": 150,
+          "height": 269,
+          "nonzeros": 16101,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          108,
+          1
+        ],
+        [
+          124,
+          3
+        ],
+        [
+          170,
+          1
+        ]
+      ],
+      "b_dot_dual": -10,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2002,
+      "case_sha256": "077e1605f8fcf0776924fc0eaed8aafdb585bd98cd15a91ebb279fce1183c109",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "b57ae9270efab87bdfe2ccb71556bff39c84f286d462558b973223658a4e0722",
+          "width": 163,
+          "height": 288,
+          "nonzeros": 17706,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          91,
+          1
+        ],
+        [
+          108,
+          2
+        ],
+        [
+          124,
+          2
+        ],
+        [
+          170,
+          1
+        ]
+      ],
+      "b_dot_dual": -11,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2004,
+      "case_sha256": "249cff36656f389af62d2f9fb5abc18e4df2a49930175ac27095826f98d9e165",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "fa842e9b5a565f7e8e2de30fcd251f5bf82a545d779eba91a3d11b00261ee152",
+          "width": 122,
+          "height": 275,
+          "nonzeros": 13218,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          25
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          85,
+          3
+        ],
+        [
+          108,
+          28
+        ],
+        [
+          110,
+          5
+        ],
+        [
+          124,
+          17
+        ],
+        [
+          132,
+          11
+        ],
+        [
+          144,
+          11
+        ],
+        [
+          170,
+          51
+        ],
+        [
+          185,
+          1
+        ],
+        [
+          237,
+          1
+        ]
+      ],
+      "b_dot_dual": -217,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2005,
+      "case_sha256": "4af48af630c861f51cb12bf183cc564a81cda5009fa1ccd9e1e68eeeee0a3d6a",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "6ef6521ea1c7b756693d7f167a5c8b1ee7ef1cad316b191cbac158063e97b446",
+          "width": 142,
+          "height": 295,
+          "nonzeros": 15639,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          108,
+          1
+        ],
+        [
+          124,
+          1
+        ],
+        [
+          144,
+          1
+        ],
+        [
+          148,
+          1
+        ],
+        [
+          170,
+          1
+        ]
+      ],
+      "b_dot_dual": -8,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2007,
+      "case_sha256": "e6ba7e1c6dfe0b3250b61e63882d11586ceffb885356535716ab1df03b496656",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "a814c2f2deeb98cbfccca7fd1b062ec516feea45dd3ac9ab57230e83edf26e96",
+          "width": 183,
+          "height": 396,
+          "nonzeros": 23425,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          111
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          15,
+          27
+        ],
+        [
+          20,
+          69
+        ],
+        [
+          23,
+          69
+        ],
+        [
+          29,
+          21
+        ],
+        [
+          32,
+          21
+        ],
+        [
+          110,
+          90
+        ],
+        [
+          126,
+          138
+        ],
+        [
+          134,
+          42
+        ],
+        [
+          146,
+          42
+        ],
+        [
+          172,
+          234
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          330,
+          7
+        ]
+      ],
+      "b_dot_dual": -951,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2008,
+      "case_sha256": "25a781a84c8170d3d464b202ff61dc1a3c9a7011849d46529e630e33a515e3a8",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "705003108c0734322f5710bf0ba423f3da274f989fcdb4bba9b94e5482e98658",
+          "width": 200,
+          "height": 412,
+          "nonzeros": 25766,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          4
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          93,
+          4
+        ],
+        [
+          110,
+          4
+        ],
+        [
+          126,
+          8
+        ],
+        [
+          172,
+          8
+        ]
+      ],
+      "b_dot_dual": -36,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2010,
+      "case_sha256": "a0059534fa2fa3d0c08300057056beaeb72eeaab9af60d683937df6e72cfe627",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "44e9aa539ad299a7b370825a9d138596d4ff0099f29a7d1394dec883e4c23215",
+          "width": 197,
+          "height": 404,
+          "nonzeros": 25035,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          4
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          101,
+          4
+        ],
+        [
+          110,
+          4
+        ],
+        [
+          126,
+          8
+        ],
+        [
+          172,
+          8
+        ]
+      ],
+      "b_dot_dual": -40,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2012,
+      "case_sha256": "65655ca730630acbe1c231504026255407855515044a1cfbfde524722c0268a0",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "97ba7bc8678fae9d8f3e1c4aaf5c740c74074b68801c5d18d191d033dea07064",
+          "width": 219,
+          "height": 416,
+          "nonzeros": 28341,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          110,
+          2
+        ],
+        [
+          126,
+          2
+        ],
+        [
+          172,
+          1
+        ]
+      ],
+      "b_dot_dual": -10,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2013,
+      "case_sha256": "6933eea74285e9ab3f6109a4db5181d5c885ba0ef2d1cea568142563c0ee06b9",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "fd611d37401ea4c0fa9f2ad1386fca6b14f7f18b63db761bc090c2167569814f",
+          "width": 190,
+          "height": 403,
+          "nonzeros": 24092,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          8
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          110,
+          8
+        ],
+        [
+          112,
+          4
+        ],
+        [
+          126,
+          8
+        ],
+        [
+          134,
+          4
+        ],
+        [
+          146,
+          4
+        ],
+        [
+          172,
+          12
+        ]
+      ],
+      "b_dot_dual": -60,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2014,
+      "case_sha256": "742704aea9111f3b32c763fa76b6d5377f22a1da98490a5d49da05c2424c3eb7",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "f9350f3ec7d2aad375afde3f1e9911d4b0206f1f712eab18a105c7ff1883d1a8",
+          "width": 222,
+          "height": 461,
+          "nonzeros": 30181,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          16
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          23,
+          12
+        ],
+        [
+          25,
+          4
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          110,
+          20
+        ],
+        [
+          126,
+          24
+        ],
+        [
+          134,
+          8
+        ],
+        [
+          146,
+          8
+        ],
+        [
+          172,
+          20
+        ]
+      ],
+      "b_dot_dual": -124,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2015,
+      "case_sha256": "89ebfe24ed6698f1524c1ae32dfe40b541bbe3a608303897b1ffdde6b23c1037",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "560cb6df48384dbab915c3fd43bf5faf7fe37a1d5f0bbbe2b8ed3bade5a1bd6b",
+          "width": 154,
+          "height": 286,
+          "nonzeros": 16613,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          3
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          107,
+          3
+        ],
+        [
+          123,
+          6
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          135,
+          2
+        ],
+        [
+          167,
+          2
+        ]
+      ],
+      "b_dot_dual": -27,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2017,
+      "case_sha256": "2d367e2b0c8743248927151f42e6909f92d1acabc4abaedaf7e524c18924115c",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "36ff5d62134ecfa9362389e8cf09871d24c7a6e2a5efc24b22e852841f5cb8ff",
+          "width": 146,
+          "height": 292,
+          "nonzeros": 15925,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          123,
+          1
+        ],
+        [
+          131,
+          1
+        ],
+        [
+          135,
+          1
+        ],
+        [
+          167,
+          1
+        ]
+      ],
+      "b_dot_dual": -9,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2018,
+      "case_sha256": "a52e171f853b8a726c4c3576aeaa52fd8b6e5f312eb88240ed465a013b66068b",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "8db7c7ccfcc96146e956ef754d0bffe7e8de84fe8981e7c24b0375b769dc8f95",
+          "width": 156,
+          "height": 286,
+          "nonzeros": 16857,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          18
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          33,
+          7
+        ],
+        [
+          102,
+          4
+        ],
+        [
+          107,
+          16
+        ],
+        [
+          123,
+          32
+        ],
+        [
+          131,
+          14
+        ],
+        [
+          167,
+          28
+        ]
+      ],
+      "b_dot_dual": -172,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2019,
+      "case_sha256": "4235809ae836b8d32014c7a4610dc773f7619c9770d5ac5613a18b92985c5f75",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "407df6cc6522db972890c7e7d5e45f58b74f933bde13a5e81198932775550b76",
+          "width": 156,
+          "height": 287,
+          "nonzeros": 16951,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          4
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          167,
+          2
+        ]
+      ],
+      "b_dot_dual": -18,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2020,
+      "case_sha256": "a9f7bccfb7ad29633f1ea41107b1280dddfb0e6f351b1def9dc7f52a53ba495d",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2506701dd59c1aec9916311ad5bc5203805086714a27a68f8d03ed77579fc503",
+          "width": 143,
+          "height": 292,
+          "nonzeros": 15564,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          2
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          167,
+          4
+        ]
+      ],
+      "b_dot_dual": -20,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2024,
+      "case_sha256": "7d58e879a819e88abed0f11c98ac2d2e94bb3578b7ea6dab200c44190bcd56bf",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4f5f4e8f72c48a1fbf0469a2b9d0d3016280456d8db10e2c91765b6dd1545675",
+          "width": 175,
+          "height": 283,
+          "nonzeros": 18760,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          46
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          21,
+          40
+        ],
+        [
+          30,
+          14
+        ],
+        [
+          33,
+          17
+        ],
+        [
+          107,
+          34
+        ],
+        [
+          123,
+          80
+        ],
+        [
+          131,
+          34
+        ],
+        [
+          139,
+          6
+        ],
+        [
+          166,
+          6
+        ],
+        [
+          167,
+          74
+        ],
+        [
+          236,
+          2
+        ]
+      ],
+      "b_dot_dual": -346,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2026,
+      "case_sha256": "ab0ef201938bf52c8630f0b9e37ad3f2fcfa8feeb7f2ddabf2792de6f2335107",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "098523adcdf4ccec541e946b1f87015aab5e9e15f7ea772bac5b82051df455d0",
+          "width": 162,
+          "height": 290,
+          "nonzeros": 17607,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          123,
+          1
+        ],
+        [
+          131,
+          1
+        ],
+        [
+          135,
+          1
+        ],
+        [
+          167,
+          1
+        ]
+      ],
+      "b_dot_dual": -8,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2027,
+      "case_sha256": "6f0919e5034241fb260856fd73aeed10fc30a9753faf8f31fc197ab7eb006899",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "9f302b36e68d51ae7eb1b274679f82b699ee56e50f5ef48268fb876306c1c67b",
+          "width": 213,
+          "height": 423,
+          "nonzeros": 27627,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          46
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          23,
+          40
+        ],
+        [
+          35,
+          3
+        ],
+        [
+          109,
+          34
+        ],
+        [
+          125,
+          80
+        ],
+        [
+          133,
+          34
+        ],
+        [
+          141,
+          6
+        ],
+        [
+          164,
+          28
+        ],
+        [
+          168,
+          6
+        ],
+        [
+          169,
+          74
+        ],
+        [
+          338,
+          2
+        ]
+      ],
+      "b_dot_dual": -346,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2029,
+      "case_sha256": "9cbdf3c2ca8d2af01a11a10643b98397eb086ee9da322b2ae415fc9050dade06",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2d70dc61b4135f55b4bd8e7e882d6e4dcd1a95ef4d895b34a6f380ab4225f64e",
+          "width": 199,
+          "height": 416,
+          "nonzeros": 25496,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          109,
+          1
+        ],
+        [
+          125,
+          1
+        ],
+        [
+          133,
+          1
+        ],
+        [
+          137,
+          1
+        ],
+        [
+          169,
+          1
+        ]
+      ],
+      "b_dot_dual": -8,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2030,
+      "case_sha256": "2466a063f0b62c4ec010e23377cc087e388a0cfad8539b8b9c1b21f846d9366d",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "68837fa480a7c2fe4a63b67ef6e8f1a89ee23878f09472ed1c3ae76de7f624d7",
+          "width": 194,
+          "height": 408,
+          "nonzeros": 24554,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          109,
+          3
+        ],
+        [
+          125,
+          6
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          137,
+          2
+        ],
+        [
+          169,
+          2
+        ]
+      ],
+      "b_dot_dual": -27,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2031,
+      "case_sha256": "c3ca52371a7c996759480e7a0ebb75f5d4a670d833617be290da23f3350b5000",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "fc36aafa43f1689b593a009fe1d44533656ce44a856995bbb7066c350d215b13",
+          "width": 196,
+          "height": 410,
+          "nonzeros": 24896,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          125,
+          4
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          169,
+          2
+        ]
+      ],
+      "b_dot_dual": -18,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2033,
+      "case_sha256": "55cf53e16f4c1705f27592a6b7c0fa7a4199fe5901212d888afcc36056eb60b9",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "cd06ab39fde56ba6a627794a74a13b49167f686af3bee1fe0194b9767a8abdd4",
+          "width": 216,
+          "height": 420,
+          "nonzeros": 27683,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          109,
+          3
+        ],
+        [
+          125,
+          6
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          137,
+          2
+        ],
+        [
+          169,
+          2
+        ]
+      ],
+      "b_dot_dual": -21,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2034,
+      "case_sha256": "ba79b14820544b60ab798a67834feec1bd8bc495ee4f0e7a59ca45cc286f33c1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "384027afe6d9b19ca2f8cc85c4b9322485fa0aff73748bfbb0862c6731b90d08",
+          "width": 219,
+          "height": 465,
+          "nonzeros": 29633,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          3
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          109,
+          3
+        ],
+        [
+          125,
+          6
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          137,
+          2
+        ],
+        [
+          169,
+          2
+        ]
+      ],
+      "b_dot_dual": -21,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2035,
+      "case_sha256": "2c4a906a4c59759b2b3a14e5990c5a7d77d589877e3a8f803a6068d5c2f4a179",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "6bdd49e227322770f7250b38b03a651619de21faaf669af4d9ae63b8368536ab",
+          "width": 156,
+          "height": 286,
+          "nonzeros": 16821,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          6
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          10
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          146,
+          2
+        ],
+        [
+          157,
+          4
+        ],
+        [
+          166,
+          2
+        ],
+        [
+          167,
+          12
+        ]
+      ],
+      "b_dot_dual": -60,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2036,
+      "case_sha256": "5cf3fca64fcdede870f2231ee8747e825887c5f28c51f60a74a1af094ffe9b97",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "c2336c47f2f213a4e3ec25069914353e3c2ade31e3ec5642cdc9ce93eaa9a696",
+          "width": 156,
+          "height": 286,
+          "nonzeros": 16846,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          14
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          30,
+          5
+        ],
+        [
+          98,
+          4
+        ],
+        [
+          102,
+          6
+        ],
+        [
+          107,
+          10
+        ],
+        [
+          123,
+          28
+        ],
+        [
+          131,
+          4
+        ],
+        [
+          146,
+          4
+        ],
+        [
+          157,
+          4
+        ],
+        [
+          167,
+          24
+        ]
+      ],
+      "b_dot_dual": -154,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2037,
+      "case_sha256": "0b661d3db228586ddca3d0d5428b8ba64354baf2b62f0981ae00d471f13510c1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "bbfc42bf22322cd9b5c73fd914415e8773212a526662ba03933723192a266b38",
+          "width": 146,
+          "height": 292,
+          "nonzeros": 15916,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          123,
+          3
+        ],
+        [
+          131,
+          1
+        ],
+        [
+          135,
+          1
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          157,
+          1
+        ],
+        [
+          167,
+          3
+        ]
+      ],
+      "b_dot_dual": -20,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2038,
+      "case_sha256": "bdf1e465ed8fafb5b6b91781909822089d43c39e2408d044ee46c74b688871ef",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2ac4f20afe7c710b2f95038b1239a8ce008f5bbfaef803212e16fea3445da0ba",
+          "width": 158,
+          "height": 286,
+          "nonzeros": 17060,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          5
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          8
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          157,
+          3
+        ],
+        [
+          167,
+          10
+        ]
+      ],
+      "b_dot_dual": -53,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2039,
+      "case_sha256": "34614223f4491c0b173c8673f441f73ac570825fba48e6c40e23694c43ae062a",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "32f74701f2ea1ae17c2a0d1d3acc7e25630bd0718582b071f25271c8d91c8db9",
+          "width": 158,
+          "height": 287,
+          "nonzeros": 17181,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          7
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          27,
+          3
+        ],
+        [
+          102,
+          1
+        ],
+        [
+          107,
+          4
+        ],
+        [
+          123,
+          13
+        ],
+        [
+          131,
+          3
+        ],
+        [
+          143,
+          1
+        ],
+        [
+          157,
+          3
+        ],
+        [
+          167,
+          11
+        ]
+      ],
+      "b_dot_dual": -72,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2040,
+      "case_sha256": "30a82fea8b1312b945380c55874913acd301de040c94306618153c48e643ecb2",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "078b4fadfd4104b81ec6fcd2f8da8327e1992182761e7c7101b12d24bac2f81e",
+          "width": 143,
+          "height": 292,
+          "nonzeros": 15557,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          123,
+          2
+        ],
+        [
+          167,
+          2
+        ]
+      ],
+      "b_dot_dual": -12,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2041,
+      "case_sha256": "7eaaa0068c54d2d22c6d3317ff26e7503d3c6ff8423a45e8f244a6a973bfa85e",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "a2b57f8af2ddfd7205cb4063e7c9b2f17e4716f8d024452565440f3b75894905",
+          "width": 177,
+          "height": 281,
+          "nonzeros": 18966,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          25
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          27,
+          11
+        ],
+        [
+          30,
+          8
+        ],
+        [
+          98,
+          6
+        ],
+        [
+          107,
+          17
+        ],
+        [
+          123,
+          50
+        ],
+        [
+          131,
+          8
+        ],
+        [
+          157,
+          8
+        ],
+        [
+          167,
+          41
+        ],
+        [
+          233,
+          1
+        ]
+      ],
+      "b_dot_dual": -232,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2042,
+      "case_sha256": "0d98ea12e658668f65b2d88214bf01a3bd253aa76d9f69f185de0cc4dd62ffd8",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "6d08b984aa358c387d72d549932f0c7d64a56120467bc37913e7272a7840882b",
+          "width": 177,
+          "height": 281,
+          "nonzeros": 18993,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          6
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          30,
+          3
+        ],
+        [
+          90,
+          2
+        ],
+        [
+          107,
+          4
+        ],
+        [
+          123,
+          12
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          157,
+          2
+        ],
+        [
+          167,
+          10
+        ]
+      ],
+      "b_dot_dual": -60,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2043,
+      "case_sha256": "efc3147d57887f9de82efa5cbcdcb4133e389fb0467b5891c5ee6cff39941531",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "857e1c6212db3ed87cfdce39b54e344f7245fb44ff11fd413dc5bac52065207d",
+          "width": 162,
+          "height": 287,
+          "nonzeros": 17486,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          4
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          157,
+          1
+        ],
+        [
+          167,
+          3
+        ]
+      ],
+      "b_dot_dual": -22,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2044,
+      "case_sha256": "41a02a8b1a4bd692e95d8dadd1fa99caf8fae5b84d265d8829df4ac3a13e5040",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4f3dc74d9f0f16f1b7ff208378615cdfb489141023def51f094ccbaa573a317d",
+          "width": 151,
+          "height": 289,
+          "nonzeros": 16456,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          102
+        ],
+        [
+          18,
+          37
+        ],
+        [
+          21,
+          60
+        ],
+        [
+          27,
+          42
+        ],
+        [
+          30,
+          14
+        ],
+        [
+          107,
+          60
+        ],
+        [
+          123,
+          102
+        ],
+        [
+          131,
+          42
+        ],
+        [
+          157,
+          60
+        ],
+        [
+          167,
+          240
+        ],
+        [
+          182,
+          6
+        ]
+      ],
+      "b_dot_dual": -942,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2045,
+      "case_sha256": "702bd2ecfd14363aed9970e0dc71e6002110ed31d90f4e9f31e929714665ae57",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4f94e0649887a62381275926b0c5e5dc73d55f38dea93b4da955d8d149c2ce16",
+          "width": 151,
+          "height": 288,
+          "nonzeros": 16357,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          123,
+          2
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          167,
+          4
+        ]
+      ],
+      "b_dot_dual": -20,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2046,
+      "case_sha256": "4f1aeced79337d1598fc3ac460dce2bf56ec24712f5ce7c078aff7f1131ec2c3",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "c90a001f400ffd37352195dc1846dd736ae90eca9926527062fb36f0250756c9",
+          "width": 143,
+          "height": 294,
+          "nonzeros": 15671,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          123,
+          3
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          157,
+          1
+        ],
+        [
+          167,
+          3
+        ]
+      ],
+      "b_dot_dual": -19,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2047,
+      "case_sha256": "bf6a7a08160cfd28dc8525ebbc566e5f3a7120167570deb46b7aabae5679d239",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "554ff7158dfd978f190d275a2bad3ea7f9c175095c11e3060a6f51a751785aed",
+          "width": 215,
+          "height": 424,
+          "nonzeros": 27876,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          25
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          29,
+          11
+        ],
+        [
+          32,
+          3
+        ],
+        [
+          109,
+          8
+        ],
+        [
+          125,
+          41
+        ],
+        [
+          133,
+          8
+        ],
+        [
+          159,
+          17
+        ],
+        [
+          164,
+          3
+        ],
+        [
+          168,
+          6
+        ],
+        [
+          169,
+          50
+        ],
+        [
+          337,
+          1
+        ]
+      ],
+      "b_dot_dual": -214,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2048,
+      "case_sha256": "2c3784e458c4e28904c52222a5d44afbcc46667da3770d52b7a1a8c2c1d339f1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "15e6b914628c5b22548d3578131d82dbc13085b29c222df9d4520b955da77cce",
+          "width": 215,
+          "height": 425,
+          "nonzeros": 27927,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          5
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          109,
+          3
+        ],
+        [
+          125,
+          10
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          159,
+          2
+        ],
+        [
+          169,
+          8
+        ]
+      ],
+      "b_dot_dual": -47,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2049,
+      "case_sha256": "24d3f7c95e08e37a72bb85aefacc164c797f640bd03a79ed32b871e2900a73f3",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "18ae1bb5e85d7c4cd8b532ba23903aba23945c96b54f959868db178c7d614e30",
+          "width": 199,
+          "height": 416,
+          "nonzeros": 25458,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          109,
+          1
+        ],
+        [
+          125,
+          3
+        ],
+        [
+          133,
+          1
+        ],
+        [
+          137,
+          1
+        ],
+        [
+          148,
+          1
+        ],
+        [
+          159,
+          1
+        ],
+        [
+          169,
+          3
+        ]
+      ],
+      "b_dot_dual": -19,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2050,
+      "case_sha256": "c8a9675e09ca1da1215da2e5d4d3a85dec98910aec1597b5a7b88f93795a98d8",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "ea5275424efc78858a099fa51bde769ade3d38ffca6e9ccc2583a438d1253e5f",
+          "width": 196,
+          "height": 410,
+          "nonzeros": 24850,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          100,
+          1
+        ],
+        [
+          109,
+          1
+        ],
+        [
+          125,
+          2
+        ],
+        [
+          169,
+          2
+        ]
+      ],
+      "b_dot_dual": -11,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2051,
+      "case_sha256": "fc5a9281fc55fd6dad5ddbc83c3adef78e823de0ea4175893e44bd6d4735b28e",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4a8b27337f0e9c7d98d89b483680151e534a47308a11854966715bb85a62cca9",
+          "width": 198,
+          "height": 412,
+          "nonzeros": 25209,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          11
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          23,
+          5
+        ],
+        [
+          29,
+          5
+        ],
+        [
+          104,
+          2
+        ],
+        [
+          109,
+          6
+        ],
+        [
+          125,
+          22
+        ],
+        [
+          133,
+          5
+        ],
+        [
+          159,
+          4
+        ],
+        [
+          169,
+          18
+        ]
+      ],
+      "b_dot_dual": -115,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2052,
+      "case_sha256": "ac6e511d657e46a6015072254c9715204f56819646bbb8a218c49f9caa96ea8f",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "7e65b82c1ce492df7c9fd474a2a54508e0efd05b16433ec3df76023264e28f74",
+          "width": 218,
+          "height": 422,
+          "nonzeros": 28114,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          87
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          20,
+          45
+        ],
+        [
+          23,
+          33
+        ],
+        [
+          29,
+          39
+        ],
+        [
+          32,
+          21
+        ],
+        [
+          34,
+          2
+        ],
+        [
+          100,
+          30
+        ],
+        [
+          109,
+          71
+        ],
+        [
+          125,
+          186
+        ],
+        [
+          133,
+          18
+        ],
+        [
+          159,
+          24
+        ],
+        [
+          169,
+          129
+        ],
+        [
+          296,
+          5
+        ],
+        [
+          413,
+          2
+        ]
+      ],
+      "b_dot_dual": -830,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2053,
+      "case_sha256": "9b1e204f6c1cb8a68c1e63e318bbdc58962d65a43807a37c8ab6c3571f96bdb5",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2acea26a4fcaf8f94b5b92270041dcc4716c6a78e924dcf55f503188baa9191b",
+          "width": 191,
+          "height": 411,
+          "nonzeros": 24266,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          125,
+          2
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          169,
+          4
+        ]
+      ],
+      "b_dot_dual": -18,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2054,
+      "case_sha256": "ca55c2dbe1cf7f7589992cfcf03aa13a947c3571e503957066b7f14e53efe34e",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4e122a14ac6ea12c647c06ecdd2ff1abd5a72a2459443be7c64fa10e34abc67f",
+          "width": 221,
+          "height": 467,
+          "nonzeros": 29940,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          4
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          125,
+          6
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          137,
+          2
+        ],
+        [
+          159,
+          2
+        ],
+        [
+          169,
+          6
+        ]
+      ],
+      "b_dot_dual": -32,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2055,
+      "case_sha256": "4ab7ab072f811191ccefa94f5ec45e8afbde44172f833fddd558660e0160ccd9",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "c1655ae88759b23be85a14b90d68283a878482a90c6f2a1a40796b3a1ad3b028",
+          "width": 220,
+          "height": 469,
+          "nonzeros": 29013,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          6
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          23,
+          6
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          107,
+          10
+        ],
+        [
+          123,
+          12
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          163,
+          6
+        ]
+      ],
+      "b_dot_dual": -46,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2056,
+      "case_sha256": "767d0244cd8b4bedfc4a075b875a75535fef3dfb6961afdd94651177ee3b31f1",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "345eb829d30bdc65fd02ee00892a078f97d1b00db327730ae9b6b00c6506d74c",
+          "width": 157,
+          "height": 281,
+          "nonzeros": 16667,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          122,
+          2
+        ]
+      ],
+      "b_dot_dual": -7,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2057,
+      "case_sha256": "c91fdde1765cd2b9366fedaf9eb44ef6a28cf4117872130346a4f77b68dec578",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "a9b62eae716f3be6aa8655a5e40718fde83df6ee9a2e1649769511681d1906c9",
+          "width": 157,
+          "height": 282,
+          "nonzeros": 16787,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          106,
+          3
+        ],
+        [
+          122,
+          2
+        ]
+      ],
+      "b_dot_dual": -7,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2058,
+      "case_sha256": "fc8a29fe62bb69fde5d6f43a46cfc36802f702745056efb4757924216ccd536e",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "9c0c76af9d0aab022e07b5afcc4256ee16aefca3cccb6a513bd8b9aab5a448de",
+          "width": 142,
+          "height": 288,
+          "nonzeros": 15285,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          4
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          106,
+          4
+        ],
+        [
+          122,
+          4
+        ],
+        [
+          130,
+          2
+        ],
+        [
+          134,
+          2
+        ],
+        [
+          146,
+          2
+        ],
+        [
+          158,
+          2
+        ],
+        [
+          162,
+          3
+        ],
+        [
+          164,
+          1
+        ]
+      ],
+      "b_dot_dual": -24,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2059,
+      "case_sha256": "632d89b70449eb6f049fd0b0833421bd9b6af67db2b404dde7e09873d7f1b431",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "addec3049a19910c4372b321741ef585f6dc4ee72dbb5403e3021a051ae725a2",
+          "width": 155,
+          "height": 280,
+          "nonzeros": 16402,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          3,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          105,
+          1
+        ],
+        [
+          106,
+          5
+        ],
+        [
+          122,
+          5
+        ]
+      ],
+      "b_dot_dual": -20,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2061,
+      "case_sha256": "859093e2f15a8bba3def4c31a0c9fe36b48b14324a3121f884962e85e1f218c9",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2497fe96e560af4d9c66e1fb866194557546131321aac81564d52bc0e4dcf2c4",
+          "width": 140,
+          "height": 287,
+          "nonzeros": 15009,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          3,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          105,
+          1
+        ],
+        [
+          106,
+          5
+        ],
+        [
+          122,
+          5
+        ]
+      ],
+      "b_dot_dual": -20,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2062,
+      "case_sha256": "5dfa9b86fde780c3d06ca4170b3db9eba8aefe6034a8b58fbb9d7cd1bcdaf1ad",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "4ecc15b6e60d2fc8e34a5d7e003c75a49b74c9367c11f66d834dee3462430406",
+          "width": 147,
+          "height": 286,
+          "nonzeros": 15801,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          3,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          122,
+          6
+        ],
+        [
+          124,
+          1
+        ],
+        [
+          162,
+          1
+        ]
+      ],
+      "b_dot_dual": -21,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2063,
+      "case_sha256": "398aad13e5781b03476cc3480154bbb0d67df364f6ad00063b65ae98c1419250",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "9aceca59fe14dfcd88c6bb744af8d3b1fb3c751ee193bb6c92b29592c4156bbd",
+          "width": 175,
+          "height": 275,
+          "nonzeros": 18410,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          89,
+          2
+        ],
+        [
+          106,
+          4
+        ],
+        [
+          122,
+          4
+        ],
+        [
+          162,
+          2
+        ]
+      ],
+      "b_dot_dual": -16,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2065,
+      "case_sha256": "af0638513ed017ea3b5c910932ecb6dc6354f987d3ea4c2adf381ca57f5abc4c",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "3d3443706fbf7fdd4c9c63168f3dc6174f37079b171299560309e4fe2494b7f9",
+          "width": 153,
+          "height": 282,
+          "nonzeros": 16220,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          122,
+          2
+        ],
+        [
+          124,
+          1
+        ],
+        [
+          162,
+          1
+        ]
+      ],
+      "b_dot_dual": -7,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2066,
+      "case_sha256": "cd160325f8571990a744eee937086eb00395c6e6b3fd117259664d9ddbec9963",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "304d909e88042347f9cd62316f3f980b4cc1662290e97176f61da6ce31c57c0d",
+          "width": 160,
+          "height": 282,
+          "nonzeros": 17112,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          2
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          89,
+          2
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          122,
+          6
+        ],
+        [
+          142,
+          1
+        ],
+        [
+          162,
+          1
+        ]
+      ],
+      "b_dot_dual": -16,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2067,
+      "case_sha256": "77f6fe59c19cee2a59f68d29c6b01d7a8d0536efd592d1723ed5af568dafccd4",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "2af82b34bb3d61eb00879e64167a5528ce48d3575f91d6bd00cf718baacb1425",
+          "width": 158,
+          "height": 281,
+          "nonzeros": 16874,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          3,
+          2
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          105,
+          4
+        ],
+        [
+          106,
+          10
+        ],
+        [
+          122,
+          10
+        ]
+      ],
+      "b_dot_dual": -50,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2071,
+      "case_sha256": "4cc187b978337e85f34a4cbb33cb87e7ab2b8d823f3bf1c348674859e46c1bb8",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "9c0e8289e5d619673bbde2f24c0822e0e4f8d65cb9eab2a1a7e34962e263af5f",
+          "width": 142,
+          "height": 287,
+          "nonzeros": 15220,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          36
+        ],
+        [
+          9,
+          90
+        ],
+        [
+          15,
+          52
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          21,
+          90
+        ],
+        [
+          106,
+          90
+        ],
+        [
+          122,
+          186
+        ],
+        [
+          130,
+          57
+        ],
+        [
+          134,
+          57
+        ],
+        [
+          258,
+          12
+        ],
+        [
+          277,
+          12
+        ]
+      ],
+      "b_dot_dual": -578,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2074,
+      "case_sha256": "98cf126d9f8a501538d727bfaf77378052357d43e0a74a9f141a10fc4ca71fb3",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "8d48aac695493229e6737c6c98967ed7f429a10f86ea739ae97a1910d7760b19",
+          "width": 213,
+          "height": 414,
+          "nonzeros": 27079,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          108,
+          3
+        ],
+        [
+          124,
+          2
+        ]
+      ],
+      "b_dot_dual": -7,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2076,
+      "case_sha256": "dd7c5d285a7635dea6f129ffe9e360761cec976fa93ea2ccc5b65182e7a49791",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "90951a93b6b5743482bf6bbc379e39387aef1d9073a22c650093f31ad6f2f408",
+          "width": 190,
+          "height": 404,
+          "nonzeros": 23765,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          4
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          108,
+          4
+        ],
+        [
+          124,
+          4
+        ],
+        [
+          132,
+          2
+        ],
+        [
+          136,
+          2
+        ],
+        [
+          148,
+          2
+        ],
+        [
+          160,
+          2
+        ],
+        [
+          164,
+          3
+        ],
+        [
+          166,
+          1
+        ]
+      ],
+      "b_dot_dual": -24,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2077,
+      "case_sha256": "a166cd03f94aa69fb683e54dc035347aa3248a90479114d3e1ee2d91ab54a79a",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "1f525e21c84bc1681e27608792bc8d9db46e4f05ad3159238a946803862abade",
+          "width": 197,
+          "height": 406,
+          "nonzeros": 24725,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          6
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          108,
+          21
+        ],
+        [
+          124,
+          41
+        ],
+        [
+          132,
+          6
+        ],
+        [
+          136,
+          6
+        ],
+        [
+          144,
+          3
+        ],
+        [
+          164,
+          3
+        ],
+        [
+          359,
+          2
+        ],
+        [
+          393,
+          2
+        ]
+      ],
+      "b_dot_dual": -118,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2078,
+      "case_sha256": "005488bcbc3f861d5b09976ec390fdb569de5494ce73ec9a48e5a6966e4dbd38",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "857abc3f298d0c764eda79f1d0b57e05a09ac26430c9ab867c0d6b3183fbb9b6",
+          "width": 195,
+          "height": 402,
+          "nonzeros": 24328,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          3,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          108,
+          5
+        ],
+        [
+          124,
+          5
+        ]
+      ],
+      "b_dot_dual": -20,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2079,
+      "case_sha256": "98ed145649d2200bc639ace352f75463fd4da5733f9fea14e03567f65e2f206d",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "1b6babcb3b89bded752e27ae18c50ecb00978b755f001ed0a8dfaaa77ddcedec",
+          "width": 216,
+          "height": 413,
+          "nonzeros": 27399,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          11,
+          2
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          91,
+          2
+        ],
+        [
+          108,
+          4
+        ],
+        [
+          124,
+          4
+        ],
+        [
+          164,
+          2
+        ]
+      ],
+      "b_dot_dual": -16,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2081,
+      "case_sha256": "92b8e5bdc5511381af6f0e705bab767acc8c1a2c1e1e8a27a30a7fa83c01bd4d",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "0b63b81dd5145a69170c4b5109a1f9fd1b64056c871c68468ef2945c8518e768",
+          "width": 219,
+          "height": 456,
+          "nonzeros": 29122,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          4,
+          6
+        ],
+        [
+          11,
+          44
+        ],
+        [
+          17,
+          38
+        ],
+        [
+          18,
+          38
+        ],
+        [
+          23,
+          41
+        ],
+        [
+          108,
+          96
+        ],
+        [
+          124,
+          96
+        ],
+        [
+          132,
+          6
+        ],
+        [
+          136,
+          6
+        ],
+        [
+          164,
+          6
+        ],
+        [
+          407,
+          2
+        ],
+        [
+          443,
+          2
+        ]
+      ],
+      "b_dot_dual": -300,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2082,
+      "case_sha256": "4a9d46a7be87c313db6aeb15f4106cd8dc72a335d5b06b5d671850473303a9d5",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "24cf1b40b2523c850f85e0dc67742c1808e264b8f470d494c4b47b44f8ac8558",
+          "width": 179,
+          "height": 269,
+          "nonzeros": 18468,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          121,
+          2
+        ]
+      ],
+      "b_dot_dual": -7,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2083,
+      "case_sha256": "23269665cb0575b678004d529f9c8bead8172b4efaa5cedb4bfee50e5abf4aba",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "f5552d96d7e76011720464517906a43012e281a359729e8e93ebe22afc3ec941",
+          "width": 179,
+          "height": 270,
+          "nonzeros": 18623,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          121,
+          2
+        ]
+      ],
+      "b_dot_dual": -7,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2084,
+      "case_sha256": "f5f9cf1fd098f0867ce95342d9aad5ed01884ed6671a63325e30393f28b99738",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "e5de35a31621b88514f7d01e8bb43a5961f668f1d0893ddc7bcda4ac7b8f1bbb",
+          "width": 164,
+          "height": 274,
+          "nonzeros": 17143,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          105,
+          1
+        ],
+        [
+          121,
+          4
+        ]
+      ],
+      "b_dot_dual": -7,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2085,
+      "case_sha256": "cfa74b03dae00e64ca10b3bbbd8757c076ecc38fcc071a766acfa19c1b9b7d1d",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "f9d5c604c22ecd1d9be96d34c76ab8d1dcd3f61602bb3dd3aa32408aecfe8eeb",
+          "width": 176,
+          "height": 268,
+          "nonzeros": 18092,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          105,
+          2
+        ],
+        [
+          121,
+          3
+        ]
+      ],
+      "b_dot_dual": -9,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2087,
+      "case_sha256": "4aa85b734f1d78f617e7be6bd170718fa5035dad49a98af585a9478dad19ec68",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "7e166f2c968b59eda0317892779851bcde1715060db8418cb96b3c56c259ef23",
+          "width": 161,
+          "height": 273,
+          "nonzeros": 16750,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          121,
+          2
+        ]
+      ],
+      "b_dot_dual": -9,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2088,
+      "case_sha256": "036ffc4ef4e999511b8d1a27575899fbd3409ff23c682fe136bdad8eef65ab39",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "8357bb76b0ff698b958af135bda4557c22f834802758f4e493d78e16659c2563",
+          "width": 161,
+          "height": 273,
+          "nonzeros": 16798,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          105,
+          3
+        ],
+        [
+          121,
+          2
+        ]
+      ],
+      "b_dot_dual": -9,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2089,
+      "case_sha256": "2464f9de44c8346560bbbb4b7838cce771decafe31381d38582e00e89b456ea8",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "0a1c4fb19ac2d8ea9b19efccac3693f507cd003c0f32d75b24f08b2bd21b2755",
+          "width": 178,
+          "height": 268,
+          "nonzeros": 18308,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          105,
+          2
+        ],
+        [
+          121,
+          3
+        ]
+      ],
+      "b_dot_dual": -9,
+      "origin": "regenerated"
+    },
+    {
+      "case": 2090,
+      "case_sha256": "dfd4f0ff6cde6c7ef56c6017db1ebba160cf0cd14375eba5f16bd941f112bdba",
+      "attempts": [
+        {
+          "model": "scalar",
+          "matrix_sha256": "16bf6aaca62ab51931394299ffb478ce3bd13835bbe220a2ac3e7cb3e8446495",
+          "width": 178,
+          "height": 269,
+          "nonzeros": 18433,
+          "outcome": "checked"
+        }
+      ],
+      "decision": "scalar",
+      "dual": [
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          105,
+          2
+        ],
+        [
+          121,
+          3
+        ]
+      ],
+      "b_dot_dual": -9,
+      "origin": "regenerated"
+    }
+  ]
+}

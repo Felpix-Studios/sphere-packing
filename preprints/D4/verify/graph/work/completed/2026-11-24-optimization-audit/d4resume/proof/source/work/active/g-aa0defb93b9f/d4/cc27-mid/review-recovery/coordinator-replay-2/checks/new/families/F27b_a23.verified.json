@@ -1,0 +1,75 @@
+{
+ "status": "PASS",
+ "cert": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/data/families/F27b_a23_0.cert.json",
+ "M": 26,
+ "lo": [
+  "2.0",
+  "2.0161"
+ ],
+ "hi": [
+  "2.0161",
+  "2.3"
+ ],
+ "cls": [
+  0,
+  1
+ ],
+ "vectors": [
+  [
+   23,
+   3
+  ]
+ ],
+ "level": "58933483681603125799/18446744073709551616",
+ "level_float": 3.1947905519866566,
+ "at": [
+  23,
+  3
+ ],
+ "checks": {
+  "0,0": {
+   "boxes": 94145,
+   "closed": 33403,
+   "grad_closed": 25832,
+   "dropped": 13670,
+   "arb_calls": 35534,
+   "worst_margin": -1.8161888659662395e-11,
+   "seconds": 9.51
+  },
+  "0,1": {
+   "boxes": 2171,
+   "closed": 816,
+   "grad_closed": 239,
+   "dropped": 270,
+   "arb_calls": 617,
+   "worst_margin": -4.0067007003874444e-10,
+   "seconds": 0.22
+  },
+  "1,1": {
+   "boxes": 1367,
+   "closed": 509,
+   "grad_closed": 113,
+   "dropped": 175,
+   "arb_calls": 428,
+   "worst_margin": -4.5077663823889225e-09,
+   "seconds": 0.13
+  },
+  "0,0,0": {
+   "boxes": 4195,
+   "seconds": 0.11
+  },
+  "0,0,1": {
+   "boxes": 2583,
+   "seconds": 0.1
+  },
+  "0,1,1": {
+   "boxes": 2627,
+   "seconds": 0.1
+  },
+  "1,1,1": {
+   "boxes": 1717,
+   "seconds": 0.07
+  }
+ },
+ "seconds": 10.3
+}

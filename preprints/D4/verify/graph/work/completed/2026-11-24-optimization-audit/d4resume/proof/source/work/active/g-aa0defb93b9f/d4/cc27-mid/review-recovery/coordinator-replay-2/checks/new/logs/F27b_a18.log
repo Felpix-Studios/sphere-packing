@@ -1,0 +1,13 @@
+$ python3 -u <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/verify/truncated_cell/verify_typed.py <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/data/families/F27b_a18_0.cert.json [[18,8]] <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/checks/new/families/F27b_a18.verified.json
+  W[0] = 0.398991445479 holds (1 intervals)
+  W[1] = 0.188452281682 holds (1 intervals)
+  pair (0, 0): beta = 2.4813873424e-02 holds (23871 boxes, 8450 closed, 8078 by the linear minorant, 3486 dropped, 10019 Arb calls, 2.48 s)
+  pair (0, 1): beta = 2.2567708036e-02 holds (7003 boxes, 2581 closed, 1029 by the linear minorant, 921 dropped, 1935 Arb calls, 0.68 s)
+  pair (1, 1): beta = -1.6998226388e-03 holds (3555 boxes, 1212 closed, 192 by the linear minorant, 566 dropped, 589 Arb calls, 0.3 s)
+  triple (0, 0, 0): kappa = 5.7624965070e-03 holds (4107 boxes, 0.11 s)
+  triple (0, 0, 1): kappa = -5.6935179573e-03 holds (12277 boxes, 0.23 s)
+  triple (0, 1, 1): kappa = 6.7425877299e-03 holds (11809 boxes, 0.22 s)
+  triple (1, 1, 1): kappa = 7.0166493866e-03 holds (2001 boxes, 0.08 s)
+level over 1 count vectors: 3.215314466358 at (18, 8) (B = 3.215314466358, cap sum = 3.519974)
+PASS: U <= 3.215314466358 [4.1 s]
+exit 0

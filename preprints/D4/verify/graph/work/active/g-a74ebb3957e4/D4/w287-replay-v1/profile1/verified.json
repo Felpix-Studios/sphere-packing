@@ -1,0 +1,65 @@
+{
+  "status": "EXACT_PROFILE1_ALL_RESIDUAL_GRAPHS_PASS",
+  "refutations": [
+    {
+      "variables": 53843,
+      "clauses": 267368,
+      "case": 1,
+      "formula": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case1.cnf",
+      "proof": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/t13_W287_profile1_refined_sat_explore/case1/solver.drup",
+      "proof_sha256": "671443f1b0f5e7f4372f93519dd88cd194c5fa888091f2878217534357938ecb",
+      "cnf_sha256": "b6a3aefb68134bac1eadfca7a62eda33020a2310242a2d541f1ce4f7501447aa",
+      "checker": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/rup_check",
+      "log": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case1.log",
+      "verdict": "RUP PASS vars=53843 original=267368 additions=7099 ignored_deletions=64585"
+    },
+    {
+      "variables": 40237,
+      "clauses": 215716,
+      "case": 6,
+      "formula": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case6.cnf",
+      "proof": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/t13_W287_profile1_refined_sat_explore/case6/solver.drup",
+      "proof_sha256": "71298713e4135be261da7508223640520663d2c2de5bfeabed3b439ce499342c",
+      "cnf_sha256": "3dcfb6bf4abc011a8f2426b72f072feb70015acbe11e142140af750f7a36b4fd",
+      "checker": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/rup_check",
+      "log": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case6.log",
+      "verdict": "RUP PASS vars=40237 original=215716 additions=123103 ignored_deletions=171662"
+    },
+    {
+      "variables": 44980,
+      "clauses": 233086,
+      "case": 10,
+      "formula": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case10.cnf",
+      "proof": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/t13_W287_profile1_closed45_sat_explore/case10/solver.drup",
+      "proof_sha256": "f959fcc94be225716c9c18ab7289638bb40f1cbd4ec1874b3849818420cfda0a",
+      "cnf_sha256": "73b31197bb8bc1d259ae26de78940160ecc40e39328e72ad7d3c6544f4ad429e",
+      "checker": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/rup_check",
+      "log": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case10.log",
+      "verdict": "RUP PASS vars=44980 original=233086 additions=225259 ignored_deletions=272614"
+    },
+    {
+      "variables": 34572,
+      "clauses": 204788,
+      "case": 39,
+      "formula": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case39.cnf",
+      "proof": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/t13_W287_profile1_refined_sat_explore/case39/solver.drup",
+      "proof_sha256": "c7597de005b18c8e4793da17f7e8ede06cf51580e136dee1bf997d2c02d00c46",
+      "cnf_sha256": "e57c57a0d38eb803aab5c1d5d62ac6047d336b6568f94534af2827af6007b0df",
+      "checker": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/rup_check",
+      "log": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case39.log",
+      "verdict": "RUP PASS vars=34572 original=204788 additions=160714 ignored_deletions=194301"
+    },
+    {
+      "variables": 37259,
+      "clauses": 201200,
+      "case": 8,
+      "formula": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case8.cnf",
+      "proof": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/t13_W287_profile1_long_sat_explore/case8/solver.drup",
+      "proof_sha256": "1ae6b93ccc35dedbe9f47acdcb08379bd87430303ddcec21949eebe9fdfb7061",
+      "cnf_sha256": "0ffedb294a499c4d05025159461fca8a57ffec33feffe7e74ac73311d1a896f3",
+      "checker": "<repo>/work/d16-fibered/sat/tools/drat-trim/drat-trim",
+      "log": "<repo>/work/active/g-a74ebb3957e4/D4/w287-replay-v1/profile1/case8.log",
+      "verdict": "s VERIFIED"
+    }
+  ]
+}

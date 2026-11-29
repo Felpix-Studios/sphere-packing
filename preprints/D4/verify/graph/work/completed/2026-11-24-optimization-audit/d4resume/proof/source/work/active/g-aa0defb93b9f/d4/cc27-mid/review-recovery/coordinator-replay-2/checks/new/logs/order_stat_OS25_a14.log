@@ -1,0 +1,6 @@
+$ python3 -u <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/verify/order_stat/verify_order_stat.py <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/data/order_stat/OS25_a14.json <repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/checks/new/order_stat/OS25_a14.verified.json
+[PASS] exact rational LDL^T PSD checks (D=12, r=4, t=1.5932523414, last_piv=1.056e-12)
+[PASS] pair inequality K <= theta*Pi: closed=56415, dropped=2253, arb=112037, worst=-7.434e-10 [11.42s]
+[PASS] 2 radial bounds
+PASS: kernel and 2 radial bounds hold (theta = 1, dmax = 2.2403000) [11.63s]
+exit 0

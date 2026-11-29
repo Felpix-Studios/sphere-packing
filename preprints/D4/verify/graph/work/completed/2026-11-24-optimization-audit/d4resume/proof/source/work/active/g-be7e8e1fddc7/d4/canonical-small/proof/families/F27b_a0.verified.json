@@ -1,0 +1,46 @@
+{
+ "status": "PASS",
+ "cert": "<repo>/work/active/g-be7e8e1fddc7/d4/canonical-small/source/data/families/F27b_a0_0.cert.json",
+ "cert_sha256": "49a90f27ecd3d1869c7760b4e460ccb3de55b2f4d6c21916f25e4bf6ed9c447c",
+ "M": 26,
+ "lo": [
+  "2.0",
+  "2.0161"
+ ],
+ "hi": [
+  "2.0161",
+  "2.3"
+ ],
+ "cls": [
+  0,
+  1
+ ],
+ "vectors": [
+  [
+   0,
+   26
+  ]
+ ],
+ "level": "57532393888971665287/18446744073709551616",
+ "level_float": 3.1188373221357417,
+ "at": [
+  0,
+  26
+ ],
+ "checks": {
+  "1,1": {
+   "boxes": 3163,
+   "closed": 1073,
+   "grad_closed": 136,
+   "dropped": 509,
+   "arb_calls": 500,
+   "worst_margin": -3.54519566307665e-09,
+   "seconds": 0.27
+  },
+  "1,1,1": {
+   "boxes": 3069,
+   "seconds": 0.11
+  }
+ },
+ "seconds": 0.4
+}

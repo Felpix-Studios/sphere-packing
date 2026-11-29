@@ -1,0 +1,45 @@
+{
+ "status": "PASS",
+ "cert": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/data/families/F27b_a0_0.cert.json",
+ "M": 26,
+ "lo": [
+  "2.0",
+  "2.0161"
+ ],
+ "hi": [
+  "2.0161",
+  "2.3"
+ ],
+ "cls": [
+  0,
+  1
+ ],
+ "vectors": [
+  [
+   0,
+   26
+  ]
+ ],
+ "level": "57532393888971665287/18446744073709551616",
+ "level_float": 3.1188373221357417,
+ "at": [
+  0,
+  26
+ ],
+ "checks": {
+  "1,1": {
+   "boxes": 3163,
+   "closed": 1073,
+   "grad_closed": 136,
+   "dropped": 509,
+   "arb_calls": 500,
+   "worst_margin": -3.54519566307665e-09,
+   "seconds": 0.27
+  },
+  "1,1,1": {
+   "boxes": 3069,
+   "seconds": 0.1
+  }
+ },
+ "seconds": 0.4
+}

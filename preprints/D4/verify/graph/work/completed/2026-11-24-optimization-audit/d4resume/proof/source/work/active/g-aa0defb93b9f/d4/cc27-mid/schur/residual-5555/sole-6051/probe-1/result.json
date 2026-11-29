@@ -1,0 +1,225 @@
+{
+  "status": "SCOPED TIE EXCLUDED",
+  "source": 6051,
+  "row": [
+    72,
+    492,
+    26,
+    1046
+  ],
+  "degrees": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+  ],
+  "histogram": [
+    0,
+    0,
+    3,
+    7
+  ],
+  "signature": null,
+  "old_price": "3874047922358553/500000000000000000000",
+  "core_profile_only": {
+    "cases": [
+      {
+        "low_edges": 0,
+        "crosses": 27,
+        "core_edges": 45,
+        "nodes": 44538,
+        "incomplete": false,
+        "allocations": 1498,
+        "passing": 94
+      },
+      {
+        "low_edges": 1,
+        "crosses": 25,
+        "core_edges": 46,
+        "nodes": 33289,
+        "incomplete": false,
+        "allocations": 1103,
+        "passing": 19
+      },
+      {
+        "low_edges": 2,
+        "crosses": 23,
+        "core_edges": 47,
+        "nodes": 24232,
+        "incomplete": false,
+        "allocations": 791,
+        "passing": 0
+      },
+      {
+        "low_edges": 3,
+        "crosses": 21,
+        "core_edges": 48,
+        "nodes": 17152,
+        "incomplete": false,
+        "allocations": 553,
+        "passing": 0
+      },
+      {
+        "low_edges": 4,
+        "crosses": 19,
+        "core_edges": 49,
+        "nodes": 11759,
+        "incomplete": false,
+        "allocations": 374,
+        "passing": 0
+      },
+      {
+        "low_edges": 5,
+        "crosses": 17,
+        "core_edges": 50,
+        "nodes": 7785,
+        "incomplete": false,
+        "allocations": 245,
+        "passing": 0
+      },
+      {
+        "low_edges": 6,
+        "crosses": 15,
+        "core_edges": 51,
+        "nodes": 4956,
+        "incomplete": false,
+        "allocations": 155,
+        "passing": 0
+      },
+      {
+        "low_edges": 7,
+        "crosses": 13,
+        "core_edges": 52,
+        "nodes": 3016,
+        "incomplete": false,
+        "allocations": 94,
+        "passing": 0
+      },
+      {
+        "low_edges": 8,
+        "crosses": 11,
+        "core_edges": 53,
+        "nodes": 1740,
+        "incomplete": false,
+        "allocations": 54,
+        "passing": 0
+      },
+      {
+        "low_edges": 9,
+        "crosses": 9,
+        "core_edges": 54,
+        "nodes": 946,
+        "incomplete": false,
+        "allocations": 30,
+        "passing": 0
+      },
+      {
+        "low_edges": 10,
+        "crosses": 7,
+        "core_edges": 55,
+        "nodes": 469,
+        "incomplete": false,
+        "allocations": 15,
+        "passing": 0
+      },
+      {
+        "low_edges": 11,
+        "crosses": 5,
+        "core_edges": 56,
+        "nodes": 212,
+        "incomplete": false,
+        "allocations": 7,
+        "passing": 0
+      },
+      {
+        "low_edges": 12,
+        "crosses": 3,
+        "core_edges": 57,
+        "nodes": 84,
+        "incomplete": false,
+        "allocations": 3,
+        "passing": 0
+      },
+      {
+        "low_edges": 13,
+        "crosses": 1,
+        "core_edges": 58,
+        "nodes": 26,
+        "incomplete": false,
+        "allocations": 1,
+        "passing": 0
+      }
+    ],
+    "excludes_tie": false
+  },
+  "rank_profile_only": {
+    "rank_sum": 633,
+    "old_nonneighbor_budget": 606,
+    "old_ranked_options": [
+      138,
+      633,
+      52
+    ],
+    "rank_only_triangle_floor": 35,
+    "first_profile_allowance_not_excluded": 35,
+    "single_key_floor": {
+      "row": [
+        72,
+        492,
+        35,
+        1055
+      ],
+      "price_floor_on_this_key": "79484211604110417/10000000000000000000000",
+      "budget": [
+        700,
+        633,
+        105
+      ],
+      "cost": [
+        138,
+        633,
+        52
+      ]
+    },
+    "excludes_tie": true
+  },
+  "placement_count_only": {
+    "base_orbits": 424,
+    "mutual_edge_absent": {
+      "unmarked": 141845,
+      "unmarked_with_legal_mark": 141530,
+      "direct_marked": 732530
+    },
+    "mutual_edge_present": {
+      "unmarked": 15860,
+      "unmarked_with_legal_mark": 15810,
+      "direct_marked": 82330
+    },
+    "unmarked": 157705,
+    "unmarked_with_legal_mark": 157340,
+    "direct_marked": 814860,
+    "unmarked_raw_upper": 614800,
+    "direct_marked_raw_upper": 4918400
+  },
+  "placements_enumerated": 0,
+  "new_global_bound": false
+}

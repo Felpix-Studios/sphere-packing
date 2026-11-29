@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "cert": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/data/order_stat/OS24_far.json",
+  "D": 12,
+  "r": 4,
+  "dmax": "12247449/5000000",
+  "theta": "1",
+  "t": "1904157107049/1099511627776",
+  "bounds": [
+    {
+      "lo": "2",
+      "hi": "12247449/5000000",
+      "alpha": "1",
+      "m": "24686177/250000000",
+      "intervals": 532,
+      "least_room": 3.881126707436884e-09
+    },
+    {
+      "lo": "22403/10000",
+      "hi": "12247449/5000000",
+      "alpha": "1",
+      "m": "5238821/1000000000",
+      "intervals": 19,
+      "least_room": 6.294637885306996e-08
+    },
+    {
+      "lo": "23/10",
+      "hi": "12247449/5000000",
+      "alpha": "1",
+      "m": "-2429/500000000",
+      "intervals": 503,
+      "least_room": 1.7228248076766693e-09
+    }
+  ],
+  "pair_check": {
+    "closed": 23862,
+    "grad_closed": 15690,
+    "dropped": 4208,
+    "arb_calls": 41750,
+    "worst_margin": -2.1368978526774274e-10,
+    "seconds": 6.22
+  },
+  "total_seconds": 6.84
+}

@@ -1,0 +1,11361 @@
+{
+  "context": [
+    61,
+    286,
+    13
+  ],
+  "degrees": [
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "triangle_table": "0f2b0e718112a3e50a7d41d8d6cfe94f07a7008729bf5060daf12a3ae84ce99d",
+  "cover": {
+    "assignments": 19637,
+    "cases": 796,
+    "degree_rejected": 10240,
+    "union_rejected": 8601
+  },
+  "representatives": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    24,
+    29,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47,
+    50,
+    51,
+    52,
+    53,
+    56,
+    57,
+    58,
+    60,
+    61,
+    62,
+    63,
+    66,
+    67,
+    69,
+    70,
+    71,
+    74,
+    75,
+    79,
+    80,
+    85,
+    86,
+    89,
+    90,
+    91,
+    92,
+    94,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    134,
+    136,
+    137,
+    138,
+    139,
+    142,
+    144,
+    145,
+    146,
+    150,
+    151,
+    153,
+    159,
+    160,
+    162,
+    168,
+    169,
+    171,
+    174,
+    175,
+    177,
+    178,
+    179,
+    183,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    192,
+    193,
+    194,
+    198,
+    200,
+    201,
+    203,
+    204,
+    205,
+    206,
+    210,
+    211,
+    213,
+    214,
+    215,
+    219,
+    220,
+    221,
+    222,
+    223,
+    226,
+    231,
+    232,
+    241,
+    242,
+    243,
+    246,
+    247,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    256,
+    257,
+    259,
+    264,
+    266,
+    268,
+    271,
+    274,
+    275,
+    288,
+    290,
+    291,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    343,
+    344,
+    346,
+    350,
+    351,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    362,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380,
+    381,
+    382,
+    388,
+    389,
+    390,
+    391,
+    392,
+    396,
+    397,
+    398,
+    400,
+    401,
+    402,
+    403,
+    407,
+    408,
+    409,
+    411,
+    412,
+    416,
+    417,
+    419,
+    420,
+    421,
+    422,
+    424,
+    431,
+    432,
+    433,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    446,
+    452,
+    453,
+    454,
+    455,
+    456,
+    458,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    486,
+    488,
+    489,
+    491,
+    493,
+    495,
+    497,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    512,
+    514,
+    517,
+    519,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    545,
+    546,
+    549,
+    550,
+    551,
+    552,
+    554,
+    566,
+    567,
+    568,
+    569,
+    570,
+    571,
+    573,
+    574,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581,
+    584,
+    589,
+    594,
+    595,
+    596,
+    597,
+    599,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    614,
+    616,
+    617,
+    619,
+    624,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632,
+    633,
+    635,
+    638,
+    639,
+    640,
+    641,
+    642,
+    643,
+    645,
+    647,
+    658,
+    660,
+    661,
+    662,
+    663,
+    667,
+    668,
+    669,
+    673,
+    675,
+    676,
+    678,
+    679,
+    680,
+    685,
+    687,
+    688,
+    690,
+    691,
+    693,
+    694,
+    695,
+    698,
+    699,
+    716,
+    718,
+    720,
+    722,
+    723,
+    730,
+    733,
+    735,
+    736,
+    737,
+    747,
+    769,
+    771,
+    773,
+    775,
+    776,
+    777,
+    779,
+    780,
+    781,
+    795
+  ],
+  "maps": [
+    {
+      "case": 1,
+      "representative": 1,
+      "permutation": [
+        0,
+        1
+      ]
+    },
+    {
+      "case": 2,
+      "representative": 2,
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 3,
+      "representative": 3,
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 4,
+      "representative": 4,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 5,
+      "representative": 5,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 6,
+      "representative": 6,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 7,
+      "representative": 7,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 8,
+      "representative": 8,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 9,
+      "representative": 8,
+      "permutation": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 10,
+      "representative": 10,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 11,
+      "representative": 11,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 12,
+      "representative": 12,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 13,
+      "representative": 13,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 14,
+      "representative": 14,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 15,
+      "representative": 15,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 16,
+      "representative": 16,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 17,
+      "representative": 17,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 18,
+      "representative": 17,
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 19,
+      "representative": 19,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 20,
+      "representative": 19,
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 21,
+      "representative": 21,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 22,
+      "representative": 22,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 23,
+      "representative": 22,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 24,
+      "representative": 24,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 25,
+      "representative": 24,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "case": 26,
+      "representative": 24,
+      "permutation": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 27,
+      "representative": 24,
+      "permutation": [
+        2,
+        1,
+        0,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 28,
+      "representative": 24,
+      "permutation": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "case": 29,
+      "representative": 29,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 30,
+      "representative": 29,
+      "permutation": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ]
+    },
+    {
+      "case": 31,
+      "representative": 29,
+      "permutation": [
+        1,
+        0,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 32,
+      "representative": 29,
+      "permutation": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 33,
+      "representative": 29,
+      "permutation": [
+        4,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 34,
+      "representative": 34,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 35,
+      "representative": 35,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 36,
+      "representative": 36,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 37,
+      "representative": 37,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 38,
+      "representative": 38,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 39,
+      "representative": 39,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 40,
+      "representative": 40,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 41,
+      "representative": 41,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 42,
+      "representative": 42,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 43,
+      "representative": 42,
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "case": 44,
+      "representative": 44,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 45,
+      "representative": 45,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 46,
+      "representative": 46,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 47,
+      "representative": 47,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 48,
+      "representative": 47,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 49,
+      "representative": 46,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 50,
+      "representative": 50,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 51,
+      "representative": 51,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 52,
+      "representative": 52,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 53,
+      "representative": 53,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 54,
+      "representative": 51,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 55,
+      "representative": 50,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 56,
+      "representative": 56,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 57,
+      "representative": 57,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 58,
+      "representative": 58,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 59,
+      "representative": 56,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 60,
+      "representative": 60,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 61,
+      "representative": 61,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 62,
+      "representative": 62,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 63,
+      "representative": 63,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 64,
+      "representative": 63,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        5
+      ]
+    },
+    {
+      "case": 65,
+      "representative": 62,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        5
+      ]
+    },
+    {
+      "case": 66,
+      "representative": 66,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 67,
+      "representative": 67,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 68,
+      "representative": 66,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        5
+      ]
+    },
+    {
+      "case": 69,
+      "representative": 69,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 70,
+      "representative": 70,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 71,
+      "representative": 71,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 72,
+      "representative": 69,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        5
+      ]
+    },
+    {
+      "case": 73,
+      "representative": 67,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        5
+      ]
+    },
+    {
+      "case": 74,
+      "representative": 74,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 75,
+      "representative": 75,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 76,
+      "representative": 75,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 77,
+      "representative": 75,
+      "permutation": [
+        0,
+        4,
+        5,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 78,
+      "representative": 75,
+      "permutation": [
+        0,
+        4,
+        5,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 79,
+      "representative": 79,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 80,
+      "representative": 80,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 81,
+      "representative": 80,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 82,
+      "representative": 80,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 83,
+      "representative": 80,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 84,
+      "representative": 79,
+      "permutation": [
+        0,
+        4,
+        5,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 85,
+      "representative": 85,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 86,
+      "representative": 86,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 87,
+      "representative": 85,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 88,
+      "representative": 86,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 89,
+      "representative": 89,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 90,
+      "representative": 90,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 91,
+      "representative": 91,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 92,
+      "representative": 92,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 93,
+      "representative": 92,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 94,
+      "representative": 94,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 95,
+      "representative": 92,
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "case": 96,
+      "representative": 94,
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "case": 97,
+      "representative": 92,
+      "permutation": [
+        1,
+        2,
+        0,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 98,
+      "representative": 94,
+      "permutation": [
+        2,
+        0,
+        1,
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "case": 99,
+      "representative": 92,
+      "permutation": [
+        2,
+        0,
+        1,
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "case": 100,
+      "representative": 92,
+      "permutation": [
+        2,
+        1,
+        0,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 101,
+      "representative": 101,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 102,
+      "representative": 102,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 103,
+      "representative": 103,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 104,
+      "representative": 104,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 105,
+      "representative": 105,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 106,
+      "representative": 106,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 107,
+      "representative": 107,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 108,
+      "representative": 108,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 109,
+      "representative": 109,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 110,
+      "representative": 110,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 111,
+      "representative": 111,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 112,
+      "representative": 112,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 113,
+      "representative": 113,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 114,
+      "representative": 114,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 115,
+      "representative": 114,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 116,
+      "representative": 113,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 117,
+      "representative": 117,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 118,
+      "representative": 118,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 119,
+      "representative": 119,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 120,
+      "representative": 120,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 121,
+      "representative": 121,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 122,
+      "representative": 122,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 123,
+      "representative": 123,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 124,
+      "representative": 124,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 125,
+      "representative": 124,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 126,
+      "representative": 126,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 127,
+      "representative": 127,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 128,
+      "representative": 128,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 129,
+      "representative": 129,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 130,
+      "representative": 130,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 131,
+      "representative": 131,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 132,
+      "representative": 130,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 133,
+      "representative": 131,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 134,
+      "representative": 134,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 135,
+      "representative": 134,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 136,
+      "representative": 136,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 137,
+      "representative": 137,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 138,
+      "representative": 138,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 139,
+      "representative": 139,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 140,
+      "representative": 138,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 141,
+      "representative": 139,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 142,
+      "representative": 142,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 143,
+      "representative": 142,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 144,
+      "representative": 144,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 145,
+      "representative": 145,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 146,
+      "representative": 146,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 147,
+      "representative": 146,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 148,
+      "representative": 145,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 149,
+      "representative": 144,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 150,
+      "representative": 150,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 151,
+      "representative": 151,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 152,
+      "representative": 151,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 153,
+      "representative": 153,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 154,
+      "representative": 153,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 155,
+      "representative": 153,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 156,
+      "representative": 153,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 157,
+      "representative": 153,
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 158,
+      "representative": 153,
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 159,
+      "representative": 159,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 160,
+      "representative": 160,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 161,
+      "representative": 160,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 162,
+      "representative": 162,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 163,
+      "representative": 160,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 164,
+      "representative": 160,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 165,
+      "representative": 162,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 166,
+      "representative": 162,
+      "permutation": [
+        4,
+        5,
+        2,
+        3,
+        0,
+        1,
+        6
+      ]
+    },
+    {
+      "case": 167,
+      "representative": 162,
+      "permutation": [
+        4,
+        5,
+        2,
+        3,
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 168,
+      "representative": 168,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 169,
+      "representative": 169,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 170,
+      "representative": 169,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 171,
+      "representative": 171,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 172,
+      "representative": 171,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 173,
+      "representative": 171,
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 174,
+      "representative": 174,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 175,
+      "representative": 175,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 176,
+      "representative": 175,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 177,
+      "representative": 177,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 178,
+      "representative": 178,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 179,
+      "representative": 179,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 180,
+      "representative": 177,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 181,
+      "representative": 179,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 182,
+      "representative": 178,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 183,
+      "representative": 183,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 184,
+      "representative": 183,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 185,
+      "representative": 185,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 186,
+      "representative": 186,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 187,
+      "representative": 187,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 188,
+      "representative": 188,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 189,
+      "representative": 189,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 190,
+      "representative": 190,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 191,
+      "representative": 190,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 192,
+      "representative": 192,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 193,
+      "representative": 193,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 194,
+      "representative": 194,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 195,
+      "representative": 192,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 196,
+      "representative": 194,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 197,
+      "representative": 193,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 198,
+      "representative": 198,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 199,
+      "representative": 198,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 200,
+      "representative": 200,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 201,
+      "representative": 201,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 202,
+      "representative": 200,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 203,
+      "representative": 203,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 204,
+      "representative": 204,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 205,
+      "representative": 205,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 206,
+      "representative": 206,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 207,
+      "representative": 206,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 208,
+      "representative": 205,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 209,
+      "representative": 204,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 210,
+      "representative": 210,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 211,
+      "representative": 211,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 212,
+      "representative": 210,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 213,
+      "representative": 213,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 214,
+      "representative": 214,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 215,
+      "representative": 215,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 216,
+      "representative": 213,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 217,
+      "representative": 214,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 218,
+      "representative": 215,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 219,
+      "representative": 219,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 220,
+      "representative": 220,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 221,
+      "representative": 221,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 222,
+      "representative": 222,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 223,
+      "representative": 223,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 224,
+      "representative": 222,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 225,
+      "representative": 223,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 226,
+      "representative": 226,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 227,
+      "representative": 226,
+      "permutation": [
+        2,
+        1,
+        0,
+        6,
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "case": 228,
+      "representative": 226,
+      "permutation": [
+        3,
+        1,
+        2,
+        0,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 229,
+      "representative": 226,
+      "permutation": [
+        3,
+        1,
+        5,
+        6,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "case": 230,
+      "representative": 226,
+      "permutation": [
+        2,
+        1,
+        3,
+        5,
+        4,
+        6,
+        0
+      ]
+    },
+    {
+      "case": 231,
+      "representative": 231,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 232,
+      "representative": 232,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 233,
+      "representative": 232,
+      "permutation": [
+        0,
+        1,
+        6,
+        5,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 234,
+      "representative": 231,
+      "permutation": [
+        0,
+        1,
+        6,
+        5,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 235,
+      "representative": 231,
+      "permutation": [
+        3,
+        1,
+        2,
+        0,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 236,
+      "representative": 232,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 237,
+      "representative": 232,
+      "permutation": [
+        2,
+        1,
+        0,
+        6,
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "case": 238,
+      "representative": 231,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 239,
+      "representative": 232,
+      "permutation": [
+        5,
+        1,
+        6,
+        0,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 240,
+      "representative": 231,
+      "permutation": [
+        3,
+        1,
+        5,
+        6,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "case": 241,
+      "representative": 241,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 242,
+      "representative": 242,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 243,
+      "representative": 243,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 244,
+      "representative": 243,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 245,
+      "representative": 241,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 246,
+      "representative": 246,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 247,
+      "representative": 247,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 248,
+      "representative": 242,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 249,
+      "representative": 249,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 250,
+      "representative": 250,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 251,
+      "representative": 251,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 252,
+      "representative": 252,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 253,
+      "representative": 253,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 254,
+      "representative": 254,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 255,
+      "representative": 254,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 256,
+      "representative": 256,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 257,
+      "representative": 257,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 258,
+      "representative": 250,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 259,
+      "representative": 259,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 260,
+      "representative": 249,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 261,
+      "representative": 259,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 262,
+      "representative": 252,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 263,
+      "representative": 253,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 264,
+      "representative": 264,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 265,
+      "representative": 256,
+      "permutation": [
+        5,
+        1,
+        3,
+        2,
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 266,
+      "representative": 266,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 267,
+      "representative": 266,
+      "permutation": [
+        3,
+        1,
+        2,
+        0,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 268,
+      "representative": 268,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 269,
+      "representative": 268,
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 270,
+      "representative": 268,
+      "permutation": [
+        3,
+        4,
+        2,
+        0,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 271,
+      "representative": 271,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 272,
+      "representative": 268,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 273,
+      "representative": 271,
+      "permutation": [
+        1,
+        0,
+        2,
+        4,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 274,
+      "representative": 274,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 275,
+      "representative": 275,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 276,
+      "representative": 275,
+      "permutation": [
+        2,
+        1,
+        0,
+        6,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 277,
+      "representative": 274,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 278,
+      "representative": 275,
+      "permutation": [
+        0,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 279,
+      "representative": 274,
+      "permutation": [
+        0,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 280,
+      "representative": 274,
+      "permutation": [
+        2,
+        1,
+        0,
+        6,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 281,
+      "representative": 275,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 282,
+      "representative": 275,
+      "permutation": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ]
+    },
+    {
+      "case": 283,
+      "representative": 274,
+      "permutation": [
+        3,
+        4,
+        5,
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 284,
+      "representative": 275,
+      "permutation": [
+        1,
+        0,
+        6,
+        5,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 285,
+      "representative": 274,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 286,
+      "representative": 275,
+      "permutation": [
+        5,
+        6,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 287,
+      "representative": 274,
+      "permutation": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "case": 288,
+      "representative": 288,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 289,
+      "representative": 288,
+      "permutation": [
+        2,
+        1,
+        0,
+        6,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 290,
+      "representative": 290,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 291,
+      "representative": 291,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 292,
+      "representative": 288,
+      "permutation": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ]
+    },
+    {
+      "case": 293,
+      "representative": 290,
+      "permutation": [
+        1,
+        0,
+        6,
+        5,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 294,
+      "representative": 288,
+      "permutation": [
+        1,
+        0,
+        6,
+        5,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 295,
+      "representative": 288,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 296,
+      "representative": 291,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 297,
+      "representative": 290,
+      "permutation": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ]
+    },
+    {
+      "case": 298,
+      "representative": 291,
+      "permutation": [
+        3,
+        4,
+        5,
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 299,
+      "representative": 291,
+      "permutation": [
+        0,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 300,
+      "representative": 288,
+      "permutation": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "case": 301,
+      "representative": 288,
+      "permutation": [
+        4,
+        5,
+        6,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 302,
+      "representative": 290,
+      "permutation": [
+        0,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 303,
+      "representative": 288,
+      "permutation": [
+        0,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 304,
+      "representative": 288,
+      "permutation": [
+        6,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 305,
+      "representative": 288,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 306,
+      "representative": 290,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 307,
+      "representative": 291,
+      "permutation": [
+        2,
+        1,
+        0,
+        6,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 308,
+      "representative": 290,
+      "permutation": [
+        2,
+        1,
+        0,
+        6,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "case": 309,
+      "representative": 288,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "case": 310,
+      "representative": 291,
+      "permutation": [
+        4,
+        3,
+        2,
+        1,
+        0,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 311,
+      "representative": 291,
+      "permutation": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "case": 312,
+      "representative": 288,
+      "permutation": [
+        3,
+        4,
+        5,
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 313,
+      "representative": 288,
+      "permutation": [
+        5,
+        6,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 314,
+      "representative": 290,
+      "permutation": [
+        5,
+        6,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "case": 315,
+      "representative": 288,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 316,
+      "representative": 316,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 317,
+      "representative": 317,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 318,
+      "representative": 318,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 319,
+      "representative": 319,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 320,
+      "representative": 320,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 321,
+      "representative": 321,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 322,
+      "representative": 322,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 323,
+      "representative": 323,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 324,
+      "representative": 324,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 325,
+      "representative": 325,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 326,
+      "representative": 326,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 327,
+      "representative": 327,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 328,
+      "representative": 328,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 329,
+      "representative": 329,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 330,
+      "representative": 330,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 331,
+      "representative": 331,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 332,
+      "representative": 331,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 333,
+      "representative": 330,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 334,
+      "representative": 334,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 335,
+      "representative": 335,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 336,
+      "representative": 336,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 337,
+      "representative": 337,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 338,
+      "representative": 338,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 339,
+      "representative": 339,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 340,
+      "representative": 340,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 341,
+      "representative": 340,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 342,
+      "representative": 335,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 343,
+      "representative": 343,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 344,
+      "representative": 344,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 345,
+      "representative": 337,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 346,
+      "representative": 346,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 347,
+      "representative": 336,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 348,
+      "representative": 346,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 349,
+      "representative": 339,
+      "permutation": [
+        6,
+        1,
+        4,
+        3,
+        2,
+        5,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 350,
+      "representative": 350,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 351,
+      "representative": 351,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 352,
+      "representative": 351,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 353,
+      "representative": 353,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 354,
+      "representative": 354,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 355,
+      "representative": 355,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 356,
+      "representative": 356,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 357,
+      "representative": 357,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 358,
+      "representative": 358,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 359,
+      "representative": 359,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 360,
+      "representative": 360,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 361,
+      "representative": 359,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 362,
+      "representative": 362,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 363,
+      "representative": 362,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 364,
+      "representative": 364,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 365,
+      "representative": 365,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 366,
+      "representative": 366,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 367,
+      "representative": 367,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 368,
+      "representative": 368,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 369,
+      "representative": 369,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 370,
+      "representative": 370,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 371,
+      "representative": 371,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 372,
+      "representative": 372,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 373,
+      "representative": 373,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 374,
+      "representative": 374,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 375,
+      "representative": 375,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 376,
+      "representative": 376,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 377,
+      "representative": 377,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 378,
+      "representative": 378,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 379,
+      "representative": 379,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 380,
+      "representative": 380,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 381,
+      "representative": 381,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 382,
+      "representative": 382,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 383,
+      "representative": 381,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 384,
+      "representative": 380,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 385,
+      "representative": 382,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 386,
+      "representative": 382,
+      "permutation": [
+        4,
+        5,
+        3,
+        2,
+        0,
+        1,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 387,
+      "representative": 382,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 388,
+      "representative": 388,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 389,
+      "representative": 389,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 390,
+      "representative": 390,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 391,
+      "representative": 391,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 392,
+      "representative": 392,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 393,
+      "representative": 391,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 394,
+      "representative": 390,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 395,
+      "representative": 392,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 396,
+      "representative": 396,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 397,
+      "representative": 397,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 398,
+      "representative": 398,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 399,
+      "representative": 398,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 400,
+      "representative": 400,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 401,
+      "representative": 401,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 402,
+      "representative": 402,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 403,
+      "representative": 403,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 404,
+      "representative": 403,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 405,
+      "representative": 403,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 406,
+      "representative": 403,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 407,
+      "representative": 407,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 408,
+      "representative": 408,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 409,
+      "representative": 409,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 410,
+      "representative": 409,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 411,
+      "representative": 411,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 412,
+      "representative": 412,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 413,
+      "representative": 412,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 414,
+      "representative": 412,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 415,
+      "representative": 412,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 416,
+      "representative": 416,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 417,
+      "representative": 417,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 418,
+      "representative": 417,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 419,
+      "representative": 419,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 420,
+      "representative": 420,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 421,
+      "representative": 421,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 422,
+      "representative": 422,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 423,
+      "representative": 417,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 424,
+      "representative": 424,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 425,
+      "representative": 424,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 426,
+      "representative": 417,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 427,
+      "representative": 424,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 428,
+      "representative": 424,
+      "permutation": [
+        4,
+        1,
+        3,
+        2,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 429,
+      "representative": 421,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 430,
+      "representative": 420,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 431,
+      "representative": 431,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 432,
+      "representative": 432,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 433,
+      "representative": 433,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 434,
+      "representative": 432,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 435,
+      "representative": 433,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 436,
+      "representative": 436,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 437,
+      "representative": 437,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 438,
+      "representative": 438,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 439,
+      "representative": 439,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 440,
+      "representative": 440,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 441,
+      "representative": 441,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 442,
+      "representative": 442,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 443,
+      "representative": 443,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 444,
+      "representative": 444,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 445,
+      "representative": 440,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 446,
+      "representative": 446,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 447,
+      "representative": 443,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 448,
+      "representative": 439,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 449,
+      "representative": 442,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 450,
+      "representative": 438,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 451,
+      "representative": 437,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 452,
+      "representative": 452,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 453,
+      "representative": 453,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 454,
+      "representative": 454,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 455,
+      "representative": 455,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 456,
+      "representative": 456,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 457,
+      "representative": 453,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 458,
+      "representative": 458,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 459,
+      "representative": 455,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 460,
+      "representative": 452,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 461,
+      "representative": 461,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 462,
+      "representative": 462,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 463,
+      "representative": 463,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 464,
+      "representative": 464,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 465,
+      "representative": 465,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 466,
+      "representative": 466,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 467,
+      "representative": 467,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 468,
+      "representative": 468,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 469,
+      "representative": 469,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 470,
+      "representative": 470,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 471,
+      "representative": 471,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 472,
+      "representative": 472,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 473,
+      "representative": 473,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 474,
+      "representative": 474,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 475,
+      "representative": 475,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 476,
+      "representative": 476,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 477,
+      "representative": 477,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 478,
+      "representative": 478,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 479,
+      "representative": 479,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 480,
+      "representative": 480,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 481,
+      "representative": 481,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 482,
+      "representative": 482,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 483,
+      "representative": 483,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 484,
+      "representative": 484,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 485,
+      "representative": 482,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 486,
+      "representative": 486,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 487,
+      "representative": 479,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 488,
+      "representative": 488,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 489,
+      "representative": 489,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 490,
+      "representative": 484,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 491,
+      "representative": 491,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 492,
+      "representative": 481,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 493,
+      "representative": 493,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 494,
+      "representative": 478,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 495,
+      "representative": 495,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 496,
+      "representative": 488,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 497,
+      "representative": 497,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 498,
+      "representative": 493,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 499,
+      "representative": 486,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 500,
+      "representative": 491,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 501,
+      "representative": 483,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 502,
+      "representative": 480,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 503,
+      "representative": 503,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 504,
+      "representative": 504,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 505,
+      "representative": 505,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 506,
+      "representative": 506,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 507,
+      "representative": 507,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 508,
+      "representative": 508,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 509,
+      "representative": 509,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 510,
+      "representative": 510,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 511,
+      "representative": 508,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 512,
+      "representative": 512,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 513,
+      "representative": 512,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 514,
+      "representative": 514,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 515,
+      "representative": 512,
+      "permutation": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 516,
+      "representative": 512,
+      "permutation": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 517,
+      "representative": 517,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 518,
+      "representative": 512,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 519,
+      "representative": 519,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 520,
+      "representative": 519,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 521,
+      "representative": 512,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 522,
+      "representative": 519,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 523,
+      "representative": 519,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 524,
+      "representative": 512,
+      "permutation": [
+        5,
+        4,
+        6,
+        7,
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 525,
+      "representative": 512,
+      "permutation": [
+        5,
+        4,
+        6,
+        7,
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 526,
+      "representative": 517,
+      "permutation": [
+        0,
+        1,
+        6,
+        7,
+        4,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 527,
+      "representative": 527,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 528,
+      "representative": 528,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 529,
+      "representative": 529,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 530,
+      "representative": 530,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 531,
+      "representative": 531,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 532,
+      "representative": 532,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 533,
+      "representative": 530,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 534,
+      "representative": 531,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 535,
+      "representative": 532,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 536,
+      "representative": 536,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 537,
+      "representative": 537,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 538,
+      "representative": 538,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 539,
+      "representative": 539,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 540,
+      "representative": 540,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 541,
+      "representative": 541,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 542,
+      "representative": 539,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 543,
+      "representative": 540,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 544,
+      "representative": 541,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 545,
+      "representative": 545,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 546,
+      "representative": 546,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 547,
+      "representative": 545,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 548,
+      "representative": 546,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 549,
+      "representative": 549,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 550,
+      "representative": 550,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 551,
+      "representative": 551,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 552,
+      "representative": 552,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 553,
+      "representative": 552,
+      "permutation": [
+        0,
+        7,
+        2,
+        3,
+        5,
+        4,
+        6,
+        1
+      ]
+    },
+    {
+      "case": 554,
+      "representative": 554,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 555,
+      "representative": 551,
+      "permutation": [
+        0,
+        7,
+        2,
+        3,
+        5,
+        4,
+        6,
+        1
+      ]
+    },
+    {
+      "case": 556,
+      "representative": 551,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        7,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 557,
+      "representative": 552,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 558,
+      "representative": 554,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 559,
+      "representative": 552,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 560,
+      "representative": 551,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 561,
+      "representative": 554,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        7,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 562,
+      "representative": 552,
+      "permutation": [
+        5,
+        7,
+        2,
+        3,
+        0,
+        1,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 563,
+      "representative": 554,
+      "permutation": [
+        4,
+        5,
+        2,
+        3,
+        7,
+        0,
+        6,
+        1
+      ]
+    },
+    {
+      "case": 564,
+      "representative": 551,
+      "permutation": [
+        4,
+        5,
+        2,
+        3,
+        7,
+        0,
+        6,
+        1
+      ]
+    },
+    {
+      "case": 565,
+      "representative": 554,
+      "permutation": [
+        1,
+        4,
+        2,
+        3,
+        5,
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "case": 566,
+      "representative": 566,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 567,
+      "representative": 567,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 568,
+      "representative": 568,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 569,
+      "representative": 569,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 570,
+      "representative": 570,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 571,
+      "representative": 571,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 572,
+      "representative": 566,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 573,
+      "representative": 573,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 574,
+      "representative": 574,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 575,
+      "representative": 575,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 576,
+      "representative": 576,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 577,
+      "representative": 577,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 578,
+      "representative": 578,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 579,
+      "representative": 579,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 580,
+      "representative": 580,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 581,
+      "representative": 581,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 582,
+      "representative": 573,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 583,
+      "representative": 574,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 584,
+      "representative": 584,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 585,
+      "representative": 578,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 586,
+      "representative": 579,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 587,
+      "representative": 570,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 588,
+      "representative": 571,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 589,
+      "representative": 589,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 590,
+      "representative": 567,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 591,
+      "representative": 568,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 592,
+      "representative": 584,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 593,
+      "representative": 577,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 594,
+      "representative": 594,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 595,
+      "representative": 595,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 596,
+      "representative": 596,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 597,
+      "representative": 597,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 598,
+      "representative": 595,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 599,
+      "representative": 599,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 600,
+      "representative": 599,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 601,
+      "representative": 596,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 602,
+      "representative": 602,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 603,
+      "representative": 603,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 604,
+      "representative": 604,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 605,
+      "representative": 605,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 606,
+      "representative": 606,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 607,
+      "representative": 607,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 608,
+      "representative": 608,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 609,
+      "representative": 609,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 610,
+      "representative": 610,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 611,
+      "representative": 611,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 612,
+      "representative": 610,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 613,
+      "representative": 611,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 614,
+      "representative": 614,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 615,
+      "representative": 614,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 616,
+      "representative": 616,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 617,
+      "representative": 617,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 618,
+      "representative": 614,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 619,
+      "representative": 619,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 620,
+      "representative": 619,
+      "permutation": [
+        5,
+        4,
+        2,
+        3,
+        1,
+        0,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 621,
+      "representative": 614,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 622,
+      "representative": 619,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 623,
+      "representative": 619,
+      "permutation": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 624,
+      "representative": 624,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 625,
+      "representative": 625,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 626,
+      "representative": 626,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 627,
+      "representative": 627,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 628,
+      "representative": 628,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 629,
+      "representative": 629,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 630,
+      "representative": 630,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 631,
+      "representative": 631,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 632,
+      "representative": 632,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 633,
+      "representative": 633,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 634,
+      "representative": 630,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 635,
+      "representative": 635,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 636,
+      "representative": 632,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 637,
+      "representative": 629,
+      "permutation": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "case": 638,
+      "representative": 638,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 639,
+      "representative": 639,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 640,
+      "representative": 640,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 641,
+      "representative": 641,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 642,
+      "representative": 642,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 643,
+      "representative": 643,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 644,
+      "representative": 643,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 645,
+      "representative": 645,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 646,
+      "representative": 645,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 647,
+      "representative": 647,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 648,
+      "representative": 643,
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "case": 649,
+      "representative": 645,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 650,
+      "representative": 647,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 651,
+      "representative": 645,
+      "permutation": [
+        0,
+        3,
+        1,
+        2,
+        4,
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "case": 652,
+      "representative": 647,
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        7,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 653,
+      "representative": 645,
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        7,
+        5,
+        6
+      ]
+    },
+    {
+      "case": 654,
+      "representative": 645,
+      "permutation": [
+        0,
+        3,
+        2,
+        1,
+        4,
+        7,
+        6,
+        5
+      ]
+    },
+    {
+      "case": 655,
+      "representative": 643,
+      "permutation": [
+        0,
+        5,
+        6,
+        7,
+        4,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 656,
+      "representative": 643,
+      "permutation": [
+        0,
+        6,
+        5,
+        7,
+        4,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "case": 657,
+      "representative": 643,
+      "permutation": [
+        0,
+        6,
+        7,
+        5,
+        4,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "case": 658,
+      "representative": 658,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 659,
+      "representative": 658,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 660,
+      "representative": 660,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 661,
+      "representative": 661,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 662,
+      "representative": 662,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 663,
+      "representative": 663,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 664,
+      "representative": 662,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 665,
+      "representative": 661,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 666,
+      "representative": 663,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 667,
+      "representative": 667,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 668,
+      "representative": 668,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 669,
+      "representative": 669,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 670,
+      "representative": 668,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 671,
+      "representative": 667,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 672,
+      "representative": 669,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 673,
+      "representative": 673,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 674,
+      "representative": 673,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 675,
+      "representative": 675,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 676,
+      "representative": 676,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 677,
+      "representative": 676,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 678,
+      "representative": 678,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 679,
+      "representative": 679,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 680,
+      "representative": 680,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 681,
+      "representative": 676,
+      "permutation": [
+        0,
+        7,
+        5,
+        6,
+        4,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "case": 682,
+      "representative": 680,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 683,
+      "representative": 679,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 684,
+      "representative": 676,
+      "permutation": [
+        0,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "case": 685,
+      "representative": 685,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 686,
+      "representative": 685,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 687,
+      "representative": 687,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 688,
+      "representative": 688,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 689,
+      "representative": 688,
+      "permutation": [
+        4,
+        1,
+        2,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 690,
+      "representative": 690,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 691,
+      "representative": 691,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 692,
+      "representative": 691,
+      "permutation": [
+        4,
+        2,
+        1,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 693,
+      "representative": 693,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 694,
+      "representative": 694,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 695,
+      "representative": 695,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 696,
+      "representative": 694,
+      "permutation": [
+        4,
+        2,
+        1,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 697,
+      "representative": 695,
+      "permutation": [
+        4,
+        2,
+        1,
+        3,
+        0,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 698,
+      "representative": 698,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 699,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 700,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 701,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 702,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 703,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 704,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 705,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 706,
+      "representative": 699,
+      "permutation": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 707,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 708,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 709,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 710,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 711,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 712,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 713,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 714,
+      "representative": 699,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 715,
+      "representative": 698,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        7,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 716,
+      "representative": 716,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 717,
+      "representative": 716,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 718,
+      "representative": 718,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 719,
+      "representative": 718,
+      "permutation": [
+        5,
+        6,
+        4,
+        3,
+        2,
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "case": 720,
+      "representative": 720,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 721,
+      "representative": 716,
+      "permutation": [
+        5,
+        6,
+        4,
+        3,
+        2,
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "case": 722,
+      "representative": 722,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 723,
+      "representative": 723,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 724,
+      "representative": 718,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 725,
+      "representative": 718,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 726,
+      "representative": 720,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 727,
+      "representative": 716,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 728,
+      "representative": 723,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 729,
+      "representative": 722,
+      "permutation": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 730,
+      "representative": 730,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 731,
+      "representative": 720,
+      "permutation": [
+        5,
+        6,
+        4,
+        3,
+        2,
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "case": 732,
+      "representative": 720,
+      "permutation": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "case": 733,
+      "representative": 733,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 734,
+      "representative": 733,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 735,
+      "representative": 735,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 736,
+      "representative": 736,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 737,
+      "representative": 737,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 738,
+      "representative": 737,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 739,
+      "representative": 733,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 740,
+      "representative": 737,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 741,
+      "representative": 736,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 742,
+      "representative": 735,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 743,
+      "representative": 733,
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        6,
+        4,
+        7,
+        5
+      ]
+    },
+    {
+      "case": 744,
+      "representative": 737,
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        6,
+        4,
+        7,
+        5
+      ]
+    },
+    {
+      "case": 745,
+      "representative": 735,
+      "permutation": [
+        4,
+        5,
+        6,
+        7,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 746,
+      "representative": 736,
+      "permutation": [
+        5,
+        4,
+        7,
+        6,
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "case": 747,
+      "representative": 747,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 748,
+      "representative": 747,
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "case": 749,
+      "representative": 736,
+      "permutation": [
+        5,
+        7,
+        4,
+        6,
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "case": 750,
+      "representative": 735,
+      "permutation": [
+        7,
+        5,
+        6,
+        4,
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "case": 751,
+      "representative": 736,
+      "permutation": [
+        4,
+        5,
+        6,
+        7,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "case": 752,
+      "representative": 735,
+      "permutation": [
+        5,
+        4,
+        7,
+        6,
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "case": 753,
+      "representative": 747,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 754,
+      "representative": 747,
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        6,
+        4,
+        7,
+        5
+      ]
+    },
+    {
+      "case": 755,
+      "representative": 735,
+      "permutation": [
+        5,
+        7,
+        4,
+        6,
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "case": 756,
+      "representative": 736,
+      "permutation": [
+        7,
+        5,
+        6,
+        4,
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "case": 757,
+      "representative": 737,
+      "permutation": [
+        2,
+        0,
+        3,
+        1,
+        5,
+        7,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 758,
+      "representative": 733,
+      "permutation": [
+        2,
+        0,
+        3,
+        1,
+        5,
+        7,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 759,
+      "representative": 736,
+      "permutation": [
+        2,
+        0,
+        3,
+        1,
+        5,
+        7,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 760,
+      "representative": 735,
+      "permutation": [
+        2,
+        0,
+        3,
+        1,
+        5,
+        7,
+        4,
+        6
+      ]
+    },
+    {
+      "case": 761,
+      "representative": 737,
+      "permutation": [
+        3,
+        1,
+        2,
+        0,
+        6,
+        7,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 762,
+      "representative": 733,
+      "permutation": [
+        3,
+        1,
+        2,
+        0,
+        6,
+        7,
+        4,
+        5
+      ]
+    },
+    {
+      "case": 763,
+      "representative": 737,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 764,
+      "representative": 737,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        7,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 765,
+      "representative": 735,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 766,
+      "representative": 736,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 767,
+      "representative": 733,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 768,
+      "representative": 733,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        7,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 769,
+      "representative": 769,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 770,
+      "representative": 769,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 771,
+      "representative": 771,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 772,
+      "representative": 771,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 773,
+      "representative": 773,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 774,
+      "representative": 769,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 775,
+      "representative": 775,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 776,
+      "representative": 776,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 777,
+      "representative": 777,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 778,
+      "representative": 775,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 779,
+      "representative": 779,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 780,
+      "representative": 780,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 781,
+      "representative": 781,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": 782,
+      "representative": 779,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        7,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 783,
+      "representative": 769,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        7,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 784,
+      "representative": 779,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 785,
+      "representative": 780,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 786,
+      "representative": 781,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 787,
+      "representative": 779,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 788,
+      "representative": 775,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 789,
+      "representative": 776,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 790,
+      "representative": 777,
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        4,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "case": 791,
+      "representative": 775,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        7,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 792,
+      "representative": 773,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 793,
+      "representative": 771,
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        7,
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "case": 794,
+      "representative": 771,
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        7,
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "case": 795,
+      "representative": 795,
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "case": 1,
+      "model": "analytic_K2",
+      "checked_receipt": "k2-exclusions.json"
+    },
+    {
+      "case": 2,
+      "model": "scalar",
+      "dual": [
+        [
+          1,
+          3
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          34,
+          1
+        ]
+      ],
+      "matrix_sha256": "40473de877d4ebf9cf076573ae431a519ca20bcbe0f444913081b1c1b005d1bf",
+      "width": 24,
+      "height": 43
+    },
+    {
+      "case": 3,
+      "model": "scalar",
+      "dual": [
+        [
+          1,
+          3
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          34,
+          1
+        ]
+      ],
+      "matrix_sha256": "9ec21ddc449f972f0d73a8b7de178d4445c083ba17a98bc29efe91cd99891842",
+      "width": 28,
+      "height": 49
+    }
+  ],
+  "status": "FIRST_W286_REPRESENTATIVE_UNRESOLVED",
+  "case": 4,
+  "necessary_pattern": {
+    "u": 4,
+    "h": 18,
+    "catalog_graph": 3,
+    "ambient": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "ext": [
+      4,
+      4,
+      4,
+      1
+    ],
+    "degrees_U": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "independent": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "allowed_unions": [
+      [
+        1,
+        [
+          4
+        ]
+      ],
+      [
+        2,
+        [
+          4
+        ]
+      ],
+      [
+        3,
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      [
+        4,
+        [
+          4
+        ]
+      ],
+      [
+        5,
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      [
+        6,
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      [
+        7,
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      [
+        8,
+        [
+          1
+        ]
+      ]
+    ],
+    "hdeg": [
+      7,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      5,
+      4,
+      4,
+      4
+    ],
+    "u_edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "T": 13,
+    "alphaH": 5,
+    "eh": 45,
+    "H_incidence_budgets": [
+      4,
+      4,
+      4,
+      2
+    ]
+  },
+  "last_matrix_sha256": "2e3767ebc31c2ab7174fe091c7a9a85e7bc5e1725bb92a54f553326448e64a7d",
+  "last_matrix_shape": [
+    1188,
+    491
+  ]
+}

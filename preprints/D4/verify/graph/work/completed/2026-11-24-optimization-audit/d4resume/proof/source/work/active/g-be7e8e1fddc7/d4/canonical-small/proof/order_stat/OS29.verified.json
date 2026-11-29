@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "cert": "<repo>/work/active/g-be7e8e1fddc7/d4/canonical-small/source/data/order_stat/OS29.json",
+  "cert_sha256": "841bcd11deb455161f1b9bd098c6811f801ec9cb1e271f335d0b70225042a525",
+  "D": 12,
+  "r": 4,
+  "dmax": "12247449/5000000",
+  "theta": "1",
+  "t": "2618919086263/274877906944",
+  "bounds": [
+    {
+      "lo": "2",
+      "hi": "12247449/5000000",
+      "alpha": "1",
+      "m": "-13433759/250000000",
+      "intervals": 139,
+      "least_room": 5.650515544574911e-09
+    }
+  ],
+  "pair_check": {
+    "closed": 8996,
+    "grad_closed": 1167,
+    "dropped": 2265,
+    "arb_calls": 4956,
+    "worst_margin": -8.73482777033733e-10,
+    "seconds": 2.05
+  },
+  "total_seconds": 2.12
+}

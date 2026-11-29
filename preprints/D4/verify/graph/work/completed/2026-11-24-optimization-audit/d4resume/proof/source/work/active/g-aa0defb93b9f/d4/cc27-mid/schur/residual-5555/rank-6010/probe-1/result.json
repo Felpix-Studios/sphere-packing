@@ -1,0 +1,363 @@
+{
+  "source": 5975,
+  "status": "SCOPED SURVIVOR",
+  "exact_credit": "19325176965500659/2500000000000000000000",
+  "anchor_controls": [
+    {
+      "row": [
+        72,
+        498,
+        31,
+        1045
+      ],
+      "degrees": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        6,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        6,
+        3
+      ],
+      "rank_and_balanced_floor": 635,
+      "old_nonneighbor_floor": 588,
+      "new_nonneighbor_floor": 635,
+      "budget": 609,
+      "rank_minorant_triangle_floor": 34
+    },
+    {
+      "row": [
+        72,
+        493,
+        26,
+        1045
+      ],
+      "degrees": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "histogram": [
+        0,
+        1,
+        1,
+        8
+      ],
+      "rank_and_balanced_floor": 633,
+      "old_nonneighbor_floor": 602,
+      "new_nonneighbor_floor": 635,
+      "budget": 604,
+      "rank_minorant_triangle_floor": 30
+    }
+  ],
+  "slots": 967,
+  "minorant_exclusions": 33,
+  "outside_minorant_range_retained": 702,
+  "slots_entered": 934,
+  "search_nodes": 274007,
+  "ties": [
+    {
+      "row": [
+        69,
+        424,
+        31,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        5,
+        5,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "signature": [
+        6,
+        2,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank_and_balanced_floor": 638,
+      "old_nonneighbor_floor": 598,
+      "new_nonneighbor_floor": 638,
+      "budget": 694,
+      "rank_minorant_triangle_floor": 7
+    },
+    {
+      "row": [
+        69,
+        424,
+        31,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "signature": [
+        6,
+        2,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank_and_balanced_floor": 636,
+      "old_nonneighbor_floor": 598,
+      "new_nonneighbor_floor": 636,
+      "budget": 694,
+      "rank_minorant_triangle_floor": 7
+    },
+    {
+      "row": [
+        69,
+        422,
+        29,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "signature": null,
+      "rank_and_balanced_floor": 636,
+      "old_nonneighbor_floor": 608,
+      "new_nonneighbor_floor": 636,
+      "budget": 692,
+      "rank_minorant_triangle_floor": 5
+    },
+    {
+      "row": [
+        69,
+        409,
+        16,
+        1056
+      ],
+      "degrees": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "histogram": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "signature": [
+        3,
+        1,
+        [
+          0,
+          0
+        ]
+      ],
+      "rank_and_balanced_floor": 630,
+      "old_nonneighbor_floor": 661,
+      "new_nonneighbor_floor": 661,
+      "budget": 679,
+      "rank_minorant_triangle_floor": -6
+    }
+  ],
+  "maximum_degree_cap": 22,
+  "neighbor_floor_strictly_above_paid": [
+    [
+      12,
+      10,
+      9
+    ],
+    [
+      13,
+      13,
+      11
+    ],
+    [
+      14,
+      17,
+      13
+    ],
+    [
+      15,
+      21,
+      15
+    ],
+    [
+      16,
+      26,
+      18
+    ],
+    [
+      17,
+      31,
+      21
+    ],
+    [
+      18,
+      36,
+      24
+    ],
+    [
+      19,
+      42,
+      27
+    ],
+    [
+      20,
+      48,
+      30
+    ],
+    [
+      21,
+      54,
+      34
+    ],
+    [
+      22,
+      61,
+      38
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "cert": "<repo>/work/active/g-aa0defb93b9f/d4/cc27-mid/review-recovery/coordinator-replay-2/tmp/cc27-replay-ugylgs9u/data/order_stat/OS29.json",
+  "D": 12,
+  "r": 4,
+  "dmax": "12247449/5000000",
+  "theta": "1",
+  "t": "2618919086263/274877906944",
+  "bounds": [
+    {
+      "lo": "2",
+      "hi": "12247449/5000000",
+      "alpha": "1",
+      "m": "-13433759/250000000",
+      "intervals": 139,
+      "least_room": 5.650515544574911e-09
+    }
+  ],
+  "pair_check": {
+    "closed": 8996,
+    "grad_closed": 1167,
+    "dropped": 2265,
+    "arb_calls": 4956,
+    "worst_margin": -8.73482777033733e-10,
+    "seconds": 2.15
+  },
+  "total_seconds": 2.23
+}

@@ -1,0 +1,69 @@
+{
+  "status": "EXACT_C5_T12_FREEPART_EXCLUSION_PASS",
+  "n": 22,
+  "E": 61,
+  "T": 12,
+  "alpha_upper": 5,
+  "minimum_degree": 4,
+  "maximum_degree": 7,
+  "U_graph": "C5",
+  "U_ambient_degrees": [
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "triangle_floor_inputs": {
+    "13,3": 11,
+    "14,3": 14,
+    "15,4": 7,
+    "16,4": 9,
+    "17,4": 11
+  },
+  "deletion_inputs": {
+    "21,5,54": 9,
+    "21,5,55": 8
+  },
+  "attached_H_vertices": 10,
+  "unattached_H_vertices": 7,
+  "unattached_triangle_incidence": 26,
+  "degree6_incidence4_vertices_lower": 5,
+  "attached_neighbor_incidence_caps": {
+    "4": 1,
+    "5": 2,
+    "6": 3
+  },
+  "controls": {
+    "status": "EXACT_TRIANGLE_ONE_NEIGHBOR_CONTROLS_PASS",
+    "graphs": 32768,
+    "vertex_checks": 56700,
+    "neighbor_checks": 116280,
+    "equality_checks": 90660
+  },
+  "survivors": 0,
+  "uses_SAT_refutation": false,
+  "triangle_table_sha256": "83085c80f236de8395b57de7f1fb2da148f4396c62d88f607f2586dc9a9b38b4",
+  "inputs": {
+    "source": {
+      "path": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/c5_t12_freepart_rule.py",
+      "sha256": "3fce6932335ecf2e51f611f4b3c7249951b542d44b1a092b046144de5c27d57a"
+    },
+    "proof_text": {
+      "path": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/C5_T12_FREEPART_PROOF.md",
+      "sha256": "00425e4575b5b9a528ba340697c150fcfc9a2f9cf92d822a30fe178024efa401"
+    },
+    "neighbor_lemma_proof": {
+      "path": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/TRIANGLE_ONE_NEIGHBOR_PROOF.md",
+      "sha256": "b93b2a1940c7ecc87606bbd8ffcbdb1932cfec32f908b5bb107c3a46f8cb0670"
+    },
+    "neighbor_control_source": {
+      "path": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/triangle_one_neighbor_controls.cpp",
+      "sha256": "6c152e6840fa0813b104d4bec98433e3d57b8c3159fcebff3562737ee745cdb1"
+    },
+    "seed_source": {
+      "path": "<repo>/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/D4/seeded_triangle_table_v6.py",
+      "sha256": "e0bc79a050de358c0d7907a62e962b4692b27afcb8bd411b820a5671ef40c22d"
+    }
+  }
+}

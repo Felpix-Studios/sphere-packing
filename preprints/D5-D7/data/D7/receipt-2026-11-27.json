@@ -1,0 +1,65 @@
+{
+  "status": "VERIFIED",
+  "verifier_version": "d7-bonferroni-v1",
+  "verifier_sha256": "b3300575cfdc121988dd839f19ad8c8293bcbee53ea7da1c7e6d2604161d1c28",
+  "certificate_path": "<repo>/work/active/g-eb7e44ee05b5/d7-exact/certs/D7_BONF_z160c_r2.json",
+  "certificate_sha256": "21242eac20d171a49de767ffd794ed989f19e8e35b43c19d4662c314026df204",
+  "certificate_type": "d7_coupled_nested_bonferroni_v1",
+  "dimension": 7,
+  "R_sq": "8/5",
+  "shells": [
+    "107/50",
+    "231/100"
+  ],
+  "d_end_basis": "253/100",
+  "degs": [
+    10,
+    6
+  ],
+  "D": 14,
+  "rs": [
+    4,
+    3,
+    3
+  ],
+  "exact_U7_bound": "89062492019642180301/9223372036854775808",
+  "exact_U7_float": 9.656174733466896,
+  "claimed_density_bound": "7968534799/25000000000",
+  "claimed_density_float": 0.31874139196,
+  "arb_cell_volume_lb": "[14.823195510633635913508967163651222907220966652690335825956125709 +/- 7.16e-64]",
+  "arb_density_enclosure": "[0.3187413919584357675742271620031916225015639633436991704124741233 +/- 4.86e-65]",
+  "arb_density_upper_f64": 0.3187413919584358,
+  "partition": {
+    "n_pd": 1,
+    "n_pu": 8,
+    "n_t": 12
+  },
+  "components": 3504,
+  "components_reused_from_checkpoint": 0,
+  "checks": {
+    "ldlt_psd": {
+      "passed": true,
+      "seconds": 0.019546031951904297
+    },
+    "condition_D": {
+      "passed": true,
+      "max_upper_bound": -5.989528368543079e-08,
+      "boxes": 13,
+      "seconds": 0.0033910274505615234
+    },
+    "condition_P": {
+      "passed": true,
+      "total_boxes": 393294
+    },
+    "condition_T": {
+      "passed": true,
+      "total_boxes": 5972646,
+      "boxes_by_shell": [
+        5843296,
+        129350
+      ]
+    },
+    "P_and_T_seconds": 1307.1768941879272
+  },
+  "total_seconds": 1307.3491492271423
+}

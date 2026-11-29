@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "owner": "p-818ccf6f55a9",
+  "goal": "g-a74ebb3957e4",
+  "fleet": "f-b29b10391140",
+  "wrapper_pid": 31934,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "/bin/zsh",
+    "-c",
+    "\"$1\" -B \"$2/w286_profiles.py\" generate \"$3\" --anchors \"$4\" && \"$1\" -B \"$2/w286_profiles.py\" verify \"$3\" --anchors \"$4\"",
+    "w286",
+    "python3",
+    "work/active/g-a74ebb3957e4/D4",
+    "work/active/g-a74ebb3957e4/D4/w286-3-anchor-batch-v1",
+    "3"
+  ],
+  "log": "<repo>/work/active/g-a74ebb3957e4/D4/w286-3-anchor-batch-v1/run.log",
+  "stop_file": "<repo>/work/active/g-a74ebb3957e4/D4/w286-3-anchor-batch-v1/STOP",
+  "max_bytes": 67108864,
+  "minimum_free_bytes": 2147483648,
+  "max_rss_bytes": 1073741824,
+  "peak_bytes": 9558201,
+  "peak_rss_bytes": 428277760,
+  "min_free_bytes": 39693742080,
+  "child_pid": 31961,
+  "child_created": 1795720167.09821,
+  "reason": null,
+  "child_returncode": 0,
+  "elapsed_seconds": 710.442
+}
