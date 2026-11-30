@@ -7,7 +7,7 @@
 // shipped receipt. The driver runs all steps, prints a summary and exits 1 if any step failed. It never skips a step
 // silently: a step whose program is missing is a failed step.
 //
-// The 26 steps run as 29 rows (step 21 is four processes over disjoint groups of its 15 claims). Scheduling,
+// The 27 steps run as 30 rows (step 21 is four processes over disjoint groups of its 15 claims). Scheduling,
 // log layout, summary.json and the final line follow run_all.py. The programs:
 //   steps 1 to 5   verify/cpp/d4base/bin/{verify_all, verify_order_stat, link_base, check_d4_target, current_d4}
 //   steps 6 to 25  verify/cpp/graph/bin/d4graph stepNN
@@ -69,7 +69,7 @@ std::string join(const std::string& a, const std::string& b) { return util::join
 const std::string NOT_PROVED_BY_QUICK =
     "QUICK CHECK ONLY. Not checked: the 43 base certificates and the sixth radial kernel (steps 1, 2), "
     "their link to the branch table (3), the three- and four-anchor banks (19, 20), the triangle seed "
-    "values (21), the W287 exclusions (22), the census rule proofs (25) and the slack floors (26). "
+    "values (21), the W287 exclusions (22), the census rule proofs (25), the slack floors (26) and the full-cell endpoint (27). "
     "Only a run without --quick verifies the bound.";
 
 const std::map<std::string, std::vector<std::string>> SEED_GROUPS = {
@@ -88,6 +88,7 @@ int estimate(const std::string& key) {
 std::vector<std::string> needs_of(const std::string& key) {
     if (key == "03") return {"01", "02"};
     if (key == "26") return {"01"};
+    if (key == "27") return {"03", "04", "05"};
     return {};
 }
 
@@ -167,6 +168,7 @@ std::vector<Row> steps(const std::string& out, int workers, bool second_checker)
         add("25 census rule proofs", graph, args, "token", "\"status\": \"D4_CENSUS_RULE_PROOFS_PASS\"", true);
     }
     add("26 slack floors of prefix entry 22", slack, {"--base", base}, "token", "\"status\": \"D4_SLACK_FLOORS_PASS\"", true);
+    add("27 exterior fraction and full-cell endpoint", join(CPP, "driver/bin/check_flag_exterior"), {}, "equals", "data/flag-endpoint.json", false);
     return v;
 }
 
@@ -467,7 +469,7 @@ int main(int argc, char** argv) {
         if (!skipped.empty()) {
             std::set<std::string> prefixes;
             for (const std::string& n : skipped) prefixes.insert(n.substr(0, 2));
-            line += "; skipped " + std::to_string(prefixes.size()) + " long steps";
+            line += "; skipped " + std::to_string(prefixes.size()) + " steps";
         }
         line += "; wall " + std::to_string(py_round(wall_seconds)) + " s with " + std::to_string(jobs) + " jobs";
         std::cout << line << std::endl;

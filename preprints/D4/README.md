@@ -1,16 +1,18 @@
 # A global sphere-packing upper bound in dimension four
 
-**Verified upper bound: `0.628071145232134`.** On 29 November 2026 a fresh local clone of the revised verifier passed all 29 full-driver rows.
+**Verified upper bound: `0.627861660809877` for all four-dimensional packings.** The 17-branch certificate proves a pointwise bound on the cropped cell. The final step uses the exterior fraction of a regular simplex flag to bound the entire cell. The 29-row replay on 29 November 2026 verified the cropped input; it predates the exterior step.
 
 Step 26 treats `data/uniform-a22.json` as seven **claims**, not evidence. Run `verify/cpp/slack/bin/check_d4_slack --uniform-floors` for the focused check after building. The full driver requires these checks as part of step 26. Three pair inequalities use a local derivative proof and the ordinary Bernstein checker on the rest of the closed domain. Four triple inequalities use a full subdivision of the angular root box. At each node the checker bounds the residual and the Gram determinant by same-degree Bernstein coefficients rounded upward on a `2^-96` grid. If one nonnegative multiplier makes the coefficientwise sum of the residual and the multiplier times the determinant nonpositive, the residual is nonpositive wherever the determinant is nonnegative. Otherwise the box is split or rejected. The checker derives the incremental credit with exact multiplicities, after checking the pair credit already spent. Neither of the old precision-run receipts supplies this gain.
 
-The bound is strict and covers every packing of congruent balls in R^4, periodic or not. The quotient (pi^2/2)/(9 pi^2/8 - L) for the explicit rational cap bound L begins `0.628071145232133092342429`. Evaluating the last cap volume directly instead gives `0.628071145232133092300428`. Either number is below the printed ceiling. The claim is not that D4 (density pi^2/16 = 0.616850...) is optimal.
+The bound is strict and covers every packing of congruent balls in R^4, periodic or not. The quotient (pi^2/2)/(9 pi^2/8 - L) for the explicit rational cap bound L begins `0.628071145232133092342429`. Evaluating the last cap volume directly instead gives `0.628071145232133092300428`. Both are below the cropped ceiling `b=0.628071145232134`, not the full-cell ceiling. The regular-flag exterior fraction exceeds `p0=0.0003335361349548564`; the final bound is `b(1-p0)<0.627861660809877`. The claim is not that D4 (density pi^2/16 = 0.616850...) is optimal.
 
 Evidence level: computer assisted. The proof combines written arguments with exact rational, interval and checked-SAT computations. It has not been checked in a proof assistant or by an independent human reviewer. See [What is and is not verified](#what-is-and-is-not-verified).
 
 The earlier version of this folder proved 0.628105085431; that bound remains true and is weaker.
 
 ## Method
+
+The [November 30 full replay](data/flag-full-replay.json) passed all 30 rows including the exterior endpoint. The [review record](REVIEW.md) distinguishes this run from the independent AI review and the earlier cropped-cell replay.
 
 Use unit balls, so centres are at least 2 apart and a D4 Voronoi cell has volume 8. Cut each Voronoi cell with the ball of radius R = sqrt(3/2) about its centre. Inside that ball no three neighbour caps meet, so the truncated cell has volume exactly 9 pi^2/8 - U(Y), where U(Y) is the volume of the union of the caps cut by the set Y of other centres within sqrt 6. If U(Y) <= L for every possible Y, the density is at most (pi^2/2)/(9 pi^2/8 - L). This framework is from Bhattacharjee et al., arXiv:2609.25120.
 
@@ -32,15 +34,18 @@ So L = 3.24622978067..., and every truncated cell has volume at least 7.85707517
 
 ## Contents
 
+See [the exterior proof review and negative controls](REVIEW.md) for what was independently checked and what the full driver must establish.
+
 - [paper.pdf](paper.pdf): the preprint, with the written proofs, the case split, the graph lemmas and a precise statement of what each computation certifies.
 - [data/](data):
   - `order_stat/`: the five radial kernels of degree (12, 4). One of them, `CC27_mid`, served the earlier version and no longer enters any branch value; it is still checked in step 1.
   - `families/`: the 38 typed three-point certificates of G25w and F27b.
   - `recorded.json`: the exact levels of a full run of those 43 certificates.
   - `radial_blend/CC27_D16_r5_blend30.json`: the sixth radial kernel, degree (16, 5), theta = 31801/200000.
-  - `v36-endpoint.json`: the expected output of the second final checker.
+  - `v36-endpoint.json`: the expected output of the second cropped-cell assembly.
+  - `flag-endpoint.json`: the expected output of the exterior calculation, with exact rational bounds and the series cutoff.
 - [verify/](verify):
-  - `cpp/`: the checkers, written in C++. `build.sh` builds them. `common/` is the shared code, and `common.sha256` lists the SHA-256 digests of its files. `d4base/` holds steps 1 to 5, `graph/` steps 6 to 25, `slack/` step 26, and `driver/` the program that runs all 26 steps. Each of the four folders has its own README. `buildenv.sh` is the setup that the build and test scripts share.
+  - `cpp/`: the checkers, written in C++. `build.sh` builds them. `common/` is the shared code, and `common.sha256` lists the SHA-256 digests of its files. `d4base/` holds steps 1 to 5, `graph/` steps 6 to 25, `slack/` step 26, and `driver/` the program that runs all 27 steps. Each of the four folders has its own README. `buildenv.sh` is the setup that the build and test scripts share.
   - `graph/`: the data of the graph exclusions and the final assembly. It mirrors the layout of the research tree (`graph/work/active/...` and `graph/work/completed/...`) so that the checkers find their inputs at the original relative paths. It holds the census transcript, the branch table, the integer certificates, the receipts that the final checker consumes, and the written proofs: `CENSUS-PROOFS.md` (the triangle table, the context generation, the native enumerator and all 20 census rules, with pointers to the rule proofs), `MATCHING.md`, `CENSUS-RULES.md` (the 26 November audit of the rules) and `D4/{ANALYTIC,K2,SHAPES,Q11}.md` under `graph/work/active/g-a74ebb3957e4/`, and the proofs of the census rules and seeds (`*_PROOF.md` and similar) under `graph/work/completed/2026-11-25-checkpoint8-verification/input/continuation_20261124/`.
   - `graph/work/completed/2026-11-24-optimization-audit/d4resume/proof/`: the source of the slack floors behind prefix entry 22. It holds the 438 files (6.4 MB) that the three slack-floor stages and the prefix assembly of the November 24 replay read, plus that replay's three stage results. The checkout prefix in recorded paths is written as `<repo>/`.
 
@@ -77,7 +82,7 @@ DRAT_TRIM=/path/to/drat-trim verify/cpp/driver/bin/d4_run_all --out /tmp/d4-chec
 
 The driver prints one line per step as the step ends and finishes with `D4_PACKAGE_CHECK_PASS` (exit 0). Logs are in `OUT/logs/`, a summary in `OUT/summary.json`. This full run is what "verified" means for this folder. A row whose program is missing counts as failed. A failed run ends with `D4_PACKAGE_CHECK_FAIL` and exit 1.
 
-The driver runs steps side by side, at most `--jobs` cores at a time (default 4; `--jobs 1` runs them one after another). Every step is its own process with the command of the table below. Only two steps wait for others: step 3 reads the outputs of steps 1 and 2, and step 26 reads the output of step 1. Step 1 uses `--workers` processes (default 2) and step 26 runs its three stages at once. Step 21 runs as four processes over disjoint groups of its 15 claims (`21a` to `21d` in the output). The driver checks that the groups are exactly the 15 claims that step 21 runs by default, and all four must pass.
+The driver runs steps side by side, at most `--jobs` cores at a time (default 4; `--jobs 1` runs them one after another). Every step is its own process with the command of the table below. Step 3 reads the outputs of steps 1 and 2. Step 26 reads the output of step 1. Step 27 waits for the crop link and the two cropped assemblies (3, 4 and 5); the driver still requires all graph and slack rows to pass. Step 1 uses `--workers` processes (default 2) and step 26 runs its three stages at once. Step 21 runs as four processes over disjoint groups of its 15 claims (`21a` to `21d` in the output). The driver checks that the groups are exactly the 15 claims that step 21 runs by default, and all four must pass.
 
 | Option | Meaning |
 |---|---|
@@ -93,8 +98,8 @@ Two tiers:
 
 | Tier | Command | Ends with | Checks | Does not check |
 |---|---|---|---|---|
-| Full | `d4_run_all --out OUT` | `D4_PACKAGE_CHECK_PASS` | all 26 steps | |
-| Quick | `d4_run_all --out OUT --quick` | `D4_PACKAGE_QUICK_CHECK_PASS` and a line that lists what was not checked | steps 4 to 18, 23, 24: the final arithmetic from the branch table, the census enumeration and classification, the triangle tables from their seeds, the catalogue, the E = 62 and W286 covers, the short exclusions, the two-anchor bank, W280 and W281 | the 43 base certificates and the sixth kernel (1, 2), their link to the branch table (3), the three- and four-anchor banks (19, 20), the seed values (21), W287 (22), the census rule proofs (25), the slack floors (26). It does not verify the bound. |
+| Full | `d4_run_all --out OUT` | `D4_PACKAGE_CHECK_PASS` | all 27 steps | |
+| Quick | `d4_run_all --out OUT --quick` | `D4_PACKAGE_QUICK_CHECK_PASS` and a line that lists what was not checked | steps 4 to 18, 23, 24: the final arithmetic from the branch table, the census enumeration and classification, the triangle tables from their seeds, the catalogue, the E = 62 and W286 covers, the short exclusions, the two-anchor bank, W280 and W281 | the 43 base certificates and the sixth kernel (1, 2), their link to the branch table (3), the three- and four-anchor banks (19, 20), the seed values (21), W287 (22), the census rule proofs (25), the slack floors (26) or the dependent full-cell endpoint (27). It does not verify the bound. |
 
 The steps can also be run one by one from this folder. In the last column, `G` is `verify/graph/work/active/g-a74ebb3957e4` and `P` is `verify/graph/work/completed/2026-11-25-checkpoint8-verification`.
 
@@ -126,10 +131,13 @@ The steps can also be run one by one from this folder. In the last column, `G` i
 | 24. Native census enumeration | `d4graph step24` | `D4_NATIVE_ENUMERATION_REPRODUCED` |
 | 25. Census rule proofs | `d4graph step25 [--second-checker]` | `D4_CENSUS_RULE_PROOFS_PASS` |
 | 26. Slack floors of entry 22 | `verify/cpp/slack/bin/check_d4_slack --base OUT/base` | `D4_SLACK_FLOORS_PASS` |
+| 27. Full-cell endpoint | `verify/cpp/driver/bin/check_flag_exterior` | Exact output equals `data/flag-endpoint.json`; the full driver also requires the cropped proof. |
 
 `d4graph` is `verify/cpp/graph/bin/d4graph`. Each step uses one core, except step 1 (two workers) and step 26 (three stages at once).
 
-What each step checks:
+Step 27 sums 65,537 nonnegative moment terms (degrees 0 through 65,536) using 256-bit Arb and drops the positive tail. The last multiplication and ceiling comparison are exact rational operations. Historical `data/v36-endpoint.json` is the **cropped** endpoint, not an alternative full-cell receipt.
+
+What each inherited step checks:
 
 1. All 43 base certificates, with exact rational positivity, outward-rounded Bernstein branch and bound and Arb, then the assembly of the earlier 17-branch split and three suites of corrupted inputs (19 radial, 26 typed, 32 assembly) that must be rejected. This reproduces the earlier bound 0.628105085431, whose certificates still supply 13 of the 17 branches.
 2. The sixth radial kernel: exact LDL^T positivity, the pair inequality K <= theta Pi on 1,034,229 closed boxes, and three radial bounds.
@@ -222,7 +230,8 @@ Checked from this folder by the commands above:
 - the census: the contexts and the native enumeration (step 24), the classification of the transcript (steps 4, 7, 8) and the computational proofs of the census rules (step 25), with a written proof of each of the 20 rules the bound needs in the folder;
 - every one of the 23 exclusions: the eight short exclusions, the five E = 62 profiles, the four W286 profiles, the three W280 and W281 profiles and the three W287 profiles, by regeneration, replay and fresh SAT refutations;
 - the triangle tables, from SAT-checked seeds alone, and the free-part catalogue;
-- the final assembly, by two checkers that use different formulas for the cap.
+- the cropped assembly, by two checkers that use different formulas for the cap;
+- the exterior-fraction lower sum, strict rational ceiling and agreement with the shipped full-cell endpoint (step 27).
 
 What a reader still trusts. For the slack floors, the census enumeration and classification, the census rule covers and the free-part covers, the checks are reimplementations of the producer's code; they are not independent methods (the catalogue, the seeds and the triangle tables do have independent checks). The slack-floor stages also read about 350 stored JSON receipts of earlier research runs that ship in the source tree, exactly as the November 24 replay did. A provenance audit on 28 November 2026 traced every quantity that enters prefix entry 22 and the four coefficients: each is reproved by one of the stages, or regenerated and compared, or (since that audit) replayed by step 26; the rest of the receipts are job records and consistency inputs. That audit did not reprove each of the 350 receipts one by one. Several graph-side receipts are read for their status only (`job.json` run records, the five-cycle rule receipt in `d4/fresh` that step 18 reads, whose lemma step 25 reproves). The original proof traces of the SAT cases (about 150 MB) are not shipped; every SAT case is refuted afresh instead. The trusted software is listed below.
 
@@ -230,6 +239,6 @@ Independence: an AI audit on 26 November 2026 reran the research-tree parts abov
 
 Trusted software: the C++ compiler and standard library, FLINT with Arb, GMP and MPFR, IEEE binary64 arithmetic with round-to-nearest (see [Floating point and libm](#floating-point-and-libm)), CaDiCaL as a proposer only, and drat-trim as the proof checker. No Python, NumPy, python-flint or python-sat is used.
 
-Outside results used: the truncated-cell framework of arXiv:2609.25120 (not peer reviewed; the paper proves the two statements it takes from it) and Zykov's theorem on triangles in K6-free graphs. No outside certificate or checker is used.
+Outside results used: the truncated-cell framework of arXiv:2609.25120 (not peer reviewed; the paper proves the two statements it takes from it), Zykov's theorem on triangles in K6-free graphs, and the regular-simplex flag comparison of Bezdek and Lángi (proved here). No outside certificate or checker is used.
 
 Some receipts under `verify/graph` record the paths of the machine where they were produced, with the checkout prefix written as `<repo>/`. The checkers use only paths relative to this folder. Because of that rewrite, the SHA-256 digests that four W287 receipts record for `seed10.json` and `ninth_seed_rule.json` refer to the original bytes, not the shipped copies; no checker relies on those digests. The three largest W287 dual files are shipped xz-compressed and read transparently by step 22.

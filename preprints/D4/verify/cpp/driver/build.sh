@@ -21,3 +21,4 @@ done
 # shellcheck disable=SC2086
 $CXX $CXXFLAGS "$HERE/src/run_all.cpp" "$OBJ/common_pyfloat.o" "$OBJ/common_rational.o" "$OBJ/common_json.o" "$OBJ/common_util.o" "$OBJ/common_ctx.o" $LDFLAGS -o "$BIN/d4_run_all"
 echo "BUILD OK: $BIN/d4_run_all"
+$CXX $CXXFLAGS "$HERE/src/flag_exterior.cpp" "$OBJ/common_pyfloat.o" "$OBJ/common_rational.o" "$OBJ/common_ctx.o" $LDFLAGS -o "$BIN/check_flag_exterior"
