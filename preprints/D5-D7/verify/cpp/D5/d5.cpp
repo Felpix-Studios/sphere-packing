@@ -486,12 +486,22 @@ std::vector<std::vector<Arb>> power_to_bernstein_matrix_arb(long deg, const Arb&
     if (deg < 0 || deg > max_product_degree) throw ValueError("unsupported Bernstein conversion degree");
     Arb d = hi - lo;
     auto binom = binomials(deg);
+    std::vector<Arb> lo_power, width_power;
+    for (long exponent = 0; exponent <= deg; ++exponent) {
+        lo_power.push_back(py::pow(lo, exponent));
+        width_power.push_back(py::pow(d, exponent));
+    }
     std::vector<std::vector<Arb>> M(deg + 1, std::vector<Arb>(deg + 1, Arb(0L)));
+    Arb term;
     for (long k = 0; k <= deg; k++)
         for (long m = 0; m <= k; m++) {
-            Arb a_m = binom[k][m] * py::pow(lo, k - m) * py::pow(d, m);
+            Arb a_m = binom[k][m] * lo_power[k - m] * width_power[m];
             const Arb& denom = binom[deg][m];
-            for (long i = m; i <= deg; i++) M[i][k] = M[i][k] + a_m * binom[i][m] / denom;
+            for (long i = m; i <= deg; i++) {
+                arb_mul(term.v, a_m.v, binom[i][m].v, py::ctx.prec);
+                arb_div(term.v, term.v, denom.v, py::ctx.prec);
+                arb_add(M[i][k].v, M[i][k].v, term.v, py::ctx.prec);
+            }
         }
     return M;
 }

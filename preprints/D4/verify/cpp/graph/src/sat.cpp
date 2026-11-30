@@ -9,7 +9,7 @@
 #include <cstdlib>
 #include <fstream>
 #include <iostream>
-#include <map>
+#include <limits>
 #include <sstream>
 
 #include "fsx.hpp"
@@ -47,13 +47,15 @@ int seqcounter_atmost(const std::vector<int>& lits, int bound, int top_id, std::
     int n = (int)lits.size(), k = bound;
     // pysat special-cases bound >= n - 1 (a single clause or none); the checkers never reach it (n >= 84, bound <= 10).
     if (k < 1 || n - k < 2) throw py::ValueError("seqcounter: bound out of the supported range");
-    std::map<std::pair<int, int>, int> id;
+    const long long cells = 1LL * k * (n - k);
+    if (top_id < 0 || cells > std::numeric_limits<int>::max() - top_id)
+        throw py::ValueError("seqcounter: variable ID overflow");
+    std::vector<int> id(cells);
     int next = top_id;
     auto R = [&](int i, int j) {
-        auto it = id.find({i, j});
-        if (it != id.end()) return it->second;
-        id[{i, j}] = ++next;
-        return next;
+        int& slot = id[(i - j) * k + j - 1];
+        if (!slot) slot = ++next;
+        return slot;
     };
     auto x = [&](int i) { return lits[i - 1]; };
     for (int b = 0; b < n - k; ++b) {
@@ -80,19 +82,30 @@ int seqcounter_atmost(const std::vector<int>& lits, int bound, int top_id, std::
 std::string dimacs_text(int nv, const std::vector<Clause>& clauses) {
     std::string text = "p cnf " + std::to_string(nv) + " " + std::to_string(clauses.size()) + "\n";
     for (const Clause& c : clauses) {
-        for (int lit : c) text += std::to_string(lit) + " ";
+        for (int lit : c) {
+            char buffer[32];
+            char* end = std::to_chars(buffer, buffer + sizeof(buffer) - 1, lit).ptr;
+            *end++ = ' ';
+            text.append(buffer, end);
+        }
         text += "0\n";
     }
     return text;
 }
 
 std::string seed_cnf_text(int n, int a, int q) {
-    int count = 0;
-    auto fresh = [&]() { return ++count; };
-    std::map<std::pair<int, int>, int> edge;
-    for (int i = 0; i < n; ++i)
-        for (int j = i + 1; j < n; ++j) edge[{i, j}] = fresh();
-    auto e = [&](int i, int j) { return edge.at({std::min(i, j), std::max(i, j)}); };
+    const long long pairs = 1LL * n * (static_cast<long long>(n) - 1) / 2;
+    if (n < 0 || pairs > std::numeric_limits<int>::max() || a < 0 || a == std::numeric_limits<int>::max())
+        throw py::ValueError("seed: unsupported dimensions");
+    int count = static_cast<int>(pairs);
+    auto fresh = [&]() {
+        if (count == std::numeric_limits<int>::max()) throw py::ValueError("seed: variable ID overflow");
+        return ++count;
+    };
+    auto e = [n](int i, int j) {
+        if (i > j) std::swap(i, j);
+        return static_cast<int>(1LL * i * (2LL * n - i - 1) / 2 + j - i);
+    };
     std::vector<Clause> clauses;
     // for group in combinations(range(n), a + 1): [edge[pair] for pair in combinations(group, 2)]
     {
@@ -101,9 +114,10 @@ std::string seed_cnf_text(int n, int a, int q) {
         for (int i = 0; i < g; ++i) idx[i] = i;
         while (g <= n) {
             Clause c;
+            c.reserve(static_cast<size_t>(g) * (g - 1) / 2);
             for (int p = 0; p < g; ++p)
-                for (int r = p + 1; r < g; ++r) c.push_back(edge.at({idx[p], idx[r]}));
-            clauses.push_back(c);
+                for (int r = p + 1; r < g; ++r) c.push_back(e(idx[p], idx[r]));
+            clauses.push_back(std::move(c));
             int i = g - 1;
             while (i >= 0 && idx[i] == n - g + i) --i;
             if (i < 0) break;
@@ -117,7 +131,7 @@ std::string seed_cnf_text(int n, int a, int q) {
             for (int k = j + 1; k < n; ++k) {
                 int t = fresh();
                 triangles.push_back(t);
-                clauses.push_back({-edge.at({i, j}), -edge.at({i, k}), -edge.at({j, k}), t});
+                clauses.push_back({-e(i, j), -e(i, k), -e(j, k), t});
             }
     for (int i = 0; i < n - 1; ++i) {
         int previous = 0;   // None

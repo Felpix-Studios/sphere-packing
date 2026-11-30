@@ -281,6 +281,15 @@ int main() {
         check("V7(1) = 2 S7(0; 1)", std::fabs(v7 - vq) < 1e-14, py::float_repr(v7) + " vs " + py::float_repr(vq));
         Arb two_r = Arb(2L) * R;
         check("S7(2R) encloses 0", std::fabs(af(d7::S7_point_arb(two_r, R))) < 1e-40);
+        const Arb tangent_radius = Arb(5L) / 4L;
+        const Arb near_tangent = (Arb(25L) / 16L + Arb::from_double(0x1p-300)).sqrt();
+        check("near-tangent height comparison is undecided",
+              !(tangent_radius < near_tangent) && !(tangent_radius >= near_tangent));
+        check("positive parallel overlap retains a positive upper bound at undecided height",
+              d7::Pi7_2_upper_corner_f64(2.5, 2.0, 1.0, near_tangent) > 0.0);
+        check("parallel caps at or beyond tangency have zero overlap",
+              d7::Pi7_2_upper_corner_f64(2.5, 2.0, 1.0, tangent_radius) == 0.0 &&
+              d7::Pi7_2_upper_corner_f64(2.75, 2.0, 1.0, tangent_radius) == 0.0);
 
         // 2. pair overlap, random and branch-forcing points
         struct P3 { double d1, d2, u; };

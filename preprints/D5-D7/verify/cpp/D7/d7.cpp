@@ -355,7 +355,8 @@ double Pi7_2_upper_corner_f64(double d1_lo, double d2_lo, double u_hi, const Arb
     // S_7(max(d1_lo, d2_lo)) bounds the overlap of the two caps (the cap of the larger distance
     // contains the overlap); S_7 is decreasing on [0, 2R].
     Arb dm = Arb::from_double(pymax(d1_lo, d2_lo));
-    if (!(dm < 2L * R)) return 0.0;
+    if (dm >= 2L * R) return 0.0;
+    if (!(dm < 2L * R)) return arb_upper_f64(V7_arb(R));
     return pymax(0.0, arb_upper_f64(S7_point_arb(dm, R)));
 }
 

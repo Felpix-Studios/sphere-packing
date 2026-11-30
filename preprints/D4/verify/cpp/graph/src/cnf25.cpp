@@ -27,6 +27,26 @@ struct Edges {
     }
 };
 
+void six_vertex_clauses(Cnf& cnf, const Edges& edges, int n) {
+    std::vector<Lit> table(n * n, LF);
+    for (int first = 0; first < n; ++first)
+        for (int second = first + 1; second < n; ++second)
+            table[first * n + second] = edges.edge(first, second);
+    combos(0, n, 6, [&](const std::vector<int>& vertices) {
+        std::array<int, 15> literals;
+        size_t count = 0;
+        for (size_t first = 0; first < vertices.size(); ++first) {
+            const Lit* row = &table[vertices[first] * n];
+            for (size_t second = first + 1; second < vertices.size(); ++second) {
+                Lit edge = row[vertices[second]];
+                if (edge.kind == 1) return;
+                if (edge.kind == 2) literals[count++] = edge.v;
+            }
+        }
+        cnf.append(std::vector<int>(literals.begin(), literals.begin() + count));
+    });
+}
+
 // b.cardinality(cnf, pool, [x for e, x in var.items() if v in e], d - const, d - const, ('degree', v)) for every vertex
 void degree_constraints(Cnf& cnf, Pool& pool, const Edges& E, const std::vector<i64>& degree) {
     for (int v = 0; v < (int)degree.size(); ++v) {
@@ -111,12 +131,7 @@ BuiltCnf build_c5_cnf(const std::vector<i64>& hdeg) {
             cardinality(cnf, pool, free_neighbors, 2, 2, key1("free_neighbors", v));
         }
     }
-    combos(0, n, 6, [&](const std::vector<int>& vs) {
-        std::vector<Lit> row;
-        for (int i = 0; i < 6; ++i)
-            for (int j = i + 1; j < 6; ++j) row.push_back(E.edge(vs[i], vs[j]));
-        clause(cnf, row);
-    });
+    six_vertex_clauses(cnf, E, n);
     // Equal-degree outside vertices are relabelled in nondecreasing order of their attachment mask.
     for (int a = u; a < n - 1; ++a) {
         int c = a + 1;
@@ -261,12 +276,7 @@ BuiltCnf build_w288_cnf(const FreeCase& z, const Lower& lower, const FloorMap& Q
             }
         cardinality(cnf, pool, weighted, 0, z.H_incidence_budgets.at(a), key1("free_weight_sum", a));
     }
-    combos(0, n, 6, [&](const std::vector<int>& vs) {
-        std::vector<Lit> row;
-        for (int i = 0; i < 6; ++i)
-            for (int j = i + 1; j < 6; ++j) row.push_back(E.edge(vs[i], vs[j]));
-        clause(cnf, row);
-    });
+    six_vertex_clauses(cnf, E, n);
     for (int a = u; a < n - 1; ++a) {
         int c = a + 1;
         if (degree[a] != degree[c]) continue;
