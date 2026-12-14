@@ -7,7 +7,7 @@ balls cover, taken as an upper limit over large balls. The greatest
 possible density is known in dimension $1$, where it is trivial, and in
 dimensions $2$ \cite{Thue,FejesToth}, $3$ \cite{HalesKepler}, $8$
 \cite{Viazovska} and $24$ \cite{CKMRV}. In dimension four the densest
-known packing places the centres on a scaled copy of the lattice
+known packing places the centers on a scaled copy of the lattice
 \[
  D_4=\{z\in\mathbb Z^4:\textstyle\sum_i z_i\ \text{is even}\},
 \]
@@ -25,18 +25,18 @@ They also assume the ball arithmetic and integration contracts of FLINT
 Section~\ref{arith:contract} states these assumptions.
 
 Throughout, the balls have radius one, so that a packing is a set of
-centres $\Lambda\subset\R^4$ at pairwise distance at least two. We allow
+centers $\Lambda\subset\R^4$ at pairwise distance at least two. We allow
 the empty set. Since the open unit balls of a packing are disjoint,
-every bounded set contains finitely many centres. We write $|\cdot|$ for
+every bounded set contains finitely many centers. We write $|\cdot|$ for
 Euclidean length on vectors and Lebesgue volume on regions, $B_t(y)$ for
 the closed ball of radius $t$ about $y$, and $v=\pi^2/2$ for the volume
-of a unit ball. In this normalization the $D_4$ packing has its centres
+of a unit ball. In this normalization the $D_4$ packing has its centers
 on $\sqrt2D_4$, whose least nonzero length is two and whose covolume is
 $2(\sqrt2)^4=8$.
 
 Our main theorem gives a lower bound for the volume of a union of balls
-of radius $\sqrt2$ about centres of a packing. The bound contains a
-correction term that depends on a weighted count of neighbours. To
+of radius $\sqrt2$ about centers of a packing. The bound contains a
+correction term that depends on a weighted count of neighbors. To
 define this count, we set
 \[
  \begin{gathered}
@@ -47,8 +47,8 @@ define this count, we set
 \]
 The weight $w$ decreases from $w(2)=1$ to zero at distance $L$, so
 only distances in $[2,L)$ contribute to $B_X(p)$, which we call the
-\emph{cubic count}. In $\sqrt2D_4$ every point has 24 neighbours at
-distance two and no other neighbour closer than $L$, so its cubic count
+\emph{cubic count}. In $\sqrt2D_4$ every point has 24 neighbors at
+distance two and no other neighbor closer than $L$, so its cubic count
 is 24. In this notation a subscript that denotes a set
 indicates a weighted count, whereas a subscript that denotes a radius
 indicates a ball.
@@ -68,7 +68,7 @@ $B_t(y)$ covered by the unit balls is at most
  \frac{\pi^2}{16}\left(1+\frac{1+\sqrt2}{t}\right)^4 .
 \end{equation*}
 Consequently the upper density is at most $\pi^2/16$, and the upper
-number of centres per unit volume is at most $1/8$.
+number of centers per unit volume is at most $1/8$.
 \item The lattice $\sqrt2D_4$ attains both values. Every packing
 with finitely many translation orbits attaining either value is
 isometric to that lattice.
@@ -80,14 +80,14 @@ Here the upper density is the upper limit, as $t\to\infty$, of
  \sup_{y\in\R^4}
  \frac{\big|B_t(y)\cap\bigcup_{p\in\Lambda} B_1(p)\big|}{v t^4}.
 \]
-The upper number of centres per unit volume, or centre density, is
+The upper number of centers per unit volume, or center density, is
 defined in the same way with the numerator replaced by
 $\#(\Lambda\cap B_t(y))$. Since \eqref{eq:window} is uniform in $y$, the
-same bounds hold for a fixed window centre. Rescaling gives the packing
+same bounds hold for a fixed window center. Rescaling gives the packing
 density bound for any common positive radius.
 
 A packing has finitely many translation orbits if the translations
-preserving it have finitely many orbits on its centres. We call such a
+preserving it have finitely many orbits on its centers. We call such a
 packing \emph{periodic}. For a packing of positive density this means
 invariance under a lattice of rank four. The uniqueness in (c) does not
 extend to all packings, since deleting one ball from the lattice packing
@@ -104,7 +104,7 @@ Bhattacharya from truncated Voronoi cells \cite{BBMB}. As of November
 sources \cite{CohnTable}.
 
 Locally, a ball in $\R^4$ touches at most 24 others \cite{Musin}, and
-the centres of 24 balls that touch it are the vertices of a regular
+the centers of 24 balls that touch it are the vertices of a regular
 24-cell \cite[Theorem~5.3]{DLLK}. The exact certificate for this
 uniqueness is one of the ingredients of our proof.
 
@@ -117,13 +117,13 @@ the balls of radius $\sqrt2$ about the lattice points cover $\R^4$.
 Since the covolume is eight, their union has eight units of volume per
 lattice point. For an arbitrary packing we enlarge every ball to radius
 $\sqrt2$ and bound the volume of the union of the enlarged balls from
-below. A ball of radius $\sqrt2$ about one centre can meet many of the
-other enlarged balls, so this volume is shared between centres. The
+below. A ball of radius $\sqrt2$ about one center can meet many of the
+other enlarged balls, so this volume is shared between centers. The
 inequalities in \eqref{eq:union} give a lower bound of eight units per
-centre for every finite subset of an arbitrary packing.
+center for every finite subset of an arbitrary packing.
 
 Part (b) of Theorem~\ref{thm:main} follows from \eqref{eq:union} by
-counting. If $X$ consists of the centres within $t+1$ of $y$, then the
+counting. If $X$ consists of the centers within $t+1$ of $y$, then the
 enlarged balls about $X$ lie in $B_{t+1+a}(y)$, and therefore $8\,\#X$
 is at most the volume of that ball. Section~\ref{sec:window} gives this
 argument and proves (c). It remains to explain the two inequalities in
@@ -131,22 +131,22 @@ argument and proves (c). It remains to explain the two inequalities in
 
 \paragraph{The local count.}
 The second inequality in \eqref{eq:union} holds because
-$B_\Lambda(p)\le24$ at every centre. Section~\ref{sec:local} proves
-this bound, and shows that equality holds only if the neighbours of
+$B_\Lambda(p)\le24$ at every center. Section~\ref{sec:local} proves
+this bound, and shows that equality holds only if the neighbors of
 positive weight form a regular 24-cell of radius two. To see how,
-suppose that the count is at least 24 and keep only the neighbours of
-positive weight. We move these radially outwards until their total
+suppose that the count is at least 24 and keep only the neighbors of
+positive weight. We move these radially outward until their total
 weight is exactly 24, leaving them fixed in the equality case. After
-the move the neighbours are still at distance at least two from each
-other and from the centre. We then show that the nearest 24 neighbours
+the move the neighbors are still at distance at least two from each
+other and from the center. We then show that the nearest 24 neighbors
 carry all the weight and form a regular 24-cell of radius two. This
-also rules out a count above 24, because then every neighbour would
+also rules out a count above 24, because then every neighbor would
 have moved beyond distance two.
 
 The exact certificate of \cite{DLLK} for the uniqueness of the 24-cell
 gives polynomial identities whose slack terms are nonnegative when all
 cosines are at most $1/2$. In our setting a cosine above $1/2$ can occur
-when a neighbour lies beyond distance two, and we bound what the
+when a neighbor lies beyond distance two, and we bound what the
 identities then lose. Sections~\ref{app:stars} and~\ref{app:pairing}
 give the certificates. They use harmonic kernels on the sphere, the
 three-point kernels of \cite{BV}, the kernel on pairs of directions and
@@ -157,15 +157,15 @@ with weights from \cite{Tomar}.
 For the first inequality in \eqref{eq:union} we adapt the idea of
 Marchal cells \cite{Hales,Marchal}. In dimension three Marchal used
 such cells to reduce the Kepler conjecture to an inequality of the
-form $\sum M(|v|)\le12$ over the neighbours $v$ at distance between
+form $\sum M(|v|)\le12$ over the neighbors $v$ at distance between
 $2$ and $\sqrt8$, where $M$ is a quartic polynomial
 \cite[Remark~3]{Hales}. The weight $w$ and the bound
 $B_\Lambda(p)\le24$ play the corresponding roles here.
 
 Fix the finite set $X$ and call its points sites.
-Section~\ref{sec:partition} partitions the open neighbourhood of $X$,
+Section~\ref{sec:partition} partitions the open neighborhood of $X$,
 which is the set of points at distance less than $a$ from $X$, into
-sectors. Each sector is labelled by a set $S$ of at most five sites and
+sectors. Each sector is labeled by a set $S$ of at most five sites and
 is part of a full cell $K_S$ that depends on $S$ alone.
 Section~\ref{sec:account} gives each full cell a score. The score is the
 volume of the cell, minus twelve times the fraction of directions that
@@ -221,7 +221,7 @@ Statement & Proof & Certificates and checks\\
 Cubic count at most 24, with its equality case
  & Section~\ref{sec:local}
  & Sections~\ref{app:stars} and~\ref{app:pairing}\\
-Sectors partition the open neighbourhood of $X$
+Sectors partition the open neighborhood of $X$
  & Section~\ref{sec:partition} & none\\
 Volume inequality from the cell scores
  & Section~\ref{sec:account} & none\\

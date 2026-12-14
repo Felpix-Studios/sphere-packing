@@ -1,10 +1,10 @@
-\section{The cubic count at a single centre}\label{sec:local}
+\section{The cubic count at a single center}\label{sec:local}
 
 This section proves the second inequality in \eqref{eq:union} and
 determines when equality holds.
 
 \begin{proposition}[Local count]\label{prop:local}
-For every packing and every centre $p$,
+For every packing and every center $p$,
 \begin{equation*}\tag{3}\label{eq:count}
  \begin{aligned}
  &B_\Lambda(p)\le24,\\[-2pt]
@@ -14,13 +14,13 @@ For every packing and every centre $p$,
  \text{24-cell of radius two about }p .
  \end{aligned}
 \end{equation*}
-Here the positive support consists of the neighbours with $w(|p-q|)>0$.
+Here the positive support consists of the neighbors with $w(|p-q|)>0$.
 \end{proposition}
 
 The proof occupies the rest of this section, and its certificates are in
 Sections~\ref{app:stars} and~\ref{app:pairing}. First, we bound the
-number of neighbours of positive weight. If their total weight, which we
-call the mass, is at least 24, we then move them outwards until the mass
+number of neighbors of positive weight. If their total weight, which we
+call the mass, is at least 24, we then move them outward until the mass
 is exactly 24. For a configuration of mass 24, we call the nearest 24
 sites inner and the others omitted. Let $D$ be the mass of the
 omitted sites. Let $\sigma$ be
@@ -54,7 +54,7 @@ Section & Conclusion & Certificate\\
 \end{tabularx}
 \end{center}
 
-We translate the centre to zero and keep only the sites $d_i u_i$ of
+We translate the center to zero and keep only the sites $d_i u_i$ of
 positive weight, where $|u_i|=1$ and $2\le d_i<L$. We call this
 configuration a star with radii $d_i$ and directions $u_i$, and we write
 $N$ for its number of sites. For distinct indices the separation
@@ -339,7 +339,7 @@ It remains to consider $\sigma\le.0001$, and we show that in this case
 $\sigma=0$ and $D=0$. By Section~\ref{local:excess} we have
 $4\Delta(t_{ij})\le\delta_i+\delta_j$ and $E\le 9\sigma/4$, and
 the cap is now $20001/40000$. Proposition~\ref{pair:statement} therefore
-gives a labelling of the 24 directions by all normalized roots
+gives a labeling of the 24 directions by all normalized roots
 $v_i=(\pm e_j\pm e_k)/\sqrt2$, $j<k$, after alignment, with
 \[
  y=\sum_i|u_i-v_i|^2\le4\sigma^2 .
@@ -378,19 +378,19 @@ in \eqref{eq:count} and rules out $B_\Lambda(p)>24$. The reverse
 implication follows from $w(2)=1$. This completes the proof of
 Proposition~\ref{prop:local}.\hfill$\square$
 
-\section{Strict sectors partition the open neighbourhood}\label{sec:partition}
+\section{Strict sectors partition the open neighborhood}\label{sec:partition}
 
 Fix a finite packing $X$ and call its points sites. The open
-neighbourhood of $X$ consists of the points at distance less than $a$
+neighborhood of $X$ consists of the points at distance less than $a$
 from $X$. In this section we divide it into sectors, one for each of
 the labels defined below. Because the site coefficients in a sector are
 strictly positive, we can identify the
-label of every point of the open neighbourhood, including ties.
+label of every point of the open neighborhood, including ties.
 
 As labels we take the nonempty sets $S\subseteq X$ admitting an equidistant
 point at distance strictly below $a$ from every site of $S$. Orthogonal
 projection onto $\operatorname{aff}S$ gives the unique equidistant point
-there, the circumcentre $c_S$, of radius $r_S<a$. It is unique because two
+there, the circumcenter $c_S$, of radius $r_S<a$. It is unique because two
 such points would differ by a vector orthogonal to every difference of sites
 and lying in their span. Faces inherit the condition, since we can use the
 same equidistant point.
@@ -414,27 +414,27 @@ relative interior of $\operatorname{conv}S$ is included even for $Y=\varnothing$
 Let $X$ be a finite packing.
 \begin{enumerate}[label=(\alph*)]
 \item The sites of a label $S$ are affinely independent, so
-$\#S\le5$. The circumcentre $c_S$ is a convex combination of the
+$\#S\le5$. The circumcenter $c_S$ is a convex combination of the
 sites of $S$ with all coefficients positive. Every site of $X$
 outside $S$ is at distance greater than $r_S$ from $c_S$.
-\item Every point of the open neighbourhood lies in exactly one
+\item Every point of the open neighborhood lies in exactly one
 sector, and the sectors contain no other point. In the
 representation $\sum_s\lambda_ss+tz$ of a point of a sector, the
 coefficients are unique, and so is $z$ when $t>0$.
 \item The label of the sector containing a point $x$ of the
-open neighbourhood includes every site nearest to $x$.
+open neighborhood includes every site nearest to $x$.
 \end{enumerate}
 \end{proposition}
 
 By (a) the convex hull of a label $S$ is a simplex, which we call the
-labelled simplex. First, Section~\ref{partition:centring} proves (a). Next,
+labeled simplex. First, Section~\ref{partition:centering} proves (a). Next,
 Section~\ref{partition:coverage} shows that every point of the open
-neighbourhood lies in a sector whose label includes all its nearest
+neighborhood lies in a sector whose label includes all its nearest
 sites. Finally, Section~\ref{partition:unique} proves the rest of (b),
 and then (c) follows from the uniqueness in (b).
 
-\subsection{Strict centring}\label{partition:centring}
-To prove (a), we translate the circumcentre to the origin and examine
+\subsection{Strict centering}\label{partition:centering}
+To prove (a), we translate the circumcenter to the origin and examine
 the signs of the inner products. Write $c=c_S$ and $r=r_S$. For $p\ne q$ in $S$,
 \[
  (p-c)\cdot(q-c)=r^2-|p-q|^2/2<0.
@@ -462,9 +462,9 @@ positive coefficient to be at least $1/n$ and treat $t=0$ separately with
 $z=0$. This writes the set as a countable union of compact images.
 
 \subsection{Coverage}\label{partition:coverage}
-We now show that every point of the open neighbourhood lies in a sector
+We now show that every point of the open neighborhood lies in a sector
 whose label includes all its nearest sites. The idea is to move the point
-away from the circumcentre of its nearest sites, adding sites as they become
+away from the circumcenter of its nearest sites, adding sites as they become
 equally near.
 
 Let $x$ be a point at distance below $a$ from $X$, and let $J_0$ be
@@ -495,13 +495,13 @@ $x\in C_{J_k}$, and $J_k$ contains all sites nearest to $x$.
 \subsection{Uniqueness and containment}\label{partition:unique}
 It remains to show that the sectors are disjoint, that the representations
 in (b) are unique, and that no sector contains a point outside the open
-neighbourhood. The idea is that every representation of a point maximizes
+neighborhood. The idea is that every representation of a point maximizes
 the same quantity over the empty open balls of radius at most $a$.
 
 For $x=\sum_s\lambda_s s+t z$ in $C_S$, choose $(z,R)=(c_S,r_S)$ if $t=0$ and $R=a$
-otherwise. The open ball centred at $z$ of radius $R$ contains no site.
+otherwise. The open ball centered at $z$ of radius $R$ contains no site.
 Every $s\in S$ satisfies $|z-s|=R$, including when $S$ is a singleton and
-$R=0$. For another empty open ball of centre $y$ and radius $0\le b\le a$,
+$R=0$. For another empty open ball of center $y$ and radius $0\le b\le a$,
 expansion gives
 \[
  \begin{aligned}
@@ -514,7 +514,7 @@ Thus any two representations attain the same maximum, with equality in all
 summands in both comparisons. Consequently, if either has a positive
 endpoint coefficient, then the other also has one, with the same endpoint.
 When both coefficients vanish, the sites at distance $R$ from $z$ are
-exactly those of $S$ by strict centring. Equality in each comparison thus
+exactly those of $S$ by strict centering. Equality in each comparison thus
 gives inclusion of one label in the other, so the labels coincide. The
 coefficients then agree, since the sites of $S$ are affinely independent.
 
@@ -527,10 +527,10 @@ within one of the labels can vanish. For example, for $s\in S$,
  2(s-z)\cdot(c_S-z)=2+|c_S-z|^2-r_S^2>0.
 \]
 Hence all coefficients agree, which gives uniqueness even at a multiple tie. Finally, if
-$x$ lay outside the open neighbourhood, the competing ball $(x,a)$ would force $R=a$
+$x$ lay outside the open neighborhood, the competing ball $(x,a)$ would force $R=a$
 and $z=x$, which is impossible by the same positive combination test.
 
-The sectors therefore partition the open neighbourhood exactly.
+The sectors therefore partition the open neighborhood exactly.
 This proves Proposition~\ref{prop:partition}. Passing to closed
 balls changes only a subset of finitely many null spheres. At the configuration
 $\{\pm a e_i:1\le i\le4\}$ the origin is an eight-way tie at distance $a$. It belongs
@@ -544,7 +544,7 @@ disjoint, so their scores can be summed, whereas the sign of a full-cell
 score is a question about at most five sites.
 
 Let $S$ be a label and let $K$ be $K_S$ or $C_S$.
-For a site or an edge midpoint $p$ in the labelled simplex, define the
+For a site or an edge midpoint $p$ in the labeled simplex, define the
 direction cone and its angle fraction by
 \[
  D(K,p)=\{u:\exists\,s>0,\ p+s u\in K\},\qquad
@@ -615,7 +615,7 @@ union for the corresponding positive coefficients.
 
 Let $W$ be any measurable set preserved by all isometries fixing every site in $S$.
 We push volume on $K_S\cap W$ to $T_S$ by the endpoint, ignoring the null simplex. Each
-such measure assigns the same mass to open balls of fixed radius centred anywhere in
+such measure assigns the same mass to open balls of fixed radius centered anywhere in
 $T_S$. Indeed, the perpendicular bisector of two distinct endpoints contains $S$, and
 reflection in it exchanges them while preserving the volume and the test.
 
@@ -623,7 +623,7 @@ To see directly that any two of these measures $\mu,\nu$ are proportional on
 closed sets, denote their open ball masses at radius $\epsilon>0$ by $m,n$.
 Fubini applied to $|z-z'|<\epsilon$ gives $n\mu(T_S)=m\nu(T_S)$. Restricting
 $z$ to a closed subset $F\subseteq T_S$ gives $n\mu(F)\le m\nu(F_\epsilon)$,
-where $F_\epsilon$ is the open $\epsilon$-neighbourhood. For nonzero
+where $F_\epsilon$ is the open $\epsilon$-neighborhood. For nonzero
 measures the ball masses are positive by compactness and a finite cover.
 Dividing and taking $\epsilon\downarrow0$, then exchanging the measures,
 proves equality of the normalized masses of $F$. The cross-multiplied
@@ -654,7 +654,7 @@ limits.
 
 We now sum \eqref{eq:score} over the sectors. By Proposition~\ref{prop:partition}
 the volumes of the sectors add up to the volume of the open
-neighbourhood, which is also the volume of the union of the closed
+neighborhood, which is also the volume of the union of the closed
 balls. Since $w\ge0$, the edge credits add up to at most
 $\frac13\sum_e w(\ell_e)$. This gives the inequality in (b). Each
 unordered positive edge occurs twice in the sum of the star counts
@@ -713,9 +713,9 @@ midpoint has full angle. This gives the lower bound
 
 For three sites we take the three joins of edges with the normal disc, with
 strictly positive contributions from both endpoints and from the
-circumcentre. For each edge we write its half-length as $h=a\cos t$, the
+circumcenter. For each edge we write its half-length as $h=a\cos t$, the
 circumradius as $r=a\cos\beta$, $u=\sin\beta/\sin t$ and $b=\sqrt{1-u^2}$.
-Strict centring gives $h<r$, and hence $0<\beta<t\le\pi/4$. Summing the
+Strict centering gives $h<r$, and hence $0<\beta<t\le\pi/4$. Summing the
 following expression over the three edges gives a lower bound for the score:
 \[
  \frac{2\pi}3 u^2 b\sin^3t\cos t
@@ -788,7 +788,7 @@ definite Gram matrix $G$ is
  8\det G-d^T\operatorname{adj}(G)d=4\det G\,(2-r^2)>0,
  \qquad d=\operatorname{diag}G.
 \]
-It follows by solving $Gx=d/2$ for the circumcentre in edge coordinates. We next
+It follows by solving $Gx=d/2$ for the circumcenter in edge coordinates. We next
 explain why it suffices to exclude a negative \emph{minimum} on this partly open
 domain.
 
@@ -798,19 +798,19 @@ a configuration that is not legal. We show that the lower limit of the
 score is nonnegative in that case.
 
 A minimizing sequence has a convergent subsequence of vertices after translation,
-because the diameters are bounded. We pass also to limits of the centres and their
+because the diameters are bounded. We pass also to limits of the centers and their
 convex coefficients. A flat limit can occur only at radius $a$, by the negative inner
 product argument of Section~\ref{sec:partition}. We treat together a four-site limit at
-radius $a$, where the two added apices converge to the limiting centre, and a
-flat five-site limit. For a vertex $p$, each unit generator towards another
+radius $a$, where the two added apices converge to the limiting center, and a
+flat five-site limit. For a vertex $p$, each unit generator toward another
 site has dot product at most $-1/\sqrt2$ with $(p-c)/r$. Each added apex generator
 has dot product $-r/a\to-1$. Every unit vector in the tangent cone is therefore a
 nonnegative combination of generators with sum of coefficients at most two
-eventually. Since the limiting centre is a convex combination of the limiting
+eventually. Since the limiting center is a convex combination of the limiting
 sites, all limiting generators lie in one proper linear subspace. The distance
 of each unit direction to that subspace is at most twice the largest distance
 of a generator to it. The unit-ball sections thus lie in shrinking
-neighbourhoods of a null set, and all negative vertex charges tend to zero.
+neighborhoods of a null set, and all negative vertex charges tend to zero.
 Since the other terms are nonnegative, the lower limit of the score is
 at least zero.
 
@@ -834,7 +834,7 @@ is common to all the pyramids. Thus the nonflat pyramids partition
 volume in every ball up to null sets, even if some $v_i$ vanish.
 
 For a facet $T$, projection of $c$ onto its affine span gives its
-circumcentre. The pyramid is nonflat exactly when $r_T<a$, in which case it
+circumcenter. The pyramid is nonflat exactly when $r_T<a$, in which case it
 is one of the two pyramids of a four-site full cell. Reflection in the base
 exchanges them, so each has half the volume and half of every base angle
 fraction. A vertex missing from the base cannot belong to the pyramid, since
@@ -946,7 +946,7 @@ covered.
 Finally, we explain how a single corner can show that a box lies inside or
 outside the legal domain.
 For $k=4,5$ and squared pair distances $D$, put $D_{ii}=0$ and $K_{ij}=2-D_{ij}/2$.
-The legal set in $D_e\ge4$ is exactly $K\succ0$. In one direction, $K$ is the centred
+The legal set in $D_e\ge4$ is exactly $K\succ0$. In one direction, $K$ is the centered
 Gram of the sites plus $(2-r^2)$ times the all-ones matrix, and affine independence then
 gives strict positivity. Conversely, we realize the columns of a square root of $K$ as
 independent vectors of norm $\sqrt2$. Their affine span has dimension $k-1\le4$ and
@@ -968,11 +968,11 @@ Section~\ref{tiling:word} in decreasing child order. It tests all leading
 minors of $2048K$ as needed, expanding by permutations with absolute sum at
 most $24\cdot4096^4<2^{53}$. It requires the lower test to fail on every
 outside leaf, and either that failure or a successful upper test on every
-value leaf. In the latter case every coordinate path from the centre stays
+value leaf. In the latter case every coordinate path from the center stays
 legal. Thus the mean value inequality with rigorous absolute partial bounds
-$M_j$ and half-widths $h_j$ gives $f(D)\ge f(\mathrm{centre})-\sum_j M_jh_j$
+$M_j$ and half-widths $h_j$ gives $f(D)\ge f(\mathrm{center})-\sum_j M_jh_j$
 for the single-pyramid score $f$. A fixed coordinate has zero cost.
-Section~\ref{arith:apex} bounds the centre value by Arb, and the partials
+Section~\ref{arith:apex} bounds the center value by Arb, and the partials
 are bounded in Section~\ref{arith:partials}. At five sites the two readings
 of Section~\ref{tiling:integer} independently test the exclusions with
 integer arithmetic.
@@ -987,33 +987,33 @@ which is part (a) of Theorem~\ref{thm:main}.
 
 \section{Windows and periodic equality}\label{sec:window}
 In this section we deduce the remaining parts of Theorem~\ref{thm:main}.
-Part (b) follows from \eqref{eq:union} by counting centres in a large
+Part (b) follows from \eqref{eq:union} by counting centers in a large
 ball. In part (c), uniqueness uses \eqref{eq:union} and \eqref{eq:count},
 and attainment is a direct count.
 
 To prove part (b), let $y\in\mathbb R^4$ and $t>0$, and take $X=\Lambda\cap
-B_{t+1}(y)$. These are all the centres whose closed unit balls meet
+B_{t+1}(y)$. These are all the centers whose closed unit balls meet
 $B_t(y)$, so the covered volume there is at most $v\,\#X$. Their enlarged
 balls lie in $B_{t+1+a}(y)$, and hence by \eqref{eq:union} we have
 $8\,\#X\le v(t+1+a)^4$. Dividing the covered volume by $vt^4$ yields
 \eqref{eq:window}, uniformly in $y$. If we use $X=\Lambda\cap B_t(y)$
-instead, the same argument bounds the centre count in that window divided by
+instead, the same argument bounds the center count in that window divided by
 $vt^4$ by $(1+a/t)^4/8$. Passing to the upper limit gives both bounds for
 arbitrary packings, including unsaturated ones.
 
-For the uniqueness in part (c), we first show that every centre of a
+For the uniqueness in part (c), we first show that every center of a
 periodic packing attaining either bound has cubic count 24. The equality
 case of Proposition~\ref{prop:local} then lets us reconstruct the lattice.
 
 \subsection{Deficits recur in a periodic packing}\label{window:deficits}
-In a periodic packing, a deficit at one centre recurs at every translate
-of that centre. We show that this lowers the density by a definite
+In a periodic packing, a deficit at one center recurs at every translate
+of that center. We show that this lowers the density by a definite
 amount.
 
 Suppose that a nonempty packing has finitely many representatives $u_1,\ldots,u_m$ under
 translations preserving $\Lambda$. If some $p$ has $B_\Lambda(p)=24-\delta$ for
 $\delta>0$, put $C=\sum_i|p-u_i|$ and $X'=\Lambda\cap B_{t+1+C}(y)$. Every $x\in X$
-is $u_i+z$ for some period $z$. We send it to $p+z\in X'$, a centre with the same
+is $u_i+z$ for some period $z$. We send it to $p+z\in X'$, a center with the same
 deficit $\delta$. No image has more than $m$ preimages, since the representative and
 image determine $x$. Thus by \eqref{eq:union}
 \[
@@ -1022,18 +1022,18 @@ image determine $x$. Thus by \eqref{eq:union}
  \le v(t+1+C+a)^4.
 \]
 The resulting uniform upper density is at most $v/(8+\delta/(6m))<\pi^2/16$.
-Similarly, using crops of radius $t$ and $t+C$ gives a centre density at
-most $1/(8+\delta/(6m))<1/8$. Hence every centre of a periodic equality
+Similarly, using crops of radius $t$ and $t+C$ gives a center density at
+most $1/(8+\delta/(6m))<1/8$. Hence every center of a periodic equality
 packing has $B_\Lambda=24$. The count uses every translate of a site,
 including at $m=1$. This finite displacement argument avoids assigning cells
 across period boundaries.
 
 \subsection{Propagation}\label{window:propagation}
 We now show that a periodic equality packing is isometric to
-$\sqrt2D_4$. By \eqref{eq:count} every centre has a regular contact
-shell. The idea is that the shell at one centre determines the shells at
-its neighbours, so that the packing contains a whole copy of the lattice,
-which leaves no room for further centres.
+$\sqrt2D_4$. By \eqref{eq:count} every center has a regular contact
+shell. The idea is that the shell at one center determines the shells at
+its neighbors, so that the packing contains a whole copy of the lattice,
+which leaves no room for further centers.
 
 An orthogonal
 transformation takes $\sqrt2D_4$, where $D_4=\{z\in\mathbb Z^4:\sum_i z_i\text{
@@ -1054,7 +1054,7 @@ contact displacements.
 
 Fix a site and coordinates in which its contact displacements are the 24
 vectors of length two in $H$. Suppose that some site has these same contact
-displacements. At the neighbouring site one
+displacements. At the neighboring site one
 generator $g$ away, the local lattice contains
 $-g$. It also contains $z-g$ for every old contact vector $z$ satisfying $|z-g|=2$.
 Thus it contains $g$ and all these $z$. For $g=d$ this includes every $a_i$. For
@@ -1065,7 +1065,7 @@ length-two vectors of the new local lattice, so they occur as
 contacts at this new site. By induction, the packing contains the entire translate of
 $H$.
 
-It remains to show that there are no other centres. For a real coordinate,
+It remains to show that there are no other centers. For a real coordinate,
 the distances to the nearest even and odd integers are $s$ and $1-s$ for
 some $0\le s\le1$, and their squared sum is at most one. Rounding all four
 coordinates separately in each grid gives total squared error at most four
@@ -1075,17 +1075,17 @@ extra site can occur. This uses no prior connectivity of the packing.
 \subsection{Attainment}\label{window:attainment}
 Finally, we show that the lattice attains both bounds. Each grid has a
 tiling by half-open cubes of volume 16 and circumradius two. In each
-tiling the cubes with centres in $B_t(y)$ cover $B_{t-2}(y)$ and lie in $B_{t+2}(y)$
+tiling the cubes with centers in $B_t(y)$ cover $B_{t-2}(y)$ and lie in $B_{t+2}(y)$
 when $t>2$. Adding and dividing by two gives
 \[
  v(t-2)^4\le8\,\#(H\cap B_t(y))\le v(t+2)^4.
 \]
-The disjoint open unit balls with centres in $B_{t-1}(y)$ lie in the window. Using
-also the upper crop at $t+1$ shows that the centre ratio converges to $1/8$ and the
+The disjoint open unit balls with centers in $B_{t-1}(y)$ lie in the window. Using
+also the upper crop at $t+1$ shows that the center ratio converges to $1/8$ and the
 covered fraction to $v/8=\pi^2/16$, uniformly in $y$. This argument for attainment
 uses no upper-bound input.
 
 By contrast, uniqueness cannot extend to all equality packings. Deleting one
-centre changes the covered fraction by at most $t^{-4}$ and destroys the
-contact shell at each of its neighbours. This completes the proof of
+center changes the covered fraction by at most $t^{-4}$ and destroys the
+contact shell at each of its neighbors. This completes the proof of
 Theorem~\ref{thm:main}.\hfill$\square$

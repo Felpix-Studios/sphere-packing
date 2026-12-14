@@ -3,10 +3,10 @@
 In this section we bound the errors made when the formulas of
 Section~\ref{app:cells} are evaluated on a box, and we state what a
 successful test then implies. Since a box can meet the legal region in a
-very thin set, a value at its centre need not be the value of a legal
+very thin set, a value at its center need not be the value of a legal
 simplex. The following argument therefore specifies what each numerical
 test establishes \emph{at the legal points} of its closed box. The
-centre evaluation used at four sites will require a stronger domain
+center evaluation used at four sites will require a stronger domain
 test.
 
 \begin{proposition}[Implications of the numerical tests]\label{arith:enclosures}
@@ -14,7 +14,7 @@ Assume the arithmetic conditions below. In a successful verification,
 the following implications hold.
 \begin{enumerate}
 \item At four sites the ordinary partial derivative bounds enclose the
-partials of the single-pyramid score. A successful centre and variation
+partials of the single-pyramid score. A successful center and variation
 test on a wholly legal box gives a strictly positive score throughout
 it.
 \item At five sites the direct value test gives a strictly positive
@@ -89,7 +89,7 @@ test.
 
 There are two ways to exclude the three fatal exceptions. In the first,
 each worker clears its thread's exception flags before a four-site root
-or a five-site unit and reads them afterwards. For this we require that
+or a five-site unit and reads them afterward. For this we require that
 every guarded operation execute between these calls and that intervening
 calls, including library routines, preserve any flags raised. In the
 second, the worker also enables synchronous traps for all three
@@ -317,7 +317,7 @@ We use only the first two for $k=2$. Differentiating the two simple
 fractions of $1/(1+x^2)$ at poles $\pm i$ bounds the $n$th derivative of
 arctangent on the real line by $(n-1)!$. Thus a tail of $B^{k+1}/(k+1)$
 suffices for \emph{every} spread, and the stored formula also multiplies
-the tail by $H$. The centre is restricted to $|z|\le 2^{80}$ and the
+the tail by $H$. The center is restricted to $|z|\le 2^{80}$ and the
 spread to $B\le2^{80}$ at degree two or $B\le2^{180}$ at degree four.
 
 We next bound the error in the computed coefficients. Let $K_j$ be the
@@ -325,7 +325,7 @@ absolute majorants obtained by replacing the two differences by sums and
 $z$ by $|z|$, so that each $K_j\le1$. The computed coefficients differ
 from the exact ones by at most $\Gamma(24)K_j$, and computed majorants
 are at least $(1-\Gamma(24))K_j$. To see this, we treat large and small
-centres separately. For $|z|\ge 2^{-50}$ the formation of $d$ uses at
+centers separately. For $|z|\ge 2^{-50}$ the formation of $d$ uses at
 most three relative factors, since perturbing the second term in $1+z^2$
 changes the sum by at most the same relative amount. A computed square
 of $d$ uses seven factors. Even the last two coefficients use at most
@@ -400,7 +400,7 @@ with $\rho$ are normal. For $\tau\le1/2$, the inverse denominator in
 either tail amplifies a lost numerator by at most $32$. Above $1/2$ the
 powers are normal and even $(1-\tau)^{-9/2}<2^{140}$.
 \item An absolute loss in powering $B$ requires $B<1$, and further
-copies of $B$ cannot then magnify it. The small-centre argument for
+copies of $B$ cannot then magnify it. The small-center argument for
 arctangent dealt separately with errors in its coefficients. There is
 room for the powers themselves. At degree four $B^5\le2^{900}$, and for
 input totals $U,V$ of norm plus remainder the product total is at most
@@ -561,7 +561,7 @@ $x_f^2+y_f^2=\widetilde Q_{ii}\widetilde Q_{jj}$. The interior dihedral
 is the argument of $x_f+i y_f$ in $(0,\pi)$. When we divide by $x_f$,
 the reciprocal guard fixes its sign. We then use $\arctan(y_f/x_f)$ for
 positive $x_f$ and add $\pi$ for negative $x_f$. Otherwise we use
-$\pi/2-\arctan(x_f/y_f)$, which includes $x_f=0$. The centre comparison
+$\pi/2-\arctan(x_f/y_f)$, which includes $x_f=0$. The center comparison
 just selects an identity, and every division in the selected identity
 must succeed.
 
@@ -658,7 +658,7 @@ determinant values can occur.
 
 In this subsection we enclose the partial derivatives used in the sign
 tests. At four sites the ordinary partial derivatives also bound how far
-the score can fall below its value at the centre of a legal box.
+the score can fall below its value at the center of a legal box.
 
 At four sites we use the same Gram construction with an extra apex at
 squared distance two from each base site, and only the base edges
@@ -736,7 +736,7 @@ we have $D_*>(3/8)2^{-28}>2^{-30}$. The root is at least $2^{-537}$, so
 the necessary product and quotient are normal and $J$ covers their
 rounding. A certified sign of the weight derivative permits replacing
 the corresponding endpoint by zero. The additions to $H_0$ are directed
-outwards. This calculation requires successful roots of $m_f,D_e$ and
+outward. This calculation requires successful roots of $m_f,D_e$ and
 reciprocals of the indicated denominators. It uses $P>0$ only at the
 legal point to preserve the derivative sign.
 
@@ -747,7 +747,7 @@ three selected angle calculations for $S_e$. Each sign test uses a
 strict endpoint of a valid enclosure, and the five-site derivative test
 uses a negative upper endpoint of the regularized derivative.
 
-For a centre and variation test we require all six finite ordinary
+For a center and variation test we require all six finite ordinary
 partial enclosures. We use only boxes for which the separate domain test
 gives legality throughout, or excludes all legal points. In the former
 case, for midpoint $c$, upward coordinate radii $r_i$ and the largest
@@ -888,16 +888,16 @@ edge has upper endpoint at most eight. The fallback zero is valid
 because the actual credit is nonnegative. The same retained sum enters
 both possible brackets in \eqref{cells:bracket}. The face-sum version
 bounds the combined model, while the maximum version rounds the product
-to be subtracted upwards, then the difference and the addition of the
-lower edge bound downwards. We select the larger of the available finite
+to be subtracted upward, then the difference and the addition of the
+lower edge bound downward. We select the larger of the available finite
 lower bounds and require strict positivity. At five sites all five
 choices of omitted vertex must pass. Since each pyramid has $\sqrt p>0$
 at the legal point, the signs follow as in Section~\ref{cells:fan}.
 
-\subsection{Ball evaluation of the four-site centre}\label{arith:apex}
+\subsection{Ball evaluation of the four-site center}\label{arith:apex}
 
 The variation bound of Section~\ref{arith:partials} requires a rigorous
-lower bound for the score at the centre of the box. We obtain it from
+lower bound for the score at the center of the box. We obtain it from
 exact rational data and ball arithmetic. The apex fraction is an
 integral, so we must also show that the integrand meets the requirements
 of the integration rule.
@@ -937,7 +937,7 @@ signed $R_{ij}$ unless its entire ball equals zero. The factor
 $1/(2\pi)$ occurs both inside the conditional probability and outside
 the integral.
 
-For complex inputs, we centre each polynomial at the midpoint of the
+For complex inputs, we center each polynomial at the midpoint of the
 rectangle. Successive descending synthetic divisions leave the value at
 the midpoint and the coefficients of the quotient after subtraction of
 that value. Repeating this gives the coefficients in powers of the
@@ -949,7 +949,7 @@ to zero.
 At working precision $64$ bits with a $40$-bit accuracy goal, the real
 and complex ball integration rule uses two kinds of
 requests~\cite{FLINT}. Order zero requires an enclosure of the integrand
-values. Order one requires in addition holomorphy on a neighbourhood of
+values. Order one requires in addition holomorphy on a neighborhood of
 the whole supplied rectangle bounding the quadrature ellipse. The
 evaluations within one integral reuse mutable intermediate storage.
 Before integration we therefore require FLINT to report exactly one
@@ -968,7 +968,7 @@ real intervals, and the other two treat broader rectangles.
 direct real Horner evaluation requires strictly positive lower bounds
 for $m,E$ for each used pair. The roots are then positive and the
 arctangent argument is real. By continuity and compactness there is a
-complex neighbourhood of that interval carrying the same analytic
+complex neighborhood of that interval carrying the same analytic
 branches. Hence the real enclosure suffices also if the order-one
 rectangle degenerates to such an interval. The imaginary ball must be
 exactly zero for this calculation.
@@ -979,7 +979,7 @@ excludes zero or the real part is strictly positive. We use principal
 square roots. The first method computes an upper bound $Y_*$ on
 $|c|/\sqrt{|E|}$, with a lower bound in the denominator. It requires
 $Y_*<1$ and a positive downward bound for $1-Y_*^2$ after squaring
-upwards. The absolute power series gives
+upward. The absolute power series gives
 \[
  \left|\arctan\frac{c}{\sqrt E}\right|
  \le \frac{Y_*}{1-Y_*^2}
@@ -992,7 +992,7 @@ and proves holomorphy. We bound each summand of the integrand by
 \]
 using upper numerator and lower denominator magnitudes throughout. The
 constant was checked in Section~\ref{arith:scalar}. The sum of these
-bounds is a valid radius for each component of a complex box centred at
+bounds is a valid radius for each component of a complex box centered at
 zero.
 
 \item If the magnitude test is inconclusive, let $v=\sqrt E$. For order

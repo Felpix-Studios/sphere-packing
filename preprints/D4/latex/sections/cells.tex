@@ -67,15 +67,15 @@ by \eqref{cells:cap}.  The score is therefore at least
 \end{equation}
 
 \paragraph{Three sites.}
-For three sites let $O$ be the triangle centre and $r$ its radius.  We
+For three sites let $O$ be the triangle center and $r$ its radius.  We
 bound the score from below by three terms, one from an open wedge along
 each edge.  For an edge $AB$ of half-length $h$ keep $H,t$ as above and
 put
 \[
  q=\sqrt{r^2-h^2},\qquad \rho=\sqrt{2-r^2},\qquad b=q/H,\qquad k=q/h .
 \]
-Strict centring and $r<a$ give $0<b<1$.  We use axial coordinate $s$
-from $A$ towards $B$, coordinate $p$ perpendicular to $AB$ towards $O$,
+Strict centering and $r<a$ give $0<b<1$.  We use axial coordinate $s$
+from $A$ toward $B$, coordinate $p$ perpendicular to $AB$ toward $O$,
 and $z\in\mathbb R^2$ normal to the triangle.  Thus $O=(h,q,0)$, and the
 auxiliary points are $(h,q,z_0)$ with $|z_0|=\rho$.  The open wedge
 \[
@@ -289,7 +289,7 @@ Since the rows of $B^{-1}$ point along the inward normals, we have
 $R_{ij}=-\cos\theta_{ij}$ for base indices.
 
 For positive definite correlation $R$, let $\Phi(R)$ be the positive
-orthant probability of $Y$ with centred Gaussian density $p_R$.  We
+orthant probability of $Y$ with centered Gaussian density $p_R$.  We
 differentiate with respect to a symmetric off-diagonal pair.  With
 $Q=R^{-1}$, differentiation of the determinant and exponent gives
 \[
@@ -422,7 +422,7 @@ their sum.  We therefore bound the score after extracting a common
 factor proportional to height.  This gives the thin-pyramid bound
 \eqref{cells:bracket} used in Section~\ref{signs:interface}.
 
-Let $T$ be a tetrahedron of sites with centre $O$ and radius $r<a$.  Let
+Let $T$ be a tetrahedron of sites with center $O$ and radius $r<a$.  Let
 $Z$ be equidistant from the sites at distance $R>r$, and $H=|Z-O|$.  We
 charge only the base vertices and base edges.  If $G_T$ is the three-ray
 difference Gram of $T$ and $d=\operatorname{diag}G_T$, put
@@ -431,7 +431,7 @@ difference Gram of $T$ and $d=\operatorname{diag}G_T$, put
  Y=\tfrac14d^\top\operatorname{adj}(G_T)d=P_T r^2,\\
  p&=P_T R^2-Y=P_T H^2 .
 \end{align*}
-The identity for $Y$ follows by solving $G_T v=d/2$ for the centre
+The identity for $Y$ follows by solving $G_T v=d/2$ for the center
 coordinates.  Orthogonal projection of $Z$ onto the base gives $O$.
 Thus the pyramid volume is $\sqrt p/24$ and $H/r=\sqrt p/\sqrt Y$.  In a
 subdivision of a five-site simplex this $p$ is the determinant of a
@@ -442,16 +442,16 @@ single pyramid.
 We bound the vertex fractions from above by covering the entering
 directions with cones.  At each base vertex $A$ take the six flags $A\in
 E\subset F\subset T$ of an edge and a triangle.  The successive points
-are $A$, the midpoint of $E$, the centre of $F$, $O$, and $Z$.  Their
+are $A$, the midpoint of $E$, the center of $F$, $O$, and $Z$.  Their
 four increments have positive lengths $h,q,\ell,H$ and are mutually
-orthogonal.  Indeed, each centre projects onto the centre of the
-preceding face, and strict centring separates consecutive centres.
+orthogonal.  Indeed, each center projects onto the center of the
+preceding face, and strict centering separates consecutive centers.
 
 The cones on these flags cover every entering direction at $A$.  To see
 this, keep the coefficient of $Z-A$ and express the rest in the rays
 from $A$ to the other sites.  With coefficients $u_j\ge0$ and positive
-barycentric coordinates $d_j$ of the current face centre, subtract
-$\min_{j\ne A}u_j/d_j$ times its centre ray.  This leaves nonnegative
+barycentric coordinates $d_j$ of the current face center, subtract
+$\min_{j\ne A}u_j/d_j$ times its center ray.  This leaves nonnegative
 coefficients and removes at least one site.  We delete one attaining the
 minimum and repeat down to the edge.  Ties may be included more than
 once.
@@ -599,9 +599,9 @@ edge once.
 \subsubsection{Applying the bound to full cells}\label{cells:fan}
 
 With four sites we take $R^2=2$ and double the pyramid bound.  With five
-sites let $c$ be the common centre and $R<a$ its radius, and cone each
+sites let $c$ be the common center and $R<a$ its radius, and cone each
 of the five facets to $c$.  Each resulting pyramid has positive height
-by strict centring.  If an interior point has coordinates $b_i$ and $c$
+by strict centering.  If an interior point has coordinates $b_i$ and $c$
 has coordinates $v_i>0$, subtract $\min_i b_i/v_i$ times the coordinates
 of $c$.  A unique minimizing index places the point inside the pyramid
 on the opposite facet, while ties give lower dimensional pieces.  Thus
@@ -619,7 +619,7 @@ separately on all five bases, using the same squared radius $R^2$ in
 every call.
 
 To enclose this radius, write $x_i$ for the five vertices.  Summing the
-centred products gives
+centered products gives
 \[
  0\le\left|\sum_i(x_i-c)\right|^2
      =25R^2-\sum_{i<j} D_{ij}\le25R^2-40 ,

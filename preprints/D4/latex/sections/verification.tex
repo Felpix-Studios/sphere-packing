@@ -42,7 +42,7 @@ mass 24. For the separate estimate in Section~\ref{stars:radial},
 we also check the allowance for a mass shortfall and the marked
 inequalities on the extended ranges. The comparison on each of the
 $5\,120\,000$ radial intervals then bounds the weight of the other
-neighbours.
+neighbors.
 
 \item \emph{Arithmetic and domains.} This group checks the coefficient
 identities for the score, the determinant and its change of
@@ -56,7 +56,7 @@ The next checks concern the exception flags and traps described in
 Section~\ref{arith:contract}. We followed the branches, including the
 five-site jump table. On every normal path to a trace write or
 successful five-site return, the worker clears the flags before the
-calculation and tests them afterwards. For each of $4096$ roots and
+calculation and tests them afterward. For each of $4096$ roots and
 $1084$ units we induced overflow, division by zero and invalid
 operation in separate trials just after the clear. All $15\,540$
 trials ended in rejection at the final flag test. With synchronous
@@ -89,7 +89,7 @@ It remains to state the arithmetic and the assumptions behind these
 checks. The checks use exact integer and rational operations, Arb ball
 arithmetic \cite{Arb,FLINT} and the enclosures of
 Section~\ref{app:arithmetic}. The local certificates use 224-bit
-checks, the four-site centre calculation uses 64 bits with a 40-bit
+checks, the four-site center calculation uses 64 bits with a 40-bit
 accuracy goal, and the five-site proof uses guarded binary64.
 We assume faithful compilation and execution and correct implementation
 of the arithmetic and library contracts. The programs verify fixed
@@ -103,7 +103,7 @@ for developing the new ideas of this proof. The manuscript was
 proofread by the author. The author welcomes detailed questions
 regarding the use of AI in this work.
 
-\section*{Acknowledgements}
+\section*{Acknowledgments}
 The author thanks Evolving Programs for providing tokens at no cost.
 The author also thanks Henry Cohn for correspondence. Prior to being
 posted, the author was made aware of a solution produced by an
