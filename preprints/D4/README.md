@@ -16,9 +16,9 @@ The author was made aware of a solution produced by an internal version of Claud
 Let $\Lambda$ be a packing of unit balls, put $a=\sqrt{2}$ and let $B(p)$ sum the weights $((2a-|p-q|)_+/(2a-2))^3$ over $q\ne p$ in $\Lambda$. For every finite $X\subseteq\Lambda$ we obtain
 
 $$
-\operatorname{vol}_4\left(\bigcup_{p\in X} B_a(p)\right)
-\ \ge\ 8\,\#X+\frac16\sum_{p\in X}(24-B(p))
-\ \ge\ 8\,\#X.
+\mathrm{vol}_4\left(\bigcup_{p\in X} B_a(p)\right)
+\ge 8|X|+\frac16\sum_{p\in X}(24-B(p))
+\ge 8|X|.
 $$
 
 Two local arguments give this result.
