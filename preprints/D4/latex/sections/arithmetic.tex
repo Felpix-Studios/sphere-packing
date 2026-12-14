@@ -1,0 +1,1024 @@
+\section{Enclosures for the four-site and five-site tests}\label{app:arithmetic}
+
+In this section we bound the errors made when the formulas of
+Section~\ref{app:cells} are evaluated on a box, and we state what a
+successful test then implies. Since a box can meet the legal region in a
+very thin set, a value at its centre need not be the value of a legal
+simplex. The following argument therefore specifies what each numerical
+test establishes \emph{at the legal points} of its closed box. The
+centre evaluation used at four sites will require a stronger domain
+test.
+
+\begin{proposition}[Implications of the numerical tests]\label{arith:enclosures}
+Assume the arithmetic conditions below. In a successful verification,
+the following implications hold.
+\begin{enumerate}
+\item At four sites the ordinary partial derivative bounds enclose the
+partials of the single-pyramid score. A successful centre and variation
+test on a wholly legal box gives a strictly positive score throughout
+it.
+\item At five sites the direct value test gives a strictly positive
+score. The determinant test gives this conclusion wherever the
+determinant belongs to an interval selected by the mask and certified
+positive, including its endpoints. The original determinant bound
+encloses the determinant on the entire box.
+\item A successful derivative sign test gives the asserted strict sign
+at each legal point. A successful thin-pyramid test gives a positive
+lower bound at each legal point where it is used.
+\end{enumerate}
+\end{proposition}
+
+We prove the proposition in stages. Sections~\ref{arith:contract}
+to~\ref{arith:scalar} state the assumptions and bound the errors of the
+basic operations, and Sections~\ref{arith:five} to~\ref{arith:apex} then
+treat the tests themselves. Here and below, derivatives are with respect
+to squared lengths. The proposition does not convert a derivative sign
+into a value bound. The argument about a negative minimum and the
+verification that all boxes are accounted for are separate.
+
+\subsection{Arithmetic assumptions and error accounting}\label{arith:contract}
+
+We first state the assumptions on the arithmetic and then explain how we
+count rounding errors and how failed operations are recorded. For the
+binary calculations we assume IEEE binary64, rounding to nearest with
+ties to even, gradual underflow, correctly rounded basic operations
+including square root, and the indicated conversions, scaling by powers
+of two and steps to adjacent numbers. Each operation rounds separately,
+in the order given, without contraction, reassociation or excess
+precision. We also assume faithful execution, including the
+floating-point environment and the real and complex ball arithmetic and
+integration contracts of FLINT~\cite{FLINT}. We specify the use of the
+integration contract below. The binary hypotheses apply to the part of
+the computation for which we derive explicit rounding errors.
+
+Write $\operatorname{fl}$ for rounding to binary64. A step to the
+adjacent number below or above a nearest result gives a directed
+endpoint. For nonzero finite numbers one can step the magnitude bits
+according to the sign, while at either signed zero the two results are
+$\pm 2^{-1074}$. Interval products use the extrema of all four products,
+or just the two extreme pairs when both intervals are nonnegative.
+Because rounding to nearest is monotone, the endpoint steps suffice also
+when two rounded products tie.
+
+Set
+\[
+ u=2^{-53},\qquad \eta=2^{-1074},\qquad
+ \Gamma(n)=\frac{nu}{1-nu}.
+\]
+For an exact result $z$ the finite rounded result has the form
+$z(1+\delta)+e$, with $|\delta|\le u$ and $|e|\le\eta$. One can take
+$e=0$ for addition and subtraction, since any exact subnormal sum is an
+integer multiple of $\eta$. A product of $n$ relative factors $1+\delta$
+or their reciprocals differs from one by at most $\Gamma(n)$ for the
+counts used here, because $(1-u)^n\ge 1-nu$ and $1+u\le (1-u)^{-1}$.
+When we expand a computed expression, we count a factor each time its
+intermediate occurs, even if the intermediate was computed just once.
+Taking a positive square root can only reduce the relative discrepancy.
+For signed sums we bound the error against the sum of absolute summands.
+In particular, we do not ascribe a small relative error to a difference
+of two uncertain quantities.
+
+All required endpoints for acceptance are finite. A failed division or
+root test marks its result unusable, even when the calculation continues
+with dummy data, and the checks retain these marks for the operations on
+which the selected answer depends. At the worker level, an overflow, an
+invalid operation, division by zero or a violation of the scale guards
+below invalidates the computation. By contrast, we allow underflow and
+account for it explicitly. The scale guards persist until the final
+test.
+
+There are two ways to exclude the three fatal exceptions. In the first,
+each worker clears its thread's exception flags before a four-site root
+or a five-site unit and reads them afterwards. For this we require that
+every guarded operation execute between these calls and that intervening
+calls, including library routines, preserve any flags raised. In the
+second, the worker also enables synchronous traps for all three
+exceptions. For this we require that the traps remain enabled throughout
+the guarded arithmetic and that any such exception interrupt the
+computation immediately. Under these conditions a successful traversal
+excludes a fatal exception even if a later operation could clear its
+flag.
+
+Finally, the four-site calculation fixes the weight exponent at three.
+The five-site calculation sets and checks the same exponent before the
+auxiliary tests are initialized. It also requires the actual
+implementations of all these tests and rejects records of type $3$.
+
+\subsection{Polynomial models}\label{arith:models}
+
+We enclose a function on a box by a polynomial model, which consists of
+a polynomial and a bound on the remaining error. For one box and one
+function the assertion represented by a model is
+\[
+ f(t)=A(t)+\epsilon(t),\qquad
+ A(t)=\sum_{|\alpha|\le k} a_\alpha t^\alpha,\qquad
+ |\epsilon(t)|\le r,\qquad |t_i|\le 1.
+\]
+The polynomial has the stored binary64 numbers as \emph{exact}
+coefficients, so the errors made in computing them must be charged to
+the remainder bound $r$. Write $N_i(A)=\sum_{|\alpha|=i}|a_\alpha|$ and
+$N(A)=\sum_iN_i(A)$. An input on $[l,h]$ uses a rounded midpoint $c$
+clipped to $[l,h]$ and a coefficient at least $\max(c-l,h-c)$, obtained
+by stepping the larger computed distance up. This covers both endpoints
+even when $l$ and $h$ are adjacent numbers. Repeated occurrences of the
+same input use the same normalized coordinate, while for an interval
+constant we use the analogous radius as a remainder. These constructions
+require neither exact midpoint rounding nor independence of errors.
+
+The following table gives the factors for rounding a coefficient
+calculation ($\rho$) and for widening a final bound ($s$). Decimal
+constants in the calculation denote their binary64 values.
+\[
+\begin{array}{ccrrr}
+\toprule
+ k&\text{variables}&\text{coefficients at most}&\rho&s\\
+\midrule
+ 2&6,7,10&66&10^{-15}&10^{-13}\\
+ 4&10&1001&4\cdot10^{-15}&10^{-12}\\
+\bottomrule
+\end{array}
+\]
+We use the further constants
+\[
+ \begin{aligned}
+ I&=\operatorname{fl}(1+10^{-10}),& J&=\operatorname{fl}(1+10^{-12}),\\
+ H&=\operatorname{fl}(1+10^{-9}),& Z&=2^{-250}.
+ \end{aligned}
+\]
+The remainder update on a computed nonnegative charge $E$ is
+$\operatorname{fl}(\operatorname{fl}(I E)+Z)$. Here the factor $I$
+allows for relative losses in computing the charge, and the term $Z$
+allows for absolute losses. We give the required charges first and
+justify the margins for computing them below.
+
+\paragraph{Arithmetic on polynomials.}
+For $A\pm B$ we use the charge $r_A+r_B+\rho(N(A)+N(B))$. Negation is
+exact, and for a stored scale $c$ we use $|c|r_A+\rho |c|N(A)$. If the
+exact scale is in $[c-w,c+w]$, we add $w(N(A)+r_A)$, using the original
+input on the right. This estimate holds even for a scale depending on
+the point. In the few direct scalings by the rounded values of
+$1/3,1/24,1/48$, the intended multiplier differs from the stored one by
+less than $u$ times its magnitude. Thus $\rho>2u$ covers the two
+coefficient errors, and the inflation by $I$ covers the change on the
+incoming remainder.
+
+For a product we keep the terms of degree at most $k$ and use the charge
+\[
+ \begin{aligned}
+ &r_A(N(B)+r_B)+r_BN(A)
+       +\sum_{i+j>k}N_i(A)N_j(B)\\
+ &\hspace{35mm}{}+\rho N(A)N(B).
+ \end{aligned}
+\]
+The first line follows by expansion and $|t^\alpha|\le1$. The second
+line covers the rounding of the retained coefficients, and to verify it
+we count the products that enter one coefficient. A coefficient at
+degree two contains at most four products. Indeed, a diagonal term has
+the two constant times quadratic products and one linear times linear
+product, while a mixed term has two of the last kind. At degree four a
+monomial with multiplicities $m_i$ has
+$\prod_i(1+m_i)\le 2^{\sum m_i}\le16$ ordered decompositions. Summing
+the individual absolute error bounds thus costs at most $\Gamma(4)$ or
+$\Gamma(16)$ times $N(A)N(B)$, respectively, apart from absolute losses,
+and both constants are below the respective $\rho$.
+
+\paragraph{Stored coefficients.}
+The quadratic arrays store the upper triangle including the diagonal,
+and their cached linear and quadratic norms are renewed after writes. A
+sum of nonnegative representable numbers can vanish only if every
+summand vanishes. This justifies the constant shortcut when both
+nonconstant norms and the remainder vanish.
+
+For clarity, we describe how the sparse degree-four calculation
+implements the same convolution. We encode a monomial by a weakly
+increasing tuple of symbols $1,\ldots,10$, including the empty tuple.
+Increasing the rightmost nonmaximal symbol and resetting the subsequent
+symbols to its new value enumerates these tuples in order at each fixed
+length. There are $1,10,55,220,715$ rows, and their base-eleven codes
+with empty code zero are distinct and at most $14640$. Merging two
+sorted tuples with total length at most four assigns each ordered pair
+to its unique target row. There are $\binom{24}{4}=10626$ such pairs, by
+counting monomials of degree at most four in two sets of ten symbols.
+
+Each model has a set of allowed variables and lower and upper degree
+bounds. Only rows in this range supported on that set are live, and
+other rows read as zero. Sums and selection take the union of the sets
+and the enclosing degree range, while products take the union and add
+the degree bounds, truncating at four and allowing an empty range. The
+constant of a positive-degree power is stored as zero. When removing the
+constant for an arctangent, the calculation instead raises the lower
+degree to at least one and sets the constant norm to zero, and no use of
+this view accesses the old constant. The norm calculations use precisely
+the same live rows, and all bounded outputs either include degree zero
+or have its row set to zero.
+
+The product schedule filters both inputs by their variable sets and
+degree ranges. Its key uses two disjoint ten-bit fields, a symmetry bit
+and four disjoint four-bit fields, leaving the unused all-ones key
+distinct. A target with no contributing pair is set to zero, and the
+other targets are grouped by pair count and presence of a diagonal. For
+groups of eight, both recording and reading run through all eight
+targets at each pair index. The residual targets use all pairs of one
+target at a time. Diagonals use target order. There are four binary64
+entries per row, one per box being evaluated together, so each byte
+offset is at most $32000$ and fits its sixteen-bit field. For a square,
+only the sum over distinct row pairs is doubled before adding the
+diagonal, and this doubling is exact in the admitted range. These
+conventions give the convolution just counted in each of the four
+entries separately. Elementwise updates in place save the old metadata
+and error charges and use just the corresponding old entry. For products
+and unary operations the output is distinct from each input, although
+the two inputs to a square coincide. Intermediate powers use separate
+storage.
+
+\paragraph{Range of a model.}
+To bound a model on its box, we use $[0,1]$ for any nonconstant monomial
+with all exponents even and $[-1,1]$ for the others. We form nonnegative
+sums for the two deviations from the constant, including $r$, and add to
+each the slack $s(N(A)+r)$. The final subtraction and addition are
+stepped outward. It remains to show that the slack covers the rounding
+of these sums. Including computation and addition of the slack, the two
+row counts give path lengths at most $n=96,1056$, respectively. If the
+total magnitude is subnormal, all the nonnegative sums before slack are
+exact. Otherwise the slack even at the smallest normal magnitude exceeds
+$400\eta$, so a loss of $\eta$ in computing it leaves at least $99\%$ of
+its relative allowance. In both rows
+\[
+ 0.99s(1-\Gamma(n))>\Gamma(n).
+\]
+This covers summation error on either side, including the possible loss
+on adding the slack.
+
+\subsection{Unary operations}\label{arith:unary}
+
+We expand reciprocals, square roots and arctangents about the stored
+constant of their input and charge the tail of the series to the
+remainder. Write the input as $z+b$ where $z$ is its stored constant.
+The sum of the nonconstant norms and the remainder, multiplied by $I$,
+gives a computed upper bound $B$ for $|b|$. To justify this bound, we
+note that the sum has fewer than $1024$ roundings. If it is subnormal it
+is exact and the multiplication cannot decrease it. Otherwise the
+relative margin of $I$ suffices, even at the smallest normal number. In
+what follows $B$ is this already verified endpoint.
+
+\paragraph{Reciprocal and square root.}
+The tests require
+\[
+ 2^{-300}\le |z|\le 2^{300},\qquad
+ |z|>\operatorname{fl}(BH),
+\]
+and $z>0$ for a square root. Thus a reciprocal has the sign of $z$. Put
+$t=B/|z|$. If $t\ge2^{-500}$, the quantities entering
+$\tau=\operatorname{fl}(\operatorname{fl}(B/|z|)J)$ are normal and
+$t\le\tau<1-2^{-31}$. Indeed
+\[
+ J(1-u)^2>1,\qquad
+ J(1+u)^2<H(1-u)(1-2^{-31}).
+\]
+If $t<2^{-500}$, the true tails below are smaller than $2^{-1498}$
+before the final scale, and the next $Z$ covers them even if $\tau$
+rounds to zero. For $\tau\ge 1/2$, the subtraction $1-\tau$ is exact,
+while for smaller $\tau$ it costs at most one relative factor.
+
+The normalized argument $b/z$ uses $h=\operatorname{fl}(1/z)$. The
+discrepancy in the coefficients from computing and applying $h$ is at
+most $(u/(1-u)+u)|h|$ times the nonconstant norm, apart from absolute
+losses, and the charge uses $4\rho$ in place of this parenthesis.
+Inflation of $|h|r$ covers the scale discrepancy on the remainder. We
+compute the powers of this normalized argument through $k$ by the
+product rule above. The reciprocal uses the alternating geometric sum,
+while the square root uses the initial terms through degree $k$ of
+\[
+ 1+\tfrac12 v-\tfrac18v^2+\tfrac1{16}v^3-\tfrac5{128}v^4.
+\]
+The geometric remainder and Taylor's theorem give respective tails
+bounded by
+\[
+ \frac{\tau^{k+1}}{1-\tau},\qquad
+ C_k\,\frac{\tau^{k+1}}{(1-\tau)^{k+1/2}},
+ \qquad C_2=\tfrac1{16},\quad C_4=\tfrac7{256}.
+\]
+Here one may replace $\tau$ by the exact $t$ in the tiny case, and the
+root tail carries the additional factor $H$.
+
+We also include each power remainder times the absolute series
+coefficient. Each row combination costs at most $\Gamma(6)$ times the
+sum of the power norms, which is covered by $\rho$. The final scale by
+$h$ or $\operatorname{fl}(\sqrt z)$ adds to the ordinary scale charge
+$4\rho$ times the scale magnitude times the combined norm plus
+remainder. This covers the error of the scale itself.
+
+\paragraph{Arctangent.}
+For $d=1/(1+z^2)$ the coefficients of degrees one through four are
+\[
+ d,\qquad -zd^2,\qquad (3z^2-1)d^3/3,\qquad z(1-z^2)d^4 .
+\]
+We use only the first two for $k=2$. Differentiating the two simple
+fractions of $1/(1+x^2)$ at poles $\pm i$ bounds the $n$th derivative of
+arctangent on the real line by $(n-1)!$. Thus a tail of $B^{k+1}/(k+1)$
+suffices for \emph{every} spread, and the stored formula also multiplies
+the tail by $H$. The centre is restricted to $|z|\le 2^{80}$ and the
+spread to $B\le2^{80}$ at degree two or $B\le2^{180}$ at degree four.
+
+We next bound the error in the computed coefficients. Let $K_j$ be the
+absolute majorants obtained by replacing the two differences by sums and
+$z$ by $|z|$, so that each $K_j\le1$. The computed coefficients differ
+from the exact ones by at most $\Gamma(24)K_j$, and computed majorants
+are at least $(1-\Gamma(24))K_j$. To see this, we treat large and small
+centres separately. For $|z|\ge 2^{-50}$ the formation of $d$ uses at
+most three relative factors, since perturbing the second term in $1+z^2$
+changes the sum by at most the same relative amount. A computed square
+of $d$ uses seven factors. Even the last two coefficients use at most
+two such squares, a rounded $z^2$, multiplication by three where
+present, one signed addition and at most four more products or
+divisions. We expand the differences before estimating these factors.
+All nonzero coefficient products here are normal, since $d\ge2^{-161}$
+and a nonzero difference of a binary64 value from one has modulus at
+least $2^{-53}$. For $|z|<2^{-50}$ the combinations of one and the
+rounded $z^2$ or $3z^2$ round to signed units, and the coefficients
+reduce to $1,-z,\operatorname{fl}(-1/3),z$. Apart from rounding $-1/3$,
+the discrepancies are at most $10z^2$ times the respective majorants, by
+expanding $(1+z^2)^j$ for $j\le4$. At zero the vanishing terms agree
+exactly. This argument also handles subnormal $z$ before any large power
+can multiply its coefficient.
+
+Let $A_j,r_j$ model $b^j$. We charge $\sum_j K_j r_j$ and include the
+radius of the scalar arctangent enclosure derived in
+Section~\ref{arith:scalar}. Coefficient errors and rounding the row of
+at most four products together cost at most
+\[
+ \bigl(\Gamma(24)+(1+\Gamma(24))\Gamma(4)\bigr)
+       \sum_j K_j N(A_j).
+\]
+The factor in parentheses is below $40u$, while the computed charge uses
+$8\rho>40u$, and inflation covers the possible shortfall in the
+majorants. The additional nonnegative charge in powers of $B$ can be
+discarded in this comparison. The scalar constant is the rounded
+midpoint of its interval, with the larger distance to either endpoint
+stepped up.
+
+\subsection{Rounding of the remainder charges}\label{arith:underflow}
+
+The charges above are themselves computed with rounding. We now show
+that the update $\operatorname{fl}(\operatorname{fl}(I E)+Z)$ still
+leaves the full required amounts, treating relative losses first and
+absolute losses second.
+
+For the relative part, a path through any one norm has length less than
+$1024$, and a required summand has at most two such paths. The unary
+spread is already bounded before its powers are used, and fewer than
+$256$ further factors suffice on a path. Indeed, the longest power has
+exponent five, the denominator uses at most five copies of $1-\tau$ with
+at most four products or roots, a coefficient majorant costs at most
+$24$ factors and fewer than $64$ products and additions combine the
+terms of any one update. The power models have their own updates. We
+include the rounding of constants and the last addition of $Z$ in the
+estimate
+\[
+ I(1-\Gamma(4096))>1+8\cdot10^{-11}.
+\]
+In particular, the relative losses in the nonnegative charges leave the
+full required amounts. No subtraction of uncertain positive quantities
+in the coefficients was included in this estimate.
+
+The absolute losses must be bounded \emph{before the next remainder is
+stored}, because after that update every later operation propagates the
+previous remainder. The following checks delimit the possible
+amplification in a single update.
+\begin{enumerate}
+\item Each nonzero scale has modulus at least $2^{-900}$, so its product
+with $\rho$ is normal. In the ordered product
+$\rho\,\widehat N(A)\,\widehat N(B)$ of the computed norms, the first
+norm is zero or at least $2^{-900}$, or the second is at most $2^{100}$.
+Thus a loss in the first multiplication can grow by at most $2^{100}$.
+The width product, propagated remainders, discarded terms and retained
+coefficient products enter sums directly, with at most an exact doubling
+for a square.
+\item The normalized and outer scales of a reciprocal or root have
+modulus at most $2^{300}$ and at least $2^{-300}$, so their products
+with $\rho$ are normal. For $\tau\le1/2$, the inverse denominator in
+either tail amplifies a lost numerator by at most $32$. Above $1/2$ the
+powers are normal and even $(1-\tau)^{-9/2}<2^{140}$.
+\item An absolute loss in powering $B$ requires $B<1$, and further
+copies of $B$ cannot then magnify it. The small-centre argument for
+arctangent dealt separately with errors in its coefficients. There is
+room for the powers themselves. At degree four $B^5\le2^{900}$, and for
+input totals $U,V$ of norm plus remainder the product total is at most
+$2UV+2^{-249}$, by the product rule and its inflation. Starting below
+$2^{181}$, the square, cube and fourth power therefore stay below
+$2^{364},2^{547},2^{730}$.
+\end{enumerate}
+
+It remains to count the terms that can suffer such a loss. Even counting
+the four entries in every row, fewer than $2^{30}$ elementary terms
+enter an operation, since a full product has just $10626$ ordered pairs
+per entry, and a unary calculation uses at most three such products in
+addition to its row arithmetic. We allow a factor $16$ for repeated
+terms, doubling and small relative inflations. The combined absolute
+allowance needed is then less than or equal to
+\[
+ 16\cdot2^{30}\eta\,2^{100}2^{300}2^{140}=2^{-500}<Z/2.
+\]
+This covers multiple uses of a rounded square and leaves room for the
+tiny tails. Rounding the final addition retains at least $1-u$ of each
+summand, already allowed above. The scale tests are essential to this
+bound, because an absolute floor alone would give no control over the
+subsequent multiplication of a lost term by a very large factor.
+
+\subsection{Scalar arctangents and constants}\label{arith:scalar}
+
+Two scalar routines supply the intervals used above. Both reduce to
+$x\in[0,1]$ by oddness and, when necessary, by
+$\arctan x=\pi/2-\arctan(1/x)$ for $x>1$. The division and subtraction
+use interval endpoints, and a lower endpoint for a nonnegative argument
+or angle can be clipped at zero.
+
+The first routine applies $x\mapsto x/(1+\sqrt{1+x^2})$ three times,
+dividing the angle by eight. Each quotient uses both bounds on its
+positive denominator, and the reduced upper endpoint must be below
+$\operatorname{fl}(0.0986)$. Directed Horner evaluation of the
+alternating polynomial through $-x^{19}/19$ and widening on each side by
+$\operatorname{fl}(10^{-22})$ enclose the angle, since
+$\operatorname{fl}(0.0986)^{21}/21<\operatorname{fl}(10^{-22})$.
+Multiplying by eight and reversing the reductions then gives the
+enclosure.
+
+The second routine, used at four sites, takes
+\[
+ j=\lfloor\operatorname{fl}(64x+1/2)\rfloor,\qquad
+ c=j/64,\qquad y=\frac{x-c}{1+xc}.
+\]
+Then $\arctan x=\arctan c+\arctan y$ without a change of branch. To
+bound the error we first show that $y$ is small and then estimate the
+polynomial that approximates its arctangent.
+
+Here $0\le j\le64$. Multiplication by $64$ is exact and the addition has
+absolute error at most $2^{-47}$, which gives $|x-c|\le(1+2^{-46})/128$.
+The numerator subtraction can round, for instance at $x=2^{-7}-2^{-60}$.
+With the rounded numerator and directed denominator bounds, the signed
+quotient endpoints $v_-,v_+$ enclose $y(1+\delta)$ with $|\delta|\le u$.
+In particular,
+\[
+ v_- -\frac{u|v_-|}{1-u}\le y\le
+ v_+ +\frac{u|v_+|}{1-u}.
+\]
+The lower denominator is at least $1-\Gamma(6)$. Indeed, a nearest
+operation followed by a downward step on a positive normal loses at most
+$3u$ in relative terms. When $c\ne0$, the product $xc$ is normal. When
+$c=0$, the downward step from zero gives $-\eta$ and the same
+denominator bound holds. The division and step contribute at most three
+further relative factors and $4\eta$ absolute error. Both endpoints $v$
+therefore satisfy
+\[
+ |v|\le (1+2^{-46})(1+\Gamma(12))/128+4\eta<1/127.
+\]
+
+Put $w=\operatorname{fl}(v^2)$ and evaluate
+\[
+ p(v)=v-(vw)\bigl(1/3-w(1/5-w/7)\bigr).
+\]
+Let $b=1/127$ and $S=b^2(1/3+b^2(1/5+b^2/7))$. We first suppose that
+$|v|\ge2^{-300}$. Then the error in the correction relative to the exact
+degree-seven correction is bounded in absolute value by
+$\Gamma(16)S|v|$. This counts the three possible uses of the same
+rounded square and the rounded constants after expansion. The products
+are normal, since the small outer product has size $|v|^3$ and the inner
+differences exceed $0.19$. The final subtraction, the alternating tail,
+and the numerator discrepancy above give a total one-sided error divided
+by $|v|$ at most
+\[
+ \Gamma(16)S+u\bigl(1+(1+\Gamma(16))S\bigr)
+       +b^8/9+u/(1-u)<3u.
+\]
+Here we used monotonicity and the Lipschitz constant one for arctangent.
+
+Next suppose that $0<|v|<2^{-300}$. Then $w\le2^{-599}$ and the
+parenthesis has modulus below one. If $|v|\le 2^{-359}$, the product
+$vw$ rounds to zero. Above that cutoff $2\eta<2^{-713}|v|$. Thus both
+the computed correction and the exact correction to $v$ have modulus
+below $2^{-596}|v|$. The same $3u|v|$ allowance works, and at zero the
+correction vanishes.
+
+The routine uses the rounded scale $2^{-50}|v|=8u|v|$ as its error
+allowance. If the rounded scale is nonzero, it is at least half the
+exact amount. If it is zero, the outward step alone contributes at least
+$\eta$. Directed addition of the tabulated interval for $\arctan c$
+finishes this calculation.
+
+It remains to verify the tabulated constants. For each of the $65$ grid
+points one can check the two tabulated endpoints by exact fractions. For
+$0<x\le1$ we use
+\[
+ \arctan x=\arctan(1/2)+\arctan\frac{2x-1}{x+2}.
+\]
+The two arguments have modulus at most $1/2$, and the alternating sums
+through degrees $127$ and $129$ bracket each value. At zero we use zero
+directly. The same check with $4\arctan(1)$ verifies the bounds for
+$\pi$ and gives $1/(2\pi)<\operatorname{fl}(0.1591549431)$. Squaring
+checks the positive endpoints for $\sqrt2$. A product such as $12\pi$ or
+$\pi^2$ is bounded on both sides before inversion. This supplies all
+constants below independently of any binary64 transcendental
+approximation.
+
+\subsection{The five-site value and determinant coordinate}\label{arith:five}
+
+We now apply these bounds to the two value tests at five sites. The
+direct test encloses the score on a box in terms of the squared lengths.
+The determinant test replaces one squared length by the determinant,
+which separates the principal square-root singularity from the variation
+in the other coordinates.
+
+Number the sites $0,\ldots,4$ and list the ten edges in increasing
+lexicographic order. For squared lengths $D_e$ put $D_{ii}=0$ and
+\[
+ G_{ij}=(D_{0i}+D_{0j}-D_{ij})/2,\qquad
+ Q=\operatorname{adj}G,\qquad P=\det G \qquad (1\le i,j\le4).
+\]
+The two-row minor calculation may interchange the row and column pairs
+as units, since this transposes the submatrix, and both pairs stay in
+increasing order. The alternating three-term expansion and cofactor
+signs then give $Q$, and expansion in the first row gives $P$. For
+$d=\operatorname{diag}G$ the sum for $d^{\mathsf T}Qd$ doubles just the
+off-diagonal terms, and its degree-five terms enter the discarded part
+of the degree-four model. Thus both $P$ and $8P-d^{\mathsf T}Qd$ have
+valid bounds, including at points where the angular formula would be
+undefined. At any legal point both are positive, the latter being
+$4P(2-r^2)$ for circumradius $r$.
+
+We border $Q$ by negative row sums and their negative sum to obtain
+$\widetilde Q$ with zero row and column sums. This is the matrix $U$ of
+Section~\ref{cells:simplex}. For a pair $f=ij$ of facets and the
+complementary triangle $abc$ put
+\[
+ \begin{aligned}
+ m_f&=D_{ab}D_{ac}
+       -\bigl((D_{ab}+D_{ac}-D_{bc})/2\bigr)^2,\\
+ x_f&=-\widetilde Q_{ij},\qquad y_f=\sqrt P\sqrt{m_f}.
+ \end{aligned}
+\]
+At a legal point $y_f>0$ and
+$x_f^2+y_f^2=\widetilde Q_{ii}\widetilde Q_{jj}$. The interior dihedral
+is the argument of $x_f+i y_f$ in $(0,\pi)$. When we divide by $x_f$,
+the reciprocal guard fixes its sign. We then use $\arctan(y_f/x_f)$ for
+positive $x_f$ and add $\pi$ for negative $x_f$. Otherwise we use
+$\pi/2-\arctan(x_f/y_f)$, which includes $x_f=0$. The centre comparison
+just selects an identity, and every division in the selected identity
+must succeed.
+
+Write $\theta_f=c_f+s_f t_f$ for the resulting phase, sign and
+arctangent. Set
+\[
+ k_0=(1+\sqrt2)/2,\qquad h_e=2+\sqrt2-k_0\sqrt{D_e},\qquad
+ \lambda_e=h_e^3.
+\]
+Thus $\lambda_e$ is the physical weight. Write
+$W_f=\sum_{e\cap f=\varnothing}\lambda_e$ and
+$K_e=\sum_{f\cap e=\varnothing}c_f$, with three terms in each sum.
+Interchanging the two finite sums in \eqref{cells:value} gives the
+grouped calculation
+\[
+ \begin{aligned}
+ \gamma_5={}&\sqrt P/24+12
+     +\sum_f s_f t_f\bigl(W_f/(12\pi)-3/\pi\bigr)\\
+     &+\sum_e\lambda_e\bigl(K_e/(12\pi)-1/12\bigr)
+       -(3/\pi)\sum_f c_f .
+ \end{aligned}
+\]
+The ordinary evaluation transfers $P,Q$ and the corresponding edge
+endpoints together for each retained box, and it reconstructs the edge
+models from the same endpoints. Padding copies the first retained entry,
+and a list of the original indices restores the results to their boxes.
+Success requires the proper retained entry, no failed operation for that
+entry, two finite score endpoints and a strictly positive lower
+endpoint. The determinant bounds precede this calculation and remain
+valid even on failure of the angular test.
+
+\paragraph{Changing one coordinate.}
+We next replace one squared length by the determinant. On a five-site
+box the edge endpoints are multiples of $2^{-9}$. For the selected edge
+$j$, the midpoint $m$ and half-width $h$ are exact multiples of
+$2^{-10}$, with $2^{-10}\le h\le2$. Consequently the quantities $2h$ and
+$2h^2$ are exactly representable. In $\xi=D_j-m$ the determinant has
+degree at most two, since variation is confined to a row and the
+matching column, or to two symmetric entries. We evaluate it with the
+chosen edge fixed successively at $m-h,m,m+h$, obtaining $P_-,M,P_+$ in
+the same other nine variables. Then
+\[
+ P=A\xi^2+B\xi+M,\qquad
+ A=\frac{P_-+P_+-2M}{2h^2},\qquad
+ B=\frac{P_+-P_-}{2h}.
+\]
+The reciprocal scales are widened by the stored factors $1-9u$ and
+$1+10u$. Even allowing for rounding a square, they suffice since
+\[
+ (1-9u)(1+u)^2<1-u,\qquad
+ (1+10u)(1-u)^2>1+u.
+\]
+An upward bound on $2h\max |A|$ and outward subtraction or addition to
+the endpoints of $B$ certify a common strict sign $\sigma$ of $B+2A\xi$
+and $B$ on the box.
+
+For any proposed determinant interval $[a,b]$ with binary64 endpoints
+$2^{-100}\le a<b\le 2^{20}$, set the new coordinate to $p\in[a,b]$. The
+construction in Section~\ref{arith:models} covers this entire interval
+without any assumption about a common edge grid. At an original point
+with $p=P(D)$, we assign the new normalized variable using $p$ and leave
+the other nine unchanged. The discriminant below equals $(B+2A\xi)^2$.
+The two terms in the denominator have the same nonzero sign, and
+\[
+ \xi=\frac{2(p-M)}{B+\sigma\sqrt{B^2+4A(p-M)}} .
+\]
+This identity holds also for $A=0$ or $\xi=0$. After substitution the
+calculation rebuilds $D_j=m+\xi$ and the Gram data including all minors
+for $Q$, using $\sqrt p$ directly. Each new interval uses the original
+$A,B,M$ and the same other nine edges. One failure indicator per entry
+covers the inverse and all later nonlinear operations, including the
+angles.
+
+The rectangle in the new variables can be larger than the image of the
+original box, so a lower bound on the whole rectangle may be weaker than
+necessary. To compensate, we subtract terms that are nonnegative on the
+original box. For any two finite nonnegative multipliers $\nu_1,\nu_2$
+we have, on every represented original point,
+\[
+ \gamma_5-\nu_1(h-\xi)-\nu_2(h+\xi)\le\gamma_5.
+\]
+Only this inequality is needed from the choice of multipliers. Each
+starts at zero and can change only to a finite positive value, and their
+sum must be finite. The count of entries in a call is checked to be
+between one and four before writing the entries. A nonempty subset of
+these entries is selected, and unfilled entries copy the first interval.
+Each selected entry requires clear failure indicators, finite endpoints
+and a strictly positive lower bound for the displayed residual. Hence
+every selected \emph{closed} interval has the claimed implication. The
+original enclosure of $P$ is used when deciding whether any remaining
+determinant values can occur.
+
+\subsection{Derivatives and the four-site variation bound}\label{arith:partials}
+
+In this subsection we enclose the partial derivatives used in the sign
+tests. At four sites the ordinary partial derivatives also bound how far
+the score can fall below its value at the centre of a legal box.
+
+At four sites we use the same Gram construction with an extra apex at
+squared distance two from each base site, and only the base edges
+receive weights. Let $F$ stand for the single-pyramid score at four
+sites and for $\gamma_5$ at five sites. For a tested edge $e$ let prime
+denote $\partial/\partial D_e$, and for $f=ij$ write $W=Pm_f$.
+Differentiating the argument of $x_f+i\sqrt W$ gives
+\[
+ T_f=\sqrt P\,\theta'_f
+     =\frac{x_fW'-2W x'_f}
+             {2\sqrt{m_f}\,\widetilde Q_{ii}\widetilde Q_{jj}} .
+\]
+To evaluate \eqref{cells:scaled}, we take the derivative of the
+polynomial data as a formal coefficient of degree one in an extra
+indeterminate. We seed the tested edge with coefficient one and all
+other edges with zero. The sum and product rules then give each required
+derivative through the same cofactor expansion, bordering and
+complementary minors. The quadratic models enclose the resulting
+coefficient \emph{functions} on the box. In particular, this does not
+differentiate a model remainder. For each of the six four-site partials
+the permutation putting the tested edge at $01$ permutes all base data
+with it and keeps the apex fixed. At five sites the sign test uses just
+$01$.
+
+Let $S_e=\sum_{f\cap e=\varnothing}\theta_f$. The regularized derivative
+has the form
+\[
+ \begin{aligned}
+ \sqrt P\,F' &= H_0+E,\\
+ H_0&=P'/48-\frac3\pi\sum_f T_f+
+    \frac1{12\pi}\sum_b \lambda_b
+                   \sum_{f\cap b=\varnothing}T_f + H_{\rm apex},\\
+ E&=\sqrt P\,\lambda'_e(S_e-\pi)/(12\pi),\qquad
+ \lambda'_e=-\frac{3k_0 h_e^2}{2\sqrt{D_e}} .
+ \end{aligned}
+\]
+Here $b$ ranges over the weighted edges. At five sites $H_{\rm apex}=0$,
+while at four sites the apex correction is
+\[
+ H_{\rm apex}=\frac3{\pi^2}\sum_{ij}\psi_{kl}T_{ij},\qquad
+ \psi_{kl}=2\arctan\sqrt{\frac{D_{kl}}{8-D_{kl}}},
+\]
+where $ij$ runs over base pairs and $kl$ is the complementary base pair.
+The positive sign restores the uncharged apex. In the orthant
+differentiation formula~\eqref{cells:orthant}, the derivative of the
+correlation $-\cos\theta_{ij}$ cancels the sine in the bivariate
+density, leaving the conditional wedge fraction $\psi_{kl}/(2\pi)$. This
+gives the factor $12/(4\pi^2)$ above. Monotonicity bounds $\psi$ by
+directed endpoint calculations. The lower endpoint is below eight, and
+near eight the upper bound for $\pi$ suffices, including at eight
+itself. The interval scale rule permits dependence between $\psi$ and
+$T$.
+
+It remains to bound the weight term $E$. The spherical triangle at an
+edge gives $0<S_e-\pi<2\pi$. With $P_{\rm hi}$ the determinant upper
+endpoint and $D_*$ the larger absolute endpoint of the enclosure of
+$\lambda'_e$, we use
+\[
+ |E|\le \sqrt{\max(P_{\rm hi},0)}\,D_*/6 .
+\]
+We step the root up, multiply and divide, multiply by $J$ and step up
+again. This local calculation must be justified even at a nearly flat
+point, where the determinant can be very small. The presence of any
+legal point implies $P_{\rm hi}\ge\eta$. At four sites a noncollapsed
+coordinate has width at least $2^{-10}$, at five sites at least
+$2^{-9}$, and only contact at four can be collapsed. The midpoint $v$ of
+the tested squared edge is thus at most $8-2^{-11}$. The univariate
+enclosure includes its weight derivative there, whether or not all the
+other midpoints are legal. Since
+\[
+ h(v)=\frac{k_0(8-v)}{\sqrt8+\sqrt v}
+      \ge (8-v)/6>2^{-14},
+\]
+we have $D_*>(3/8)2^{-28}>2^{-30}$. The root is at least $2^{-537}$, so
+the necessary product and quotient are normal and $J$ covers their
+rounding. A certified sign of the weight derivative permits replacing
+the corresponding endpoint by zero. The additions to $H_0$ are directed
+outwards. This calculation requires successful roots of $m_f,D_e$ and
+reciprocals of the indicated denominators. It uses $P>0$ only at the
+legal point to preserve the derivative sign.
+
+For the ordinary four-site partial we use
+$H_0/\sqrt P+\lambda'_e(S_e-\pi)/(12\pi)$. Its success requires the
+preceding operations, the root $\sqrt P$ and its reciprocal, and the
+three selected angle calculations for $S_e$. Each sign test uses a
+strict endpoint of a valid enclosure, and the five-site derivative test
+uses a negative upper endpoint of the regularized derivative.
+
+For a centre and variation test we require all six finite ordinary
+partial enclosures. We use only boxes for which the separate domain test
+gives legality throughout, or excludes all legal points. In the former
+case, for midpoint $c$, upward coordinate radii $r_i$ and the largest
+absolute ordinary partial endpoints $M_i$, we have
+\[
+ F(D)\ge F(c)-\sum_{i=1}^6 M_i r_i .
+\]
+The calculation widens the nonnegative sum by multiplying by $J$ and
+adding $10^{-13}$. The relative margin exceeds the losses of the six
+products, their addition and the final two roundings. The additive
+allowance covers even six losses of $\eta$ in the products with their
+remaining relative factors. The resulting finite binary64 number is
+subtracted exactly as an input to ball arithmetic. Only a finite
+strictly positive resulting ball can certify the box, whereas any
+preliminary estimate can only decline to attempt this test.
+
+\subsection{Thin-pyramid bounds}\label{arith:thin}
+
+We now verify the choices of upper and lower estimates in
+\eqref{cells:bracket}. This bound extracts a common factor proportional
+to height, because near a flat limit the direct score can have terms
+much larger than their sum. We use the notation of
+Section~\ref{cells:thin}. At four sites the squared apex distance is
+$R^2=2$, while at five sites we use a seventh variable for $R^2$ on an
+interval ending at two, separately for each of the five base tetrahedra.
+Its lower endpoint must hold for the full five-site configuration.
+
+\paragraph{Triangle and radius tests.}
+For squared triangle sides $a,b,c\in[4,8]$ put
+\[
+ F_0=2(ab+bc+ca)-a^2-b^2-c^2.
+\]
+All its partials are nonnegative, so $F_0\ge48$, and the squared
+circumradius $abc/F_0$ is also nondecreasing in each argument. For
+example, its logarithmic derivative in $a$ is
+$(a^2-(b-c)^2)/(aF_0)\ge0$. Orthogonal projection bounds the triangle
+radius by the full circumradius. Since all edge endpoints lie on the
+$1/1024$ grid, the evaluations of $abc$ and $F_0$ at the lower corner
+are exact. Even $512\cdot1024^3=2^{39}$ fits in the significand, as do
+the partial sums for $F_0$ at their common denominator. Thus $abc$
+strictly above the computed $2F_0 H+10^{-9}$ excludes a legal point,
+since this latter quantity is at least $2F_0$ after rounding.
+
+For the lower bound on $R^2$ we take the maximum of the largest lower
+squared edge divided by four with factor $\operatorname{fl}(1-10^{-15})$
+and the ten lower triangle ratios with factor
+$\operatorname{fl}(1-10^{-12})$. Division by four is exact, and the
+respective factors times $1+u$ and $(1+u)^2$ are below one. We include
+also the binary64 predecessor of $\operatorname{fl}(1.6)$, which is
+below $8/5$ by Section~\ref{cells:fan}. Clipping the maximum at two is
+harmless. The five-site thin test requires it to exceed
+$\operatorname{fl}(1.9)$, so the extra candidate cannot determine an
+accepted endpoint.
+
+\paragraph{Vertex terms.}
+For each pyramid the transposed signed two-row cofactors of $G_T$, the
+first-row expansion and the nine terms in
+$d^{\mathsf T}\operatorname{adj}(G_T)d/4$ give models of $P_T,Y$ and
+$p=P_T R^2-Y$. These quantities are positive at every legal point. For
+each triangular face we use
+\[
+ \tau=\frac{Y F_0}{P_T abc}-1,\quad
+ C=\sin s=\frac{a+b-c}{2\sqrt{ab}},\quad
+ L=\cos s=\frac{\sqrt{F_0}}{2\sqrt{ab}} .
+\]
+The three choices of opposite side $c$ give its three terms, with
+$s=\arctan(C/L)$. When the lower endpoint of $\tau$ exceeds
+$\operatorname{fl}(0.0101)$, the face sum uses \eqref{cells:flag} and
+\eqref{cells:mass} directly. Otherwise, with $t$ an upper endpoint of
+$\tau$, it uses the nonnegative interval from zero to an upper bound for
+\[
+ \sqrt{t(1+t)}\,\sum_{E\subset F}g_0(s).
+\]
+The dummy value one used in a discarded expression adds nothing. The
+separate face maximum in \eqref{cells:facemax} uses the same three upper
+estimates for $g_0$ at each face.
+
+We obtain these estimates in one of two ways. If the lower endpoint of
+$C$ exceeds $\operatorname{fl}(0.1)$, the model of $(s-CL)/(2C^2)$ gives
+the upper estimate for $g_0$. Otherwise let $C_+$ be the upper endpoint
+of $C$ and $L_-$ the lower endpoint of $L$. We require $L_->0$ and
+compute an upper arctangent endpoint $s_+$ at an upward step on
+\[
+ \max(C_+,0)/\max(L_-,\operatorname{fl}(10^{-300})).
+\]
+The floor in the denominator is safe since $L\ge\sqrt{48}/16$. We use
+this alternative only for $s_+<\operatorname{fl}(0.9)$. Then
+$s_+/(3(1-s_+^2/6)^2)$ is an upper bound, by the increasing estimate in
+Section~\ref{cells:thin}.
+
+We next bound the rounding in the direct scalar evaluation of this last
+expression. The midpoint of the triangle sides satisfies
+$a+b-c\ge2^{-11}$ and $2\sqrt{ab}\le16$. The triangle model is
+independent of the other coordinates, so $C_+\ge2^{-15}$ even if the
+other midpoints are illegal. At a legal point $L_-\le1$, hence
+$s_+\ge2^{-16}$, and the scalar square and quotients are normal. The
+denominator base $1-s_+^2/6$ exceeds $0.86$ and $s_+^2/6<0.136$.
+Perturbing the inner term by at most $\Gamma(2)$ relatively and rounding
+the subtraction changes the base by less than $3u$ relatively. The
+remaining square and divisions bring the cost to fewer than sixteen
+relative factors, for which the multiplication by $J$ and upward step
+suffice.
+
+The sum of the three upper estimates can round down. To account for
+this, we bound the exact sum and the factors that multiply it from
+below. Concavity of sine gives $g_0(s)\ge s/3$ from its integral and the
+three $s$ sum to $\pi/2$. Thus the exact sum is at least $\pi/6$, and
+the face multiplier in \eqref{cells:facemax} is at least
+$2\sqrt{48}/512$. On any face using the alternative for $\tau$, we have
+$t\ge\eta$ at a legal point. If $t(1+t)$ could be subnormal, the rounded
+second factor is one and the multiplication by it is exact, with the
+discrepancy below $u$ relatively. Its root is at least $2^{-537}$, and
+the remaining necessary products are normal. There are at most three
+summands per face and four faces in the total. Even allowing for all the
+preceding scalar operations, the products, root and sums use fewer than
+$200$ relative factors. Since $J(1-\Gamma(200))>1$, the local
+multiplications by $J$ on the scalar estimate, each face product and the
+total alternative contribution cover these errors. The face maximum is
+taken after widening the individual products.
+
+For both estimates we retain failures in forming $\sqrt{F_0}$,
+$1/(abc)$, $C,L$, $1/L$, the angle and the selected formula for $g_0$.
+The face sum additionally retains failures in $\tau$, the height factor,
+the root, reciprocal and second arctangent of \eqref{cells:flag}, and
+$1/\sqrt Y$. Every alternative face bound used in that sum must be
+finite. By contrast, the face maximum requires a finite widened maximum
+and depends only on the first group of operations. Thus a failed
+reciprocal of $P_T abc$, for example, precludes using the sum but does
+not enter the maximum.
+
+\paragraph{Edge terms and acceptance.}
+All dot products of vertex differences are formed by the Gram formula,
+using $R^2$ for the apex edges. This gives the entries of the projected
+Gram and $\Xi$ of Section~\ref{cells:edges}. Each edge has its own flag.
+We retain its lower estimate only when every required operation
+succeeds, $\Xi$ has a strictly positive lower endpoint and the squared
+edge has upper endpoint at most eight. The fallback zero is valid
+because the actual credit is nonnegative. The same retained sum enters
+both possible brackets in \eqref{cells:bracket}. The face-sum version
+bounds the combined model, while the maximum version rounds the product
+to be subtracted upwards, then the difference and the addition of the
+lower edge bound downwards. We select the larger of the available finite
+lower bounds and require strict positivity. At five sites all five
+choices of omitted vertex must pass. Since each pyramid has $\sqrt p>0$
+at the legal point, the signs follow as in Section~\ref{cells:fan}.
+
+\subsection{Ball evaluation of the four-site centre}\label{arith:apex}
+
+The variation bound of Section~\ref{arith:partials} requires a rigorous
+lower bound for the score at the centre of the box. We obtain it from
+exact rational data and ball arithmetic. The apex fraction is an
+integral, so we must also show that the integrand meets the requirements
+of the integration rule.
+
+The six binary64 midpoints are converted exactly to rationals. With the
+four squared apex edges set to two, we compute the rational Gram matrix,
+test $P>0$ and form the bordered adjugate by multiplying the inverse by
+$P$ before bordering. For each of the ten angles, $Pm_f$ and $x_f$ are
+rational before conversion to balls. A positive square root and the
+two-argument arctangent give \eqref{cells:theta}. The sums over the six
+base edges, each with three incident angles, and the cubic weights then
+give \eqref{cells:value} except for the apex correction.
+
+For this correction we use \eqref{cells:integral}. The normalized Gram
+of the apex rays is $C_{ij}=1-D_{ij}/4$. Its leading minors are checked
+exactly, its inverse is rational, and division by roots of the diagonal
+products in ball arithmetic encloses its correlation matrix $R$. The
+off-diagonal balls are copied symmetrically, and the second test of the
+leading minors, on $R$ with diagonal one, uses ball arithmetic. The true
+$R(t)=I+t(R-I)$ is positive definite throughout $[0,1]$.
+
+For a pair $ij$ with complement $kl$ write $x_{ij}=tR_{ij}$ off
+diagonal. The polynomials entering the conditional probability are
+\[
+ \begin{aligned}
+ m&=1-x_{ij}^2,\qquad E=m\det R(t),\\
+ c&=m x_{kl}-x_{ik}x_{il}-x_{jk}x_{jl}
+                 +x_{ij}(x_{ik}x_{jl}+x_{jk}x_{il}).
+ \end{aligned}
+\]
+The determinant has constant one, the negatives of the six transposition
+products, twice the four triangle products, the three squared matching
+products and minus twice the three unoriented four-cycle products. These
+account for all $24$ permutations. The coefficients of the cubic $c$ are
+obtained by collecting equal powers of $t$ above. The sum keeps each
+signed $R_{ij}$ unless its entire ball equals zero. The factor
+$1/(2\pi)$ occurs both inside the conditional probability and outside
+the integral.
+
+For complex inputs, we centre each polynomial at the midpoint of the
+rectangle. Successive descending synthetic divisions leave the value at
+the midpoint and the coefficients of the quotient after subtraction of
+that value. Repeating this gives the coefficients in powers of the
+displacement, and Horner evaluation then uses both component radii of
+that displacement. The missing linear coefficient of $m$ is initialized
+to zero.
+
+\paragraph{Requirements of the integration rule.}
+At working precision $64$ bits with a $40$-bit accuracy goal, the real
+and complex ball integration rule uses two kinds of
+requests~\cite{FLINT}. Order zero requires an enclosure of the integrand
+values. Order one requires in addition holomorphy on a neighbourhood of
+the whole supplied rectangle bounding the quadrature ellipse. The
+evaluations within one integral reuse mutable intermediate storage.
+Before integration we therefore require FLINT to report exactly one
+thread, and parallel four-site evaluations use separate processes. At
+this precision the default limit of $68096$ evaluations permits at most
+seven further ellipse tests, $80$ node evaluations and two direct
+subinterval calls on the last pass. Even $70000$ evaluations on each of
+$25$ million boxes give a count below $2^{41}$, within the signed
+$64$-bit counters.
+
+We verify the two requirements for each branch. The first branch treats
+real intervals, and the other two treat broader rectangles.
+
+\begin{enumerate}
+\item For a purely real input interval of radius at most $2^{-30}$,
+direct real Horner evaluation requires strictly positive lower bounds
+for $m,E$ for each used pair. The roots are then positive and the
+arctangent argument is real. By continuity and compactness there is a
+complex neighbourhood of that interval carrying the same analytic
+branches. Hence the real enclosure suffices also if the order-one
+rectangle degenerates to such an interval. The imaginary ball must be
+exactly zero for this calculation.
+
+\item For a broader order-one request, both analytic methods require $m$
+and $E$ to avoid $(-\infty,0]$. For each ball either the imaginary part
+excludes zero or the real part is strictly positive. We use principal
+square roots. The first method computes an upper bound $Y_*$ on
+$|c|/\sqrt{|E|}$, with a lower bound in the denominator. It requires
+$Y_*<1$ and a positive downward bound for $1-Y_*^2$ after squaring
+upwards. The absolute power series gives
+\[
+ \left|\arctan\frac{c}{\sqrt E}\right|
+ \le \frac{Y_*}{1-Y_*^2}
+\]
+and proves holomorphy. We bound each summand of the integrand by
+\[
+ \frac{|R_{ij}|}{\sqrt{|m|}}\left(
+   \frac14+\operatorname{fl}(0.1591549431)\frac{Y_*}{1-Y_*^2}
+                                  \right)
+\]
+using upper numerator and lower denominator magnitudes throughout. The
+constant was checked in Section~\ref{arith:scalar}. The sum of these
+bounds is a valid radius for each component of a complex box centred at
+zero.
+
+\item If the magnitude test is inconclusive, let $v=\sqrt E$. For order
+one we require also that $v+ic$ and $v-ic$ have strictly positive real
+parts. The expression
+\[
+ \frac{\log(v+ic)-\log(v-ic)}{2i}
+\]
+with principal logarithms is then holomorphic and gives the required
+arctangent on the real path. It agrees with the series method where both
+apply. Indeed, when $|c/v|<1$ the factors $v$ and $1\pm ic/v$ have
+positive real parts. Their arguments add within $(-\pi,\pi)$, so the
+principal logarithms of the products split and the two copies of
+$\log v$ cancel. A failed analytic test with no valid alternative
+returns an indeterminate ball. For broader order-zero requests, ordinary
+complex ball operations on the same formula enclose the real path
+values, where both roots are positive and both logarithm arguments have
+positive real part.
+\end{enumerate}
+
+The integration contract supplies an enclosure even if the accuracy goal
+is missed. In particular, unresolved subintervals then enter with their
+direct enclosures. Consequently the real part of the integral, the
+factor $1/(2\pi)$ and the starting value $1/16$ enclose the apex
+fraction. After adding the correction to the score and subtracting the
+variation allowance in ball arithmetic, only a finite ball strictly
+above zero is accepted. The accuracy status or a rounded diagnostic
+endpoint alone cannot give this sign. This proves
+Proposition~\ref{arith:enclosures} under the stated assumptions.

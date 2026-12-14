@@ -1,0 +1,285 @@
+\section{Checking the two partitions}\label{sec:tiling}
+
+The preceding enclosures give an implication at each successful
+numerical test. It remains to check where the tests apply. In this
+section we verify, independently of the numerical signs, that no box is
+missing from either finite cover. Throughout, the coordinates are
+squared distances, ordered lexicographically by the pair of site
+indices, starting at zero. Every geometrical interval is closed. A
+half-open interval of \emph{addresses} is used only to count descendants
+in a binary tree.
+
+\subsection{The four-site word}\label{tiling:word}
+At four sites the subdivision of each initial box is stored as a finite
+word. We show that every word describes a complete subdivision.
+
+In each of the six coordinates we take the four intervals $[i,i+1]$,
+$i=4,5,6,7$. The $4^6=4096$ products are the roots of the partition. The
+high endpoints at eight present no problem, since a legal configuration
+has all its coordinates strictly below eight. For each root the
+verification recomputes a finite word in preorder. After checking the
+length and the row of totals for the root, we require that the entire
+word agree with the stored one.
+
+An ordinary split specifies the first widest coordinate. The exact
+midpoint is the common endpoint of the two children, both of which must
+be present, and the higher child is read first. When a derivative
+requires retaining one or more contact faces, a mask selects a nonempty
+set of free coordinates with lower endpoint four. These coordinates are
+fixed to four simultaneously, and one child is read. The exclusion of
+all other points as global minimizers was proved in
+Section~\ref{sec:signs}. This step requires the strict sign on the
+parent at its legal points. It would be invalid to drop a face merely
+because it has zero six-dimensional volume.
+
+Two readings check the word, and both reconstruct the box endpoints. In
+the first we express lengths of coordinate intervals in units of
+$2^{-10}$ and give the box the integer size $\prod_j\max(1,w_j)$, where
+$w_j$ are its widths in these units. Each binary child must have exactly
+half the parent's size, whereas a face child has its parent's size
+divided by the product of the widths removed. The recursion returns the
+\emph{parent} size only after checking this relation. All coordinates
+remain on the grid.
+
+In the second reading we assign the root an address interval of length
+$2^{60}$. A split halves this interval, while a restriction retains it
+and accumulates the removed factors. We maintain the invariant that the
+product of active widths times the accumulated factor equals the
+assigned length. Finally, the terminal intervals must follow one another
+without a gap or duplicate, and the pending list must be empty at the
+end of the word.
+
+A separate integer calculation checks every geometric exclusion and
+every mean-value domain as in Section~\ref{sec:signs}. The following
+table counts the decisions.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Four-site decision & Occurrences\\
+\midrule
+Strict violation of a symmetry inequality & $448\,758$\\
+Empty by geometry & $275\,473$\\
+Positive partial away from contact & $747$\\
+All six coordinates fixed at contact & $1$\\
+Thin-pyramid bound & $4\,601\,964$\\
+Centre value and variation & $796\,201$\\
+Ordinary split & $6\,119\,048$\\
+Simultaneous contact restriction & $424$\\
+\midrule
+Total & $12\,242\,616$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Since an ordinary split has two children and a contact restriction has
+one, the visit count is $4096+2\cdot6\,119\,048+424$. Of the geometric
+exclusions, $16\,952$ use a triangle test first, but every one of the
+$275\,473$ fails the lower-corner positive definiteness test. Every one
+of the $796\,201$ value boxes passes the upper-corner test. The single
+all-contact case is evaluated exactly. No undecided terminal occurs.
+Together with the two readings, this shows that no box is missing from
+the four-site cover.
+
+\subsection{The five-site census}
+At five sites most unit boxes are discarded before any subdivision. We
+check that the remaining boxes are exactly the listed roots and that the
+tasks cover them.
+
+For ten coordinates there are $4^{10}=1\,048\,576$ unit boxes.
+We write $L_e,H_e$ for the lower and upper endpoints of coordinate
+$D_e$. The initial symmetry test discards a box if any of
+\[
+ H_{01}<\max_e L_e,\qquad H_{23}<L_{24},\qquad H_{24}<L_{34},
+ \qquad \sum_{i=2}^4H_{0i}<\sum_{i=2}^4L_{1i}
+\]
+holds. Each inequality contradicts a chamber condition of
+Section~\ref{sec:signs}. The two adjacent comparisons in
+$D_{23}\ge D_{24}\ge D_{34}$ are made separately. For example, the
+intervals $[4,5],[5,6],[6,7]$ pass both comparisons although no
+simultaneous choice satisfies the order. A later symmetry test may also
+use $H_{23}<L_{34}$, and keeping such boxes at this stage loses no
+representative.
+
+The initial test discards $739\,263$ boxes. A triangle test discards
+another $267\,354$, all of which also fail the integer lower-corner
+test. We compare the set of remaining boxes with the full list of
+$41\,959$ roots, of which $1\,806$ satisfy $H_{23}<L_{34}$. Subdivision
+of these roots gives $42\,952$ tasks, and we check uniqueness and the
+exact coordinates of every indexed task. For each root the prefixes of
+its tasks must cover its entire address interval exactly once.
+
+A bit of a prefix or of a later path selects the lower or upper half of
+the first widest coordinate. For a unit box in ten dimensions this
+coordinate is $k\bmod 10$ at total depth $k$, because the first ten
+halvings select the ten axes in order, and after ten halvings all widths
+are equal again. It follows that the bits in positions $j,j+10,\ldots$
+determine coordinate $j$. The path length is at most 90 and all
+geometric endpoints are multiples of $2^{-9}$. The maximum depth used is
+59.
+
+\subsection{Recorded tests and missing internal records}\label{tiling:records}
+A record specifies a task, a path relative to that task and a test. A
+node having descendants but no record is an ordinary split. To make sure
+that a missing record does not conceal a missing branch, we reconstruct
+the subdivision from the records in two ways.
+
+The following table gives the complete inventory. The labels refer
+to the record types in the certificate, and no other type is needed.
+\begin{center}
+\small
+\begin{tabular}{@{}clr@{}}
+\toprule
+Type & Implication or action & Occurrences\\
+\midrule
+$0$ & Excluded by symmetry & $2\,058\,966$\\
+$1$ & Excluded by geometry & $106\,168$\\
+$2$ & Strict positive value & $11\,360\,370$\\
+$4$ & Negative partial in $D_{01}$ & $13\,425$\\
+$5$ & Five thin-pyramid bounds & $75\,594$\\
+$6$ & Excluded by the Gram test & $2\,300\,355$\\
+$\mathrm S$ & Remove determinant intervals and split & $570\,627$\\
+$\mathrm P$ & Close the remaining determinant range & $403\,285$\\
+\midrule
+& Total explicit records & $16\,888\,790$\\
+\bottomrule
+\end{tabular}
+\end{center}
+A type $4$ record uses the sign of the derivative after multiplication
+by a strictly positive factor, and its conclusion concerns a global
+minimizer. The two geometric types both require an independent
+integer exclusion.
+
+A determinant record specifies the edge used for the coordinate change,
+and a type $\mathrm S$ record separately specifies the axis of the
+split. Type $\mathrm S$ has 1 to 64 calls and type $\mathrm P$ has 0 to
+64. Each call lists one to four closed intervals $[a_i,b_i]$, each
+satisfying $2^{-100}\le a_i<b_i\le 2^{20}$. The list need not be sorted.
+Bit $i$ of the mask selects position $i$ in the original list, counting
+from zero. At least one bit must be set and no bit outside the list may
+be set. The marked intervals are selected before they are sorted or
+merged. A type $\mathrm P$ terminal may rely wholly on inherited
+intervals, and in fact $146\,907$ such terminals make no new calls.
+
+The first reading sorts records by task and path. Inductively, each
+nonempty range consists of exactly the records descending from the
+current prefix, including the node itself when recorded. A record at
+this prefix must be first and unique. A terminal must exhaust the range.
+Otherwise we remove the split record, if present, and partition the
+range by the next bit. Both blocks must be present and exhaust the
+range. This reconstructs every path, including the implicit splits, and
+checks that each terminal box has the required product of integer
+widths. When widths are expressed in units of $2^{-9}$ on every axis, a
+node at depth $k$ has product $2^{90-k}$, and both children must account
+for this product.
+
+The second reading maps a binary word of length $k$ and value $b$
+to the integer interval
+\[
+       [\,b2^{90-k},(b+1)2^{90-k}\,).
+\]
+We apply the rule first to the tasks of a root and then, in the local
+address space of a task, to its terminal paths. The cursor starts
+at zero, advances by exactly each terminal length and must end at
+$2^{90}$. At every explicit split the cursor is its first address,
+and the subsequent descendants must stay within its interval until
+the end is reached. The split axis must be the prescribed one.
+These checks distinguish a missing half from an implicit split.
+Although the address intervals are half-open, neither reading removes
+the common geometric face of adjacent boxes.
+
+Let $N$ count tasks, $I$ implicit splits, $S$ recorded splits
+and $T$ terminals. The equalities
+\[
+ T=N+I+S,\qquad T+S=16\,888\,790,\qquad I=15\,704\,584
+\]
+give $32\,593\,374$ visited nodes below the task division,
+including the task roots. Joining prefixes to roots adds 993
+splits. These counts are cross-checks of the two reconstructions, which
+themselves show that no box is missing below the roots.
+
+\subsection{Independent integer tests}\label{tiling:integer}
+The reconstructions do not show that a box was excluded correctly. We
+therefore test the geometric exclusions in integer arithmetic.
+
+For the lower-corner test of Section~\ref{sec:signs} the matrix $1024K$
+has diagonal $2048$ and off-diagonal $2048-512D_{ij}$. One reading
+computes leading minors by subset expansion and the other uses
+fraction-free elimination. In the latter procedure an entry of the next
+matrix is the difference of products in a two-row determinant divided by
+the previous pivot. The bordered minor identity gives exact division
+while all preceding pivots are positive, and we require a zero
+remainder. A nonpositive leading minor certifies exclusion. A minor has
+absolute value at most $120\cdot2048^5<2^{63}$. Products and differences
+in the elimination use signed 128-bit integers.
+
+There is also an integer enclosure of the determinant $P$ used in a
+determinant record. For this we form the six by six Cayley--Menger
+matrix with a zero in the top left, ones in the remainder of the first
+row and column, and the matrix $1024D$ in the remaining positions. We
+then subtract the row of site zero from the rows of the other four sites
+and perform the matching column operations. The lower four by four block
+becomes $-2048G$, with $G$ the four-ray Gram. Expanding in the first row
+and column shows that the negative determinant of the six by six matrix
+is $Q=2^{44}P$.
+
+Next we write the endpoint integers in units of $2^{-9}$ as $L_i,H_i$.
+In the 265 permutation products without a fixed point we substitute
+\[
+ 1024 D_i=L_i+H_i+(H_i-L_i)t_i,\qquad |t_i|\le1.
+\]
+Each product has four distance factors. We expand the sixteen choices
+of constant or variable part, collect equal monomials and retain
+all degrees. For a nonconstant monomial we use $[0,1]$ if all powers
+are even, and $[-1,1]$ otherwise. Summing the signed term intervals
+and the constant gives the enclosure. The same procedure on the formal
+derivative in $t_j$ must give a strict common sign when a call
+introduces a new determinant interval using edge $j$. The scale relating
+this sign to the derivative in $D_j$ is positive.
+
+The sum of absolute terms before collection is bounded by
+$265\cdot8192^4$, by adding the absolute constant and variable parts of
+each factor. Since each distance occurs at most twice in a permutation
+product, the derivative costs at most a further factor two. Both bounds
+fit signed 64-bit integers.
+
+\subsection{Coverage of the remaining determinant values}
+It remains to check that the intervals removed along the path of each
+type $\mathrm P$ terminal cover every positive determinant value on its
+box.
+
+For each path we form the union of the marked closed intervals on its
+ancestors and at the current node, merging overlaps and touching
+endpoints. A sibling inherits only the common ancestors' intervals. The
+complement starts at closed zero, is open at every finite removed
+endpoint and ends in an unbounded interval. One reading reconstructs
+this union recursively, and the other retains a split's contribution
+only while its address interval is live. At each type $\mathrm P$
+terminal the endpoints and both endpoint flags of every remaining
+interval must agree with the numerical traversal.
+
+For an integer enclosure $[l,h]$ of $Q$ at a terminal of type
+$\mathrm P$, there is no positive determinant if $h<0$.
+Otherwise the integer test requires $l>0$ and a merged component
+$[a,b]$ satisfying
+\[
+        \lceil 2^{44}a\rceil\le l\le h\le\lfloor 2^{44}b\rfloor .
+\]
+The endpoints are parsed exactly. For an endpoint $m2^{e-52}$
+with $2^{52}\le m<2^{53}$ the required scaled number is
+$m2^{e-8}$. Thus a shared endpoint is covered, whereas even a
+one-step open gap remains a gap. This verifies the induction of
+Section~\ref{sec:signs}, including inherited exclusions.
+
+There are $1\,616\,988$ calls with $6\,467\,952$ interval entries, of
+which the masks select $5\,079\,396$ before merging. At type $\mathrm P$
+terminals there are $1\,153\,730$ residual intervals. The independently
+reconstructed traversal agrees byte for byte with the numerical
+traversal in all $1\,084$ units. The comparison covers the task, path,
+type and edge box of each explicit record, together with the remaining
+ranges at type $\mathrm P$ terminals. By contrast, the determinant
+edges, masks and selected intervals are read from the common
+certificate, and the numerical checker tests the sign on each selected
+interval. Together with the census and the two reconstructions, this
+shows that no box is missing from the five-site cover.

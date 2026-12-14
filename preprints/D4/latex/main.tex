@@ -1,0 +1,84 @@
+\documentclass{amsart}
+
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{mathtools,amssymb}
+\usepackage{tabularx,graphicx,float}
+\usepackage{enumitem}
+\usepackage[colorlinks,citecolor=black,linkcolor=black,urlcolor=black,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={The sphere packing problem in dimension 4},
+ pdfsubject={A computer-assisted proof of the sharp density bound and periodic rigidity},
+ pdfkeywords={sphere packing, four dimensions, 24-cell, positive definite kernels, interval arithmetic, rigidity},
+ pdfauthor={},pdflang={en-US}}
+\usepackage{xurl}
+% Keep large delimiters and sums legible when copying a formula from the PDF.
+\ifdefined\pdfglyphtounicode
+  \InputIfFileExists{glyphtounicode-cmex.tex}{}{}
+\fi
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+
+% Run-in headings in italics. The class default has no emphasis.
+\makeatletter
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}%
+  \z@{.5\linespacing\@plus.2\linespacing}{-.5em}{\normalfont\itshape}}
+\makeatother
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\vol}{\operatorname{vol}}
+
+\title{The sphere packing problem in dimension 4}
+\date{December 14, 2026}
+
+\begin{document}
+
+\begin{abstract}
+We prove that every packing of congruent balls in four dimensions has
+upper density at most $\pi^2/16$, which is the density of the $D_4$
+lattice packing. Furthermore, up to scaling and isometry, the $D_4$
+packing is the only periodic packing that attains this bound. The proof
+is computer-assisted. It is based on a volume inequality. For any finite
+set of centres in a packing of unit balls, enlarging the radius to
+$\sqrt2$ gives a union of volume at least eight times the number of
+centres. To prove this inequality, we partition the union into sectors
+and check inequalities on cells with at most five sites. The resulting
+bound contains a correction term, which measures the deficit in a cubic
+weighted count of neighbours. We prove that this count is at most $24$
+by reducing to the case of total weight exactly $24$ and controlling the
+geometry of the nearest $24$ directions. The finite checks use rational
+identities, ball arithmetic and guarded binary64 enclosures, under stated
+assumptions on the arithmetic. The author was made aware of a
+solution produced by an internal version of Claude at Anthropic
+several months ago.
+\end{abstract}
+
+\maketitle
+
+\tableofcontents
+
+% Retain the seven reference numbers from the reviewed version.
+\nocite{BV,DLLK,Hales,Arb,Marchal,FLINT,Tomar}
+\input{sections/introduction}
+\input{sections/argument}
+\input{sections/stars}
+\input{sections/radial}
+\input{sections/pairing}
+\input{sections/cells}
+\input{sections/arithmetic}
+\input{sections/tiling}
+\input{sections/verification}
+\bibliographystyle{unsrt}
+\bibliography{refs}
+\end{document}

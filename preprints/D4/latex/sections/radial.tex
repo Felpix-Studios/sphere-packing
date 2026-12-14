@@ -1,0 +1,111 @@
+\subsection{A supplementary radial estimate}\label{stars:radial}
+
+Let $p$ be a centre of a packing $\Lambda$. We prove that if a neighbour
+lies at distance $d\in[2.08,2.72]$ from $p$, then
+$B=B_\Lambda(p)<24-10^{-6}$. The proof of
+Theorem~\ref{thm:main} is independent of this estimate, which uses
+Proposition~\ref{prop:local}.
+
+\paragraph{Mass shortfall.}
+Suppose instead that $B=24-x$ with $0\le x\le10^{-6}$, the only
+alternative since $B\le24$ by that proposition. We keep the original
+radii. Since $w_i\le1$, at least 24 weights are positive. We take the
+nearest 24 as $P$ and the rest of the positive support as $Q$. In the
+notation of Section~\ref{sec:local} we now have
+\[
+ D=\sum_{i\in P}(1-w_i),\qquad \sum_{e\in Q}w_e=D-x .
+\]
+Bounding the cost of this shortfall excludes $D\ge.2$, and the marked
+inequalities exclude the remaining ranges.
+
+\paragraph{Cost of the shortfall.}
+We keep the residuals of Section~\ref{stars:dispersion}. For a set $I$
+the completion weight is now $24-\sum_{i\in I}w_i-x$. The missing
+weight leaves $+x$ times the face transfer, $-x/22$ times the pair
+transfer and $-x$ times the singleton transfer, each with its set
+weight. Thus the signed sum, after removing the nonnegative kernels
+and slacks, equals
+\[
+ Z-\frac{L_*B}{24}+\gamma\left(\frac{78B}{24}-N\right)
+ +x\left(\sum_{|T|=3} w_T D_3(T)
+   -\frac1{22}\sum_{i<j}w_iw_j\bar M_{ij}-\sum_iw_i A_i\right).
+\]
+
+\paragraph{Three constants.}
+For the last term we take nonnegative upper bounds $A,M,F$ on
+$A_i,\bar M_{ij},|D_3|$, respectively. For $A_i$ we use the largest
+Bernstein coefficient. Since $\bar M_{ij}$ averages $M_0,M_1,M_2$, we
+take the largest degree-16 Bernstein bound on these polynomials after
+adaptive bisection to depth at most 15 in the mapped coordinate.
+For $F$ we sum the absolute values of the 147 face coefficients,
+since each symmetrized Chebyshev product has modulus at most one.
+Rounding up gives
+\[
+ \gamma\le .000013311,\quad A\le .887142014,\quad
+ M\le6.870035917,\quad F\le20.751432955 .
+\]
+One can also check the bound on $M$ by the Sturm test of
+Section~\ref{stars:sites}. In the mapped coordinate, each polynomial
+$6.870035917-M_j$ for $j=0,1,2$ is positive at $-1$ and $1$.
+Its Sturm sequence has eight sign changes at each endpoint, so
+the polynomial has no root in $[-1,1]$.
+
+Since $B\le24$, we still have $\sum_{|I|=k}w_I\le24^k/k!$.
+In particular, the pair and triple sums of weights are at most
+288 and 2304. Because $L_*>0$ and $N\le78$, the same residual costs
+give
+\[
+ Z<.254675+xC<.302598,\qquad
+ C=\frac{78\gamma}{24}+24A+\frac{288M}{22}+2304F<47922.528 .
+\]
+With $m=\min_{i\in P}w_i$, ordering gives
+$Z\ge mD+(1-m)(D-x)\ge D-x$, so $D<1/2$. Bounding the two sums of
+squares as in Section~\ref{sec:local} gives
+\[
+ Z\ge2D-x-D^2-(D-x)^2\ge2D(1-D)-x,
+\]
+which excludes $D\ge.2$.
+
+\paragraph{Contradiction on each range.}
+Suppose first that $D\ge.00245$. We use row I of
+\eqref{stars:markedineq} on $[.00245,.09]$ and row II on $[.09,.2]$,
+with $q=.08,.20$ respectively. Since the first range extends past $q$,
+we start with marks $a_e=\min\{1,(w_e/q)^{1/3}\}$. If any mark
+reaches one, then $\sum_e a_e^2\ge1$. Otherwise this sum is at least
+$((D-x)/q)^{2/3}$ by subadditivity. Thus we may scale the marks down
+together to give
+\[
+ n=\sum_e a_e^2=\min\{1,((D-10^{-5})/q)^{2/3}\}.
+\]
+This choice weakens the shortfall bound from $10^{-6}$ to $10^{-5}$
+for the marked comparison. Row I reaches $n=1$ at $D=.08001$.
+We still have $d_e\le L-gq^{1/3}a_e$. On each range the checks
+\[
+ 2+\sigma\le2+H(D)<4c,\qquad
+ s(4c,L)<b_0,\qquad s(4c,L-gq^{1/3})<b_1
+\]
+give the inner and mixed caps by the argument of
+Section~\ref{sec:local}. The margin $L_0+(1-n)v_0-9H(D)/4$ is
+concave between successive knots since $v_0<0$. It exceeds
+$5\cdot10^{-5}$ at $.00245,.08001,.09$ for I and $.09,.2$ for II,
+by enclosing radicals as in Section~\ref{sec:local}. By concavity this
+contradicts $E\le9\sigma/4$ on both ranges.
+
+Thus $D<.00245$ and $2+\sigma\le2+H(.00245)<r=2.00068$. Consequently
+the neighbour at distance $d$ belongs to $Q$. We retain just this neighbour
+alongside $P$ and give it mark $a_e=5/16$. For row I,
+\[
+ r<4c,\qquad s(r,2.72)<b(5/16),\qquad
+ L_0+(1-(5/16)^2)v_0>9(r-2)/4 .
+\]
+This again contradicts $E\le9\sigma/4$ and proves the estimate.
+
+\paragraph{Other neighbours.}
+We divide $[2.08,2.72]$ into $5\,120\,000$ equal closed intervals.
+For $d\in[l,h]$ the other neighbours have total weight
+\[
+ B-w(d)<24-10^{-6}-w(h)<24-w(l)-5\cdot10^{-7}.
+\]
+The first inequality uses the estimate and monotonicity. The second
+is the comparison checked on every interval. It also follows from
+$|w'|\le3/g<4$ and $h-l=1/(8\,000\,000)$, including both endpoints.

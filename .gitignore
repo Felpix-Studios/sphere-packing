@@ -14,6 +14,8 @@
 # LaTeX sources and intermediates; keep the published PDFs
 # Scope .log/.out to the paper: verifier evidence may use these extensions.
 *.tex
+!/preprints/D4/latex/**/*.tex
+/preprints/D4/latex/build/
 *.aux
 /preprints/*/paper.log
 /preprints/*/paper.out

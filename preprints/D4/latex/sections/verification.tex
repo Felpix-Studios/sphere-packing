@@ -1,0 +1,114 @@
+\section{Verification}\label{sec:verification}
+
+The proof of Theorem~\ref{thm:main} is computer-assisted. We separate the computer-assisted assertions from the
+geometric deductions. The geometric deductions include the
+normalization to mass 24, the implication from the angular estimates
+to \eqref{eq:count}, the sector partition and summation, the argument
+for a negative minimum, and the passage to windows and periodic
+equality. The finite checks fall into the following eight groups.
+Each group requires both a successful exit and the full inventory of
+outputs.
+
+\begin{enumerate}
+\item \emph{Local geometry.} This group checks the one-, two- and
+three-site inequalities, the Sturm signs of the site polynomial, the
+endpoint estimates for the two marked ranges, and the tangent
+quadratic form. The direct lower-cell proof in
+Section~\ref{cells:lower} also has a separate check by ball
+arithmetic. Separated physical configurations and the regular contact
+shell serve as controls.
+
+\item \emph{Angular archive.} We reconstruct the rational identities
+of \cite{DLLK} from the original entries. We also check the 127
+positive definite matrices, the 490 frame polynomials, the union
+multiplicities $1,3,9,12,6$, and the degree-16 expansion with
+$74\,613$ quartet coefficients. This calculation uses the polynomial
+identities also on the enlarged interval, but it transfers no sign
+beyond its verified domain.
+
+\item \emph{Near contacts.} This group verifies the excess price and
+matching inequality in Section~\ref{app:pairing}, including the
+independent expansion of the triple polynomial. It also verifies the
+harmonic upper bound and the exterior inequality of
+Section~\ref{app:stars} with the same five rational coefficients. The
+upper calculation uses 60 kernel blocks, 58 quartet blocks and 30
+lower-order blocks, while the exterior calculation uses 14 blocks.
+
+\item \emph{Dispersion and angular marks.} We check the three rational
+witnesses and the budgets for their residuals. Two expansions
+compare $1\,013$ matrices, $223\,839$ quartet coefficients and
+26 budget entries. The density proof uses only the conclusions at
+mass 24. For the separate estimate in Section~\ref{stars:radial},
+we also check the allowance for a mass shortfall and the marked
+inequalities on the extended ranges. The comparison on each of the
+$5\,120\,000$ radial intervals then bounds the weight of the other
+neighbours.
+
+\item \emph{Arithmetic and domains.} This group checks the coefficient
+identities for the score, the determinant and its change of
+coordinate. It also checks the rounding constants, analytic branches,
+arithmetic guards and four-site domains. The error bounds assume that
+operations are not contracted (Section~\ref{arith:contract}). In the
+strict build we found no fused multiply-add in the $42\,720$
+instructions of \texttt{guard4} or the $97\,966$ of \texttt{xcover}.
+
+The next checks concern the exception flags and traps described in
+Section~\ref{arith:contract}. We followed the branches, including the
+five-site jump table. On every normal path to a trace write or
+successful five-site return, the worker clears the flags before the
+calculation and tests them afterwards. For each of $4096$ roots and
+$1084$ units we induced overflow, division by zero and invalid
+operation in separate trials just after the clear. All $15\,540$
+trials ended in rejection at the final flag test. With synchronous
+traps, each of six controls stopped at the offending operation. Both
+complete covers then passed with traps enabled. The four-site word and
+index, five-site predicate counts and traversal agreed with the strict
+run under the contracts of Section~\ref{arith:contract}.
+
+\item \emph{Four sites.} We recompute every numerical decision in the
+four-site word and compare its bytes and index, checking underflow
+separately. The strict build reproduced all $12\,242\,616$ decisions
+and recorded underflow at the same $548$ of $4096$ roots as the
+original build. We also check both reconstructions of the partition
+and the contact restrictions against the totals of
+Section~\ref{sec:tiling}.
+
+\item \emph{Five sites.} We use the recorded paths and interval choices
+to evaluate each predicate again, and we require every selected
+interval to pass. A proposed record, a failed trial and an approximate
+minimum provide no inequality on their own.
+
+\item \emph{Five-site coverage.} This group regenerates the census,
+checks every prefix and compares the two independent readings with the
+traversal of the numerical checker. Across all units the expanded
+traversal comprises $3\,155\,341\,352$ bytes. The tests include
+corrupted inputs, missing branches and altered determinant endpoints.
+\end{enumerate}
+
+It remains to state the arithmetic and the assumptions behind these
+checks. The checks use exact integer and rational operations, Arb ball
+arithmetic \cite{Arb,FLINT} and the enclosures of
+Section~\ref{app:arithmetic}. The local certificates use 224-bit
+checks, the four-site centre calculation uses 64 bits with a 40-bit
+accuracy goal, and the five-site proof uses guarded binary64.
+We assume faithful compilation and execution and correct implementation
+of the arithmetic and library contracts. The programs verify fixed
+witnesses without an optimization solver.
+
+% The contents list shows numbered sections only.
+\addtocontents{toc}{\protect\setcounter{tocdepth}{0}}
+\section*{AI usage statement}
+Gemini Neon 4, Claude Fable 5.2, and GPT 6.3 Astra were responsible
+for developing the new ideas of this proof. The manuscript was
+proofread by the author. The author welcomes detailed questions
+regarding the use of AI in this work.
+
+\section*{Acknowledgements}
+The author thanks Evolving Programs for providing tokens at no cost.
+The author also thanks Henry Cohn for correspondence. Prior to being
+posted, the author was made aware of a solution produced by an
+internal version of Claude at Anthropic several months ago.
+
+\section*{Data availability}
+Data is available at the following GitHub Repository:\newline
+\url{https://github.com/Felpix-Studios/sphere-packing}

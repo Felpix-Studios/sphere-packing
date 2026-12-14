@@ -1,0 +1,235 @@
+\section{Introduction}\label{sec:intro}
+
+The sphere packing problem asks how much of $\R^n$ can be filled by
+congruent balls with disjoint interiors. Such a set of balls is called
+a sphere packing, and its density is the fraction of space that the
+balls cover, taken as an upper limit over large balls. The greatest
+possible density is known in dimension $1$, where it is trivial, and in
+dimensions $2$ \cite{Thue,FejesToth}, $3$ \cite{HalesKepler}, $8$
+\cite{Viazovska} and $24$ \cite{CKMRV}. In dimension four the densest
+known packing places the centres on a scaled copy of the lattice
+\[
+ D_4=\{z\in\mathbb Z^4:\textstyle\sum_i z_i\ \text{is even}\},
+\]
+and its density is $\pi^2/16\approx0.616850$. Korkine and Zolotarev
+proved that no lattice packing is denser \cite{KZ}.
+
+We prove that no packing of any kind is denser. In other words,
+$\pi^2/16$ is the greatest density of a sphere packing in $\R^4$. We
+also prove that, up to scaling and isometry, the $D_4$ packing is the
+only periodic packing of this density. The proof is computer-assisted
+and depends on the following assumptions. Where its finite checks use
+floating point, they assume correctly rounded IEEE binary64 arithmetic.
+They also assume the ball arithmetic and integration contracts of FLINT
+\cite{FLINT} and faithful execution of the checking programs.
+Section~\ref{arith:contract} states these assumptions.
+
+Throughout, the balls have radius one, so that a packing is a set of
+centres $\Lambda\subset\R^4$ at pairwise distance at least two. We allow
+the empty set. Since the open unit balls of a packing are disjoint,
+every bounded set contains finitely many centres. We write $|\cdot|$ for
+Euclidean length on vectors and Lebesgue volume on regions, $B_t(y)$ for
+the closed ball of radius $t$ about $y$, and $v=\pi^2/2$ for the volume
+of a unit ball. In this normalization the $D_4$ packing has its centres
+on $\sqrt2D_4$, whose least nonzero length is two and whose covolume is
+$2(\sqrt2)^4=8$.
+
+Our main theorem gives a lower bound for the volume of a union of balls
+of radius $\sqrt2$ about centres of a packing. The bound contains a
+correction term that depends on a weighted count of neighbours. To
+define this count, we set
+\[
+ \begin{gathered}
+ a=\sqrt2,\qquad L=2a,\qquad g=L-2,\\
+ w(d)=\left(\frac{(L-d)_+}{g}\right)^3,\qquad
+ B_X(p)=\sum_{q\in X\setminus\{p\}}w(|p-q|).
+ \end{gathered}
+\]
+The weight $w$ decreases from $w(2)=1$ to zero at distance $L$, so
+only distances in $[2,L)$ contribute to $B_X(p)$, which we call the
+\emph{cubic count}. In $\sqrt2D_4$ every point has 24 neighbours at
+distance two and no other neighbour closer than $L$, so its cubic count
+is 24. In this notation a subscript that denotes a set
+indicates a weighted count, whereas a subscript that denotes a radius
+indicates a ball.
+
+\begin{theorem}[Sharp density bound and periodic uniqueness]\label{thm:main}
+Let $\Lambda$ be a packing.
+\begin{enumerate}[label=(\alph*)]
+\item For every finite $X\subseteq\Lambda$,
+\begin{equation*}\tag{1}\label{eq:union}
+ \left|\bigcup_{p\in X} B_a(p)\right|
+ \ge 8\,\#X+\frac16\sum_{p\in X}(24-B_\Lambda(p))
+ \ge 8\,\#X .
+\end{equation*}
+\item For every $t>0$ and every $y\in\R^4$, the fraction of
+$B_t(y)$ covered by the unit balls is at most
+\begin{equation*}\tag{2}\label{eq:window}
+ \frac{\pi^2}{16}\left(1+\frac{1+\sqrt2}{t}\right)^4 .
+\end{equation*}
+Consequently the upper density is at most $\pi^2/16$, and the upper
+number of centres per unit volume is at most $1/8$.
+\item The lattice $\sqrt2D_4$ attains both values. Every packing
+with finitely many translation orbits attaining either value is
+isometric to that lattice.
+\end{enumerate}
+\end{theorem}
+
+Here the upper density is the upper limit, as $t\to\infty$, of
+\[
+ \sup_{y\in\R^4}
+ \frac{\big|B_t(y)\cap\bigcup_{p\in\Lambda} B_1(p)\big|}{v t^4}.
+\]
+The upper number of centres per unit volume, or centre density, is
+defined in the same way with the numerator replaced by
+$\#(\Lambda\cap B_t(y))$. Since \eqref{eq:window} is uniform in $y$, the
+same bounds hold for a fixed window centre. Rescaling gives the packing
+density bound for any common positive radius.
+
+A packing has finitely many translation orbits if the translations
+preserving it have finitely many orbits on its centres. We call such a
+packing \emph{periodic}. For a packing of positive density this means
+invariance under a lattice of rank four. The uniqueness in (c) does not
+extend to all packings, since deleting one ball from the lattice packing
+changes neither density (Section~\ref{window:attainment}).
+
+\subsection{Previous results}
+
+For arbitrary packings in $\R^4$, upper bounds on the density include
+the linear programming bound of Cohn and Elkies \cite{CE}, the
+three-point bound $0.636108$ of Cohn, de Laat and Salmon \cite{CdLS},
+and the bound $0.63477$ of Bhattacharjee, Bhattacharya, Mandal and
+Bhattacharya from truncated Voronoi cells \cite{BBMB}. As of November
+2026, Cohn's table of records lists the upper bound $0.629521$ and its
+sources \cite{CohnTable}.
+
+Locally, a ball in $\R^4$ touches at most 24 others \cite{Musin}, and
+the centres of 24 balls that touch it are the vertices of a regular
+24-cell \cite[Theorem~5.3]{DLLK}. The exact certificate for this
+uniqueness is one of the ingredients of our proof.
+
+\subsection{Proof strategy}
+
+Our starting point is a covering property of the lattice $\sqrt2D_4$.
+Every point of $\R^4$ lies within $\sqrt2$ of this lattice, by the
+rounding argument at the end of Section~\ref{window:propagation}. Thus
+the balls of radius $\sqrt2$ about the lattice points cover $\R^4$.
+Since the covolume is eight, their union has eight units of volume per
+lattice point. For an arbitrary packing we enlarge every ball to radius
+$\sqrt2$ and bound the volume of the union of the enlarged balls from
+below. A ball of radius $\sqrt2$ about one centre can meet many of the
+other enlarged balls, so this volume is shared between centres. The
+inequalities in \eqref{eq:union} give a lower bound of eight units per
+centre for every finite subset of an arbitrary packing.
+
+Part (b) of Theorem~\ref{thm:main} follows from \eqref{eq:union} by
+counting. If $X$ consists of the centres within $t+1$ of $y$, then the
+enlarged balls about $X$ lie in $B_{t+1+a}(y)$, and therefore $8\,\#X$
+is at most the volume of that ball. Section~\ref{sec:window} gives this
+argument and proves (c). It remains to explain the two inequalities in
+\eqref{eq:union}, which have different sources.
+
+\paragraph{The local count.}
+The second inequality in \eqref{eq:union} holds because
+$B_\Lambda(p)\le24$ at every centre. Section~\ref{sec:local} proves
+this bound, and shows that equality holds only if the neighbours of
+positive weight form a regular 24-cell of radius two. To see how,
+suppose that the count is at least 24 and keep only the neighbours of
+positive weight. We move these radially outwards until their total
+weight is exactly 24, leaving them fixed in the equality case. After
+the move the neighbours are still at distance at least two from each
+other and from the centre. We then show that the nearest 24 neighbours
+carry all the weight and form a regular 24-cell of radius two. This
+also rules out a count above 24, because then every neighbour would
+have moved beyond distance two.
+
+The exact certificate of \cite{DLLK} for the uniqueness of the 24-cell
+gives polynomial identities whose slack terms are nonnegative when all
+cosines are at most $1/2$. In our setting a cosine above $1/2$ can occur
+when a neighbour lies beyond distance two, and we bound what the
+identities then lose. Sections~\ref{app:stars} and~\ref{app:pairing}
+give the certificates. They use harmonic kernels on the sphere, the
+three-point kernels of \cite{BV}, the kernel on pairs of directions and
+the exact rational certificate of \cite{DLLK}, and a rigidity estimate
+with weights from \cite{Tomar}.
+
+\paragraph{The volume inequality.}
+For the first inequality in \eqref{eq:union} we adapt the idea of
+Marchal cells \cite{Hales,Marchal}. In dimension three Marchal used
+such cells to reduce the Kepler conjecture to an inequality of the
+form $\sum M(|v|)\le12$ over the neighbours $v$ at distance between
+$2$ and $\sqrt8$, where $M$ is a quartic polynomial
+\cite[Remark~3]{Hales}. The weight $w$ and the bound
+$B_\Lambda(p)\le24$ play the corresponding roles here.
+
+Fix the finite set $X$ and call its points sites.
+Section~\ref{sec:partition} partitions the open neighbourhood of $X$,
+which is the set of points at distance less than $a$ from $X$, into
+sectors. Each sector is labelled by a set $S$ of at most five sites and
+is part of a full cell $K_S$ that depends on $S$ alone.
+Section~\ref{sec:account} gives each full cell a score. The score is the
+volume of the cell, minus twelve times the fraction of directions that
+the cell occupies at each of its sites, plus $w(\ell)/3$ times the
+fraction that it occupies at the midpoint of each of its edges, where
+$\ell$ is the length of the edge. The corresponding score of a sector is
+a fraction between zero and one of the score of its full cell.
+Consequently, if every full cell has a nonnegative score, then so does
+every sector. In that case, summing over the sectors gives
+\[
+ \left|\bigcup_{p\in X} B_a(p)\right|
+ \ge 12\,\#X-\frac13\sum_{\substack{\{p,q\}\subseteq X\\ p\ne q}} w(|p-q|)
+ =8\,\#X+\frac16\sum_{p\in X}(24-B_X(p)),
+\]
+and the first inequality in \eqref{eq:union} follows because
+$B_X(p)\le B_\Lambda(p)$.
+
+Thus the first inequality reduces to the claim that the scores of the
+full cells are nonnegative, which we prove in Section~\ref{sec:signs}.
+For at most three sites this is a direct calculation. For four and five
+sites the score is a function of the six or ten squared distances
+between the sites. We show that a negative value would force the score
+to attain a negative minimum, and we exclude such a minimum by
+elementary signs and two finite covers. In the second cover a
+determinant can serve as a coordinate on a thin part of a box
+(Sections~\ref{signs:determinant} and~\ref{arith:five}). This separates
+the principal square-root singularity from the variation in the other
+coordinates.
+
+\paragraph{Formulas and finite checks.}
+Sections~\ref{app:cells} and~\ref{app:arithmetic} give the cell
+formulas and the error bounds for their evaluation. Since the argument
+needs both finite covers to be complete, Section~\ref{sec:tiling}
+explains how to verify, independently of the numerical signs, that no
+box is missing from either of them. Finally,
+Section~\ref{sec:verification} lists the finite checks.
+
+\subsection{Organization and conventions}
+
+All terminating decimals in mathematical bounds denote exact rationals
+unless a rounded machine number is specified.
+Section~\ref{stars:radial} contains a supplementary estimate that the
+proof of Theorem~\ref{thm:main} does not use. The following table shows
+where each statement is proved and which sections supply its
+certificates and finite checks.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Proof & Certificates and checks\\
+\midrule
+Cubic count at most 24, with its equality case
+ & Section~\ref{sec:local}
+ & Sections~\ref{app:stars} and~\ref{app:pairing}\\
+Sectors partition the open neighbourhood of $X$
+ & Section~\ref{sec:partition} & none\\
+Volume inequality from the cell scores
+ & Section~\ref{sec:account} & none\\
+Nonnegative scores of the full cells
+ & Section~\ref{sec:signs}
+ & Sections~\ref{app:cells} to~\ref{sec:tiling}\\
+Density bound, attainment and periodic equality
+ & Section~\ref{sec:window} & none\\
+\bottomrule
+\end{tabular}
+\end{center}

@@ -1,0 +1,643 @@
+\section{Evaluation of the cell scores}\label{app:cells}
+
+For one, two and three sites the signs of the scores admit a direct
+proof, which we give in Sections~\ref{cells:sections} and
+\ref{cells:lower}.  For four and five sites we derive the expressions
+used in the box tests of Section~\ref{sec:signs}.  We use the same
+normalization throughout.  The score is the volume minus twelve times
+the sum of the vertex fractions, plus $w(\ell_e)/3$ times the midpoint
+fraction for each site edge $e$ of length $\ell_e$.  Here a fraction is
+the volume of the entering directions in a unit ball, divided by
+$\pi^2/2$.  Thus we may enlarge a vertex cone and shrink a midpoint cone
+when proving a lower bound.
+
+\subsection{Sections of the lower cells}\label{cells:sections}
+
+We derive the lower bounds for two and three sites that are stated in
+Section~\ref{signs:low}, computing volumes and angles by sections.  For
+$0\le s\le1$ and $k\ge0$ put
+\[
+ R(s)=\sqrt{1-s^2},\qquad P_k(s)=\min(ks,R(s)),\qquad
+ F_s(p)=(1-s^2)p-p^3/3.
+\]
+We use the two elementary integrals
+\begin{align}
+ \int_0^1 P_k(s)^3\,ds
+    &=\frac38\left(\arctan k-\frac{k}{1+k^2}\right),
+       \label{cells:cap}\\
+ \int_0^1 F_s(P_k(s))\,ds&=\frac14\arctan k.
+       \label{cells:disc}
+\end{align}
+To prove them, let $t=\arctan k$ and split at $s=\cos t$.  The first
+parts have integrands $k^3s^3$ and $ks-(k+k^3/3)s^3$.  The second parts
+are respectively $1$ and $2/3$ times the common integral
+\[
+ \int_{\cos t}^1 R(s)^3\,ds=\int_0^t\sin^4 v\,dv
+ =\frac{3t-\cos t\sin t(5-2\cos^2 t)}8.
+\]
+Adding the parts proves both formulas.
+
+\paragraph{One and two sites.}
+A single site gives the open ball of radius $a=\sqrt2$, whose score is
+$2\pi^2-12>0$.  For two sites we write their distance as $2h$ with
+\[
+ h=a\cos t,\qquad H=\sqrt{2-h^2}=a\sin t,\qquad 0<t\le\pi/4.
+\]
+Put the sites at $(0,0)$ and $(2h,0)$ in axial and transverse
+coordinates $(s,z)$.  The points of $T_S$, which we call auxiliary
+points, are $(h,z_0)$ with $|z_0|=H$.  The open double cone
+\[
+ h|z|<H\min(s,2h-s)
+\]
+lies in the full cell.  Indeed, take weight $|z|/H$ on an auxiliary
+point in the direction of $z$ (arbitrary at $z=0$), weight
+$(s/h-|z|/H)/2$ on the second site, and the remaining weight on the
+first site.  Both site weights are positive.  Conversely, a direction
+entering from the first site satisfies $h|z|\le Hs$, by the same
+representation.  The midpoint is interior.  Integrating transverse
+three-balls gives a volume $2\pi hH^3/3$.  At either vertex the tangent
+volume is bounded above by
+\[
+ \frac{4\pi}{3}\int_0^1P_{H/h}(s)^3\,ds
+    =\frac\pi2(t-hH/2)
+\]
+by \eqref{cells:cap}.  The score is therefore at least
+\begin{equation}\label{cells:pair}
+ \frac{2\pi}3hH^3-\frac{24}{\pi}(t-hH/2)+\frac13w(2h).
+\end{equation}
+
+\paragraph{Three sites.}
+For three sites let $O$ be the triangle centre and $r$ its radius.  We
+bound the score from below by three terms, one from an open wedge along
+each edge.  For an edge $AB$ of half-length $h$ keep $H,t$ as above and
+put
+\[
+ q=\sqrt{r^2-h^2},\qquad \rho=\sqrt{2-r^2},\qquad b=q/H,\qquad k=q/h .
+\]
+Strict centring and $r<a$ give $0<b<1$.  We use axial coordinate $s$
+from $A$ towards $B$, coordinate $p$ perpendicular to $AB$ towards $O$,
+and $z\in\mathbb R^2$ normal to the triangle.  Thus $O=(h,q,0)$, and the
+auxiliary points are $(h,q,z_0)$ with $|z_0|=\rho$.  The open wedge
+\[
+ 0<p<q,\qquad hY<s<2h-hY,\qquad |z|<\rho Y,\qquad Y=p/q
+\]
+lies in the full cell.  Indeed, the coefficients at $B,A$ are
+$(s/h-Y)/2$ and $1-Y-(s/h-Y)/2$.  The remaining mass $Y$ splits between
+an auxiliary point with weight $|z|/\rho$ and $O$ with positive weight,
+and expanding $O$ gives positive weights on all three sites.  The three
+wedges have disjoint interiors, since they project into the three open
+triangles cut out by joining $O$ to the vertices.  Our wedge contributes
+volume
+\[
+ \int_0^q 2h(1-p/q)\,\pi\rho^2(p/q)^2\,dp
+   =\frac{\pi hq\rho^2}6 .
+\]
+
+The vertex fractions need an upper bound, so we show that the wedges
+incident to a vertex cover its charged directions upon taking closed
+cones.  At $A$, let $d_A,d_B,d_C>0$ be the coordinates of $O$ and write
+a point reached from $A$ as a combination with site weights
+$w_A,w_B,w_C$ and auxiliary weight $\nu$ at $Z$.  When $w_C/d_C\le
+w_B/d_B$, set $m=w_C/d_C$.  The displacement from $A$ is
+\[
+ (w_B-md_B)(B-A)+(m+\nu)(O-A)+\nu(Z-O),
+\]
+which puts its ray in the $AB$ cone.  The reverse comparison uses the
+$AC$ cone.  In the unit ball the $AB$ cone satisfies
+\[
+ 0\le s\le1,\qquad 0\le p\le P_k(s),\qquad
+ |z|^2\le \min\big((p/b)^2-p^2,\,1-s^2-p^2\big).
+\]
+We integrate the second squared radius over $p$ and subtract the
+integral of $(1-s^2-(p/b)^2)_+$.  The section volume is therefore
+$\pi\big(F_s(P_k(s))-b F_s(P_{k/b}(s))\big)$, and by \eqref{cells:disc}
+the upper bound at each endpoint is $\pi(\arctan k-bt)/4$.
+
+At the midpoint, where we need a lower bound, take $-1<s<1$ as the axial
+component of a direction, with $0<p<R(s)$ and the strict squared-radius
+bounds above.  A sufficiently short step in this direction enters the
+open wedge.  The section volume is $2\pi(1-b) R(s)^3/3$, and its
+integral gives a midpoint fraction at least $(1-b)/2$.  The two endpoint
+terms and the one edge term thus give the wedge bound
+\begin{equation}\label{cells:wedge}
+ \frac{\pi hq\rho^2}6-\frac{12}{\pi}(\arctan k-bt)
+      +\frac16w(2h)(1-b).
+\end{equation}
+Summing over the three wedges bounds the full score from below.
+
+\subsection{One rational inequality for both signs}\label{cells:lower}
+
+We now prove that the lower bounds \eqref{cells:pair} and
+\eqref{cells:wedge} are positive.  Each of them is a positive multiple
+of a value of one function $F$.
+
+Set $x=\tan t$, $Y=x^2$, $Z=b^2x^2$ and $w_*=w(2h)$.  For $0<x,b\le1$
+write
+\[
+ A(x,b)=
+ \begin{cases}
+ (\arctan(bx)-b\arctan x)/(1-b^2),& b<1,\\
+ (\arctan x-x/(1+x^2))/2,& b=1 .
+ \end{cases}
+\]
+Define
+\[
+ F(x,b)=\frac{2\pi b x^3}{3(1+x^2)^2}
+       -\frac{12}{\pi}A(x,b)+\frac{w_*}{6(1+b)} .
+\]
+Then \eqref{cells:wedge} is $(1-b^2)F(x,b)$ and \eqref{cells:pair} is
+$4F(x,1)$.  We prove strict positivity of $F$ on the entire indicated
+square.  First we bound the weight from below.  For $y=\sqrt{1+x^2}$ we
+have
+\[
+ \frac{w_*(1+x^2)^2}{x^3}
+  =(2+\sqrt2)^3 x^3\frac{y}{(1+y)^3}\ge4x^3 ,
+\]
+because $1-1/y=x^2/(y(1+y))$, and $y/(1+y)^3$ decreases on $[1,\sqrt2]$.
+
+Next we bound $A$ from above.  Put $k=5/9$, $D_c=(1+cY)(1+cZ)$ and
+\[
+ Q=\frac{16}{525}+\frac{81}{350D_k}+\frac1{14D_1},
+ \qquad R_c=3+c(Y+Z)-c^2YZ .
+\]
+For either branch $\partial_x A=bx^2/D_1$, whereas
+\[
+ \frac{d}{dx}(x^3Q)
+ =x^2\left(\frac{48}{525}+\frac{81 R_k}{350D_k^2}
+                     +\frac{R_1}{14D_1^2}\right).
+\]
+We subtract $1/D_1$ from the quantity in parentheses and multiply by
+$45927D_1^2D_k^2$.  If $H_j=\sum_{m+n=j}Y^mZ^n$ with $0\le m,n\le4$, the
+result is
+\[
+ 1296H_4+4032H_5+4576H_6+2240H_7+400H_8\ge0.
+\]
+Integration from zero therefore gives $A\le bx^3Q$.
+
+Finally, we multiply the resulting lower bound for $F$ by
+$3\pi(1+b)(1+x^2)^2/(2x^3)$.  By the weight bound it suffices that
+\[
+ b(1+b)\big(p^2-18(1+Y)^2Q\big)+p x^3>0,\qquad p=157/50 .
+\]
+Here we decreased $\pi$ to $p$ in positive terms.  The elementary
+inequality $p<\pi$ follows from $\pi/4=4\arctan(1/5)-\arctan(1/239)$ by
+the tangent addition formula and $s-s^3/3\le\arctan s\le s$ for $s\ge0$.
+
+Multiplying the expression to be proved positive by $D_k(1+Z)$, we
+obtain a polynomial $P(x,b)=\sum p_{ij}x^i b^j$.  Define
+\[
+ T(u,v)=(1+u)^{10}(1+v)^6 P\big((1+u)^{-1},(1+v)^{-1}\big).
+\]
+We subtract from $T$ the positive polynomial
+\[
+ 10-9v-20v^2+28v^4
+   =28(v^2-1/2)^2+8(v-9/16)^2+15/32 .
+\]
+The difference has 74 positive coefficients and all others zero.  For
+each $0\le e\le10$, $0\le f\le6$, the finite rational check computes the
+coefficient before subtraction as
+\[
+ [u^ev^f]T=\sum_{i,j}p_{ij}\binom{10-i}{e}\binom{6-j}{f}.
+\]
+Taking $u=1/x-1$ and $v=1/b-1$ proves the sign, including at $x=1$ and
+$b=1$.  This finishes the three lower cell inequalities.
+
+\subsection{Simplex values and dihedrals}\label{cells:simplex}
+
+We now express the score at four and five sites through the squared
+distances, using the angular reduction of Section~\ref{signs:high}.
+
+With four sites the two auxiliary points give mirror pyramids over the
+base tetrahedron.  Their open interiors belong to the full cell, and the
+remaining part lies in their common base, which is null in every test
+ball.  The full score is therefore twice the pyramid score with charges
+only on the base sites and base edges.  With five sites the cell is the
+open simplex.  In either case the closed simplex has the same volumes
+and angular fractions.
+
+Let $f$ denote the score of one such simplex.  Index its five vertices
+by $0,\ldots,4$ and denote the squared distances by $D_{ij}$.  Let
+$\mathcal E$ be the charged edges and put $\lambda_e=w(\sqrt{D_e})$ on
+$\mathcal E$.  For a pyramid let $z$ denote its auxiliary apex.  Let
+$\theta_{ij}$ be the interior dihedral between the facets opposite
+$i,j$.  Set
+\[
+ \Theta=\sum_{i<j}\theta_{ij},\qquad
+ S_e=\sum_{\substack{i<j\\\{i,j\}\cap e=\varnothing}}\theta_{ij}.
+\]
+For the volume we use the Gram matrix of the four differences from
+vertex zero,
+\[
+ G_{ij}=(D_{0i}+D_{0j}-D_{ij})/2\quad(1\le i,j\le4),\qquad
+ P=\det G .
+\]
+The absolute determinant of these differences is $\sqrt P$, and the
+standard simplex has volume $1/24$ by successive sections.  Using the
+vertex sum $\Theta/(4\pi)-1$ and the midpoint fraction
+$(S_e-\pi)/(4\pi)$, we obtain
+\begin{equation}\label{cells:value}
+ f=\frac{\sqrt P}{24}+12-\frac{3\Theta}{\pi}
+       +\sum_{e\in\mathcal E}\lambda_e\frac{S_e-\pi}{12\pi}
+       +A_z .
+\end{equation}
+Here $A_z=12\omega_z$ for a pyramid, with $\omega_z$ the apex fraction.
+This restores the charge subtracted at the auxiliary vertex.  For five
+sites $A_z=0$.
+
+\paragraph{The dihedral angles.}
+We obtain the angles from the Gram matrix of the barycentric gradients.
+Border $\operatorname{adj}G$ by row and column zero to form the
+symmetric matrix $U$ with zero row sums.  The four nonzero-index
+barycentric gradients form the dual basis to the differences, and their
+negative sum is the gradient at index zero.  Hence $U/P$ is the Gram of
+all five gradients.
+
+Write $m$ for the two-ray Gram determinant of the triangle complementary
+to $i,j$.  Changing the origin to a vertex of this triangle is a
+unimodular change of difference basis.  The Schur complement of the
+triangle block has determinant $P/m$, and its inverse is the
+complementary block of the inverse Gram.  Consequently
+\[
+ U_{ii}U_{jj}-U_{ij}^2=Pm .
+\]
+The angle of the inward normals is supplementary to $\theta_{ij}$.  With
+$x=-U_{ij}$, $W=Pm$ we therefore get
+\begin{align}
+ \theta_{ij}&=\operatorname{atan2}(\sqrt W,x),\label{cells:theta}\\
+ T_{ij}:=\sqrt P\,\theta'_{ij}
+ &=\frac{xW'-2Wx'}{2\sqrt m\,U_{ii}U_{jj}} .\label{cells:scaled}
+\end{align}
+A prime here and below indicates a partial derivative in one
+\emph{squared} site distance.  The angle in \eqref{cells:theta} is
+$\pi/2-\arctan(x/\sqrt W)$.  When using $\arctan(\sqrt W/x)$ one needs a
+fixed strict sign of $x$ and must add $\pi$ if $x<0$.
+
+\subsection{The apex fraction}\label{cells:apex}
+
+We now write the apex fraction $\omega_z$ in \eqref{cells:value} as a
+Gaussian orthant probability.  This gives an integral for its value and
+a formula for its differential.
+
+In the four-site pyramid each base site is at distance $\sqrt2$ from the
+apex $z$.  Take the four unit rays from $z$ to the base sites as columns
+of a matrix $B$.  Their Gram $C=B^\top B$ has entries
+$C_{ij}=1-D_{ij}/4$.  For an isotropic standard Gaussian $X$, the event
+$B^{-1}X\ge0$ has probability $\omega_z$ by rotational invariance.  The
+coordinate covariance of $B^{-1}X$ is $C^{-1}$.  Standardizing the
+coordinates preserves their signs and gives a correlation matrix $R$.
+Since the rows of $B^{-1}$ point along the inward normals, we have
+$R_{ij}=-\cos\theta_{ij}$ for base indices.
+
+For positive definite correlation $R$, let $\Phi(R)$ be the positive
+orthant probability of $Y$ with centred Gaussian density $p_R$.  We
+differentiate with respect to a symmetric off-diagonal pair.  With
+$Q=R^{-1}$, differentiation of the determinant and exponent gives
+\[
+ \partial_{R_{ij}}p_R(y)
+  =\big((Qy)_i(Qy)_j-Q_{ij}\big)p_R(y)
+  =\partial_{y_i}\partial_{y_j}p_R(y).
+\]
+On compact subsets of positive definite matrices a common polynomial
+times a decaying Gaussian dominates these derivatives.  Integrating
+twice on the orthant therefore gives
+\begin{equation}\label{cells:orthant}
+ \partial_{R_{ij}}\Phi(R)
+  =\frac{\Pr(Y_k,Y_l\ge0\mid Y_i=Y_j=0)}
+         {2\pi\sqrt{1-R_{ij}^2}},
+\end{equation}
+where $k,l$ are the other two indices.  The reciprocal of the
+denominator is the bivariate density at zero.
+
+\paragraph{The value.}
+For the value we integrate along $R(t)=I+t(R-I)$, which is positive
+definite for $0\le t\le1$.  For each pair write $x_{ij}=tR_{ij}$ off the
+diagonal and set
+\begin{align*}
+ m&=1-x_{ij}^2,\qquad E=m\det R(t),\\
+ c&=m x_{kl}-x_{ik}x_{il}-x_{jk}x_{jl}
+                 +x_{ij}(x_{ik}x_{jl}+x_{jk}x_{il}).
+\end{align*}
+By the Schur complement, the conditional covariance multiplied by $m$
+has off-diagonal entry $c$ and determinant $E$.  For two Gaussian linear
+forms with correlation $\rho$, the positive wedge has angle
+$\pi/2+\arcsin\rho$, because the defining normals make angle
+$\arccos\rho$.  Here $\rho/\sqrt{1-\rho^2}=c/\sqrt E$.  Since
+$\Phi(I)=1/16$, integrating \eqref{cells:orthant} gives
+\begin{equation}\label{cells:integral}
+ \omega_z=\frac1{16}+\frac1{2\pi}\int_0^1
+ \sum_{i<j}\frac{R_{ij}}{\sqrt m}
+ \left(\frac14+\frac1{2\pi}\arctan\frac{c}{\sqrt E}\right)\,dt .
+\end{equation}
+The sum has six terms, one for each pair of base indices.
+
+\paragraph{The differential.}
+At the actual pyramid, conditioning two coordinates to vanish restricts
+$X$ to the plane of the remaining rays, and its conditional law there is
+isotropic, by orthogonal decomposition.  The positive wedge is the cone
+on those rays, of opening
+\[
+ \psi_{kl}=\arccos(1-D_{kl}/4)
+          =2\arctan\sqrt{D_{kl}/(8-D_{kl})}.
+\]
+Thus the numerator in \eqref{cells:orthant} is $\psi_{kl}/(2\pi)$.
+Since $dR_{ij}=\sin\theta_{ij}\,d\theta_{ij}$, we obtain
+\[
+ d\omega_z=\frac{1}{4\pi^2}\sum_{i<j}\psi_{kl}\,d\theta_{ij}
+\]
+with the same complementary indexing.
+
+\subsection{Derivative tests and contact}\label{cells:derivative}
+
+We now compute the partial derivatives in the squared edge lengths,
+whose signs are used in the minimum test of Section~\ref{signs:minimum}.
+Take $u=D_{e_0}$ for a charged edge and set $k=(1+\sqrt2)/2$,
+$h(u)=2+\sqrt2-k\sqrt u$.  Then $\lambda_{e_0}=h(u)^3$ and
+$\lambda'_{e_0}=-3kh(u)^2/(2\sqrt u)$.  By \eqref{cells:value} and
+\eqref{cells:scaled},
+\begin{align}
+ \sqrt P\, f'&=H+\sqrt P\,\lambda'_{e_0}
+                              \frac{S_{e_0}-\pi}{12\pi},
+     \label{cells:partial}\\
+ H&=\frac{P'}{48}+\sum_{i<j}
+       \frac{T_{ij}}{12\pi}
+       \left(\sum_{\substack{e\in\mathcal E\\e\cap\{i,j\}=\varnothing}}
+                      \lambda_e-36\right)+H_z .\notag
+\end{align}
+Here $H_z=3\sum\psi_{kl}T_{ij}/\pi^2$ over base pairs for the pyramid,
+and $H_z=0$ for five sites.  The midpoint fraction is positive, and its
+three dihedrals are each less than $\pi$.  Thus $0<S_{e_0}-\pi<2\pi$,
+which gives
+\[
+ -\sqrt P\,|\lambda'_{e_0}|/6\ \le\ \sqrt P\,f'-H\ \le\ 0 .
+\]
+Consequently a negative upper bound on $H$ excludes a minimum at any
+legal point, even in a box reaching $P=0$.  For a positive derivative
+test one must allow for the cost in the lower bound.  A mean value
+estimate for the score itself uses the ordinary partials including the
+weight derivative, with $\sqrt P$ bounded away from zero along the
+entire comparison path.
+
+\paragraph{Contact.}
+At the four-site contact point, the last case in
+Section~\ref{signs:interface}, all six squared lengths equal four.  One
+pyramid is $\operatorname{conv}(0,a e_1,\ldots,a e_4)$, whose volume is
+$1/6$ and whose apex fraction is $1/16$.  The coordinate facets give six
+angles $\pi/2$, and the remaining four angles are $\pi/3$.  Thus
+$\Theta=13\pi/3$, the base vertex fractions sum to $1/48$ and each base
+edge fraction is $1/24$.  The score is therefore exactly
+\[
+ f=\frac16-\frac{12}{48}+\frac6{72}=0 .
+\]
+
+The first variation also illustrates why the apex correction matters.
+Label the base $0,1,2,3$ and change $D_{01}$ to $4(1+x)$ with the other
+lengths fixed.  Then $P=16(1-x^2)$.  The only nonzero off-diagonal
+correlation is $R_{01}=x$ up to symmetry, so
+$\omega_z=1/16+\arcsin(x)/(8\pi)$.  Among the six base-index dihedrals
+only $\theta_{01}$ varies, with derivative one at zero.  The cosines for
+the pairs of the apex index with $0,1$ and with $2,3$ are respectively
+\[
+ \sqrt{\frac{1+x}{2(2-x)}}\quad\hbox{and}\quad
+ \sqrt{\frac{1-x}{2(2-x)}} .
+\]
+These follow by normalizing the row sums of $C^{-1}$ against the
+corresponding diagonal and the sum of all entries.  The angle
+derivatives at zero are $-\sqrt3/4$ and $1/(4\sqrt3)$, and hence
+$\Theta$ has derivative $1-1/\sqrt3$.  Each base-index pair contributes
+once to $\sum_{e\in\mathcal E}S_e$ and each pair with the apex index
+contributes three times, giving derivative $1-\sqrt3$.  Since
+$S_{01}-\pi=\pi/6$ at contact, we get
+\[
+ \left.\frac{df}{dx}\right|_{0}
+     =\frac{11\sqrt3-17}{12\pi}-\frac{1+\sqrt2}{48}>0
+\]
+by $\sqrt3>1.732$, $\sqrt2<1.415$ and $\pi<22/7$.  The zero value at
+contact explains why an increasing partial at the lower endpoint must
+retain the corresponding face.
+
+\subsection{A lower bound for thin pyramids}\label{cells:thin}
+
+Near a flat limit some terms of the direct score can be much larger than
+their sum.  We therefore bound the score after extracting a common
+factor proportional to height.  This gives the thin-pyramid bound
+\eqref{cells:bracket} used in Section~\ref{signs:interface}.
+
+Let $T$ be a tetrahedron of sites with centre $O$ and radius $r<a$.  Let
+$Z$ be equidistant from the sites at distance $R>r$, and $H=|Z-O|$.  We
+charge only the base vertices and base edges.  If $G_T$ is the three-ray
+difference Gram of $T$ and $d=\operatorname{diag}G_T$, put
+\begin{align*}
+ P_T&=\det G_T,\qquad
+ Y=\tfrac14d^\top\operatorname{adj}(G_T)d=P_T r^2,\\
+ p&=P_T R^2-Y=P_T H^2 .
+\end{align*}
+The identity for $Y$ follows by solving $G_T v=d/2$ for the centre
+coordinates.  Orthogonal projection of $Z$ onto the base gives $O$.
+Thus the pyramid volume is $\sqrt p/24$ and $H/r=\sqrt p/\sqrt Y$.  In a
+subdivision of a five-site simplex this $p$ is the determinant of a
+single pyramid.
+
+\subsubsection{Bounding the vertex fractions}
+
+We bound the vertex fractions from above by covering the entering
+directions with cones.  At each base vertex $A$ take the six flags $A\in
+E\subset F\subset T$ of an edge and a triangle.  The successive points
+are $A$, the midpoint of $E$, the centre of $F$, $O$, and $Z$.  Their
+four increments have positive lengths $h,q,\ell,H$ and are mutually
+orthogonal.  Indeed, each centre projects onto the centre of the
+preceding face, and strict centring separates consecutive centres.
+
+The cones on these flags cover every entering direction at $A$.  To see
+this, keep the coefficient of $Z-A$ and express the rest in the rays
+from $A$ to the other sites.  With coefficients $u_j\ge0$ and positive
+barycentric coordinates $d_j$ of the current face centre, subtract
+$\min_{j\ne A}u_j/d_j$ times its centre ray.  This leaves nonnegative
+coefficients and removes at least one site.  We delete one attaining the
+minimum and repeat down to the edge.  Ties may be included more than
+once.
+
+In orthonormal coordinates along its increments, a flag cone satisfies
+\[
+ x/h\ge y/q\ge z/\ell\ge w/H\ge0 .
+\]
+We enlarge the unit ball to $x^2+y^2+z^2\le1$.  Integration in $w$ and
+$z$ then leaves $H/(2\ell)$ times the minimum of $(\ell y/q)^2$ and
+$1-x^2-y^2$.  Set $(x,y)=\rho(\cos\phi,\sin\phi)$ with $0\le\phi\le
+s=\arctan(q/h)$.  For $C=(\ell/q)^2\sin^2\phi$, splitting at
+$\rho^2=1/(1+C)$ gives
+\[
+ \int_0^1 \rho\min(C\rho^2,1-\rho^2)\,d\rho
+       =\frac{C}{4(1+C)} .
+\]
+Let $f_F$ be the triangle radius, so $f_F^2=h^2+q^2$ and
+$r^2=f_F^2+\ell^2$.  The tangent volume per flag is bounded by
+$HI/(8\ell)$, where
+\begin{equation}\label{cells:flag}
+ \begin{aligned}
+ \tau&=\ell^2/f_F^2,\qquad u=\sqrt{\sin^2s+\tau},\\
+ I&=\int_0^s\frac{C}{1+C}\,d\phi
+       =s-\frac{\sin s}{u}\arctan\frac{u}{\cos s}.
+ \end{aligned}
+\end{equation}
+The last equality follows by integrating $1/(1+C)$ with $\tan\phi$ as
+variable.
+
+To express this bound in squared lengths, write $a_1,a_2,a_3$ for the
+squared sides of $F$ with $a_3$ on edge $E$, and denote by $F_0$ sixteen
+times the squared area.  The cosine rule and the circumradius formula
+give
+\begin{align*}
+ F_0&=4a_1a_2-(a_1+a_2-a_3)^2,\qquad
+ f_F^2=\frac{a_1a_2a_3}{F_0},\qquad
+ \tau=\frac{YF_0}{P_T a_1a_2a_3}-1,\\
+ \sin s&=\frac{q}{f_F}=\frac{a_1+a_2-a_3}{2\sqrt{a_1a_2}},\qquad
+ \cos s=\frac{h}{f_F}=\frac{\sqrt{F_0}}{2\sqrt{a_1a_2}} .
+\end{align*}
+In fact $s$ is the complement of the angle opposite $E$, which is acute
+since $a_i\in[4,8)$.  Also $h\ge1$ and $f_F<\sqrt2$ give $s<\pi/4$.
+
+Each incidence $E\subset F$ occurs at two endpoints.  Summing the flag
+bounds and dividing by the unit ball volume gives
+\begin{equation}\label{cells:mass}
+ \sum_{A\in T}\omega_A\le\frac{H}{2\pi^2 r}M,\qquad
+ M=\sum_{F\subset T}\frac r\ell\sum_{E\subset F} I,\qquad
+ \frac r\ell=\sqrt{\frac{1+\tau}{\tau}} .
+\end{equation}
+Here and below the face sums run over the four triangular faces and the
+inner sums over their three edges.
+
+For small $\ell$ one can avoid cancellation in \eqref{cells:flag}.  The
+inequalities $0\le C/(1+C)\le C$ imply
+\[
+ 0\le I\le\tau\,g_0(s),\qquad
+ g_0(s)=\int_0^s\frac{\sin^2\phi}{\sin^2s}\,d\phi
+       =\frac{s-\sin s\cos s}{2\sin^2s}
+       \le\frac{s}{3(1-s^2/6)^2}.
+\]
+The last bound follows from $\sin\phi\le\phi$ and $\sin s\ge s-s^3/6$,
+and it increases on $0<s<1$.  In \eqref{cells:mass} any face
+contribution can therefore be replaced by the upper bound
+$\sqrt{\tau(1+\tau)}\sum_{E\subset F}g_0(s)$.
+
+There is also a bound using only the maximum over faces.  Let $v_F$ be
+the barycentric coordinate of $O$ at the vertex opposite $F$.  The
+tetrahedral altitude there is $\ell/v_F$, so
+$\sqrt{P_T}=\sqrt{F_0}\,\ell/(2v_F)$.  It follows that
+\[
+ \frac{r\tau}{\ell\sqrt Y}=\frac{\ell}{f_F^2\sqrt{P_T}}
+       =v_F\frac{2\sqrt{F_0}}{a_1a_2a_3} .
+\]
+Since the $v_F$ are positive and sum to one, this identity and the
+preceding bound for $I$ give
+\begin{equation}\label{cells:facemax}
+ \frac{M}{\sqrt Y}\le
+ \max_{F\subset T}\left(\frac{2\sqrt{F_0}}{a_1a_2a_3}
+                      \sum_{E\subset F}g_0(s)\right).
+\end{equation}
+
+\subsubsection{Retaining edge contributions}\label{cells:edges}
+
+Edge contributions are nonnegative, so a lower bound may omit any of
+them.  We now bound the retained ones from below.
+
+For a base edge $E$ let $b$ be the vector to its second endpoint from
+its first and write $e=|b|^2$.  Let $p_i$, $1\le i\le3$, be the three
+other rays from the same origin, including the apex ray.  Project these
+rays perpendicular to $b$ and scale by $\sqrt e$.  Their Gram matrix and
+determinant are
+\[
+ J_{ij}=e(p_i\cdot p_j)-(p_i\cdot b)(p_j\cdot b),
+ \qquad \det J=e^2p .
+\]
+Indeed, $J/e$ is the Schur complement of the edge entry, hence positive
+definite.  Denote the projected and scaled lengths by $A,B,C$ and put
+\begin{align*}
+ x&=J_{23}/(BC),\quad y=J_{31}/(CA),\quad z=J_{12}/(AB),\\
+ d_0&=\frac{e\sqrt p}{ABC}>0,\qquad
+ d_0^2=1-x^2-y^2-z^2+2xyz,\\
+ N&=1+x+y+z,\qquad \Xi=ABC\,N .
+\end{align*}
+The three dihedrals at the edge are the angles of the spherical triangle
+of the normalized rays.  We add them as arguments of complex numbers.
+At the first ray, project the other two to its tangent plane.  The
+cosine and positive sine of the angle give the complex number
+\[
+ \frac{x-yz+\mathrm{i}d_0}{\sqrt{1-y^2}\sqrt{1-z^2}} .
+\]
+The other two factors follow by cyclic permutation.  Expanding the
+product of the three numerators and using the formula for $d_0^2$ gives
+\[
+ -\tfrac12(1-x)(1-y)(1-z)(N+\mathrm{i}d_0)^2 .
+\]
+All denominators are positive, and subtracting $\pi$ from the angle sum
+removes the minus sign.  Since $0<S_E-\pi<2\pi$ and $d_0>0$, we have
+$(S_E-\pi)/2=\arg(N+\mathrm{i}d_0)$ in $(0,\pi)$.
+
+We retain an edge only when $\Xi>0$.  In that case
+$S_E-\pi=2\arctan(\sqrt p\,\kappa_E)$ with $\kappa_E=e/\Xi$.  The sign
+test is necessary for this choice of branch.  For example, a Gram of
+three unit vectors with pair products $-2/5$ is positive definite but
+has $N=-1/5$.  By $\arctan t\ge t-t^3/3$ for $t\ge0$ the retained credit
+is at least
+\[
+ \frac{\sqrt p}{6\pi}\lambda_E\kappa_E(1-p\kappa_E^2/3).
+\]
+Every omitted edge contributes at least zero.
+
+Combining volume, \eqref{cells:mass} with $H/r=\sqrt p/\sqrt Y$, and the
+retained credits gives
+\begin{equation}\label{cells:bracket}
+ f\ \ge\ \sqrt p\left[\frac1{24}-\frac6{\pi^2}U+
+       \frac1{6\pi}\sum_{E\ {\rm retained}}\!
+       \lambda_E\kappa_E(1-p\kappa_E^2/3)\right].
+\end{equation}
+Here $U$ is any upper bound on $M/\sqrt Y$ from the face sum with the
+allowed replacements, or from \eqref{cells:facemax}.  One may take the
+better of two valid lower bounds.  The sum uses each retained unordered
+edge once.
+
+\subsubsection{Applying the bound to full cells}\label{cells:fan}
+
+With four sites we take $R^2=2$ and double the pyramid bound.  With five
+sites let $c$ be the common centre and $R<a$ its radius, and cone each
+of the five facets to $c$.  Each resulting pyramid has positive height
+by strict centring.  If an interior point has coordinates $b_i$ and $c$
+has coordinates $v_i>0$, subtract $\min_i b_i/v_i$ times the coordinates
+of $c$.  A unique minimizing index places the point inside the pyramid
+on the opposite facet, while ties give lower dimensional pieces.  Thus
+these pyramids partition volume in every ball up to null sets.
+
+It remains to check that the angular fractions add as well.  The closure
+of a piece missing a site in its base misses that site and every open
+edge incident to it.  Indeed, a positive coefficient at $c$ gives
+positive coordinates at all sites, and a zero coefficient leaves the
+missing coordinate zero.  Compactness then excludes such a piece from
+sufficiently small test balls there.  Consequently the site and midpoint
+fractions add on incident pieces, and only base sites and base edges are
+counted.  It therefore suffices to certify \eqref{cells:bracket}
+separately on all five bases, using the same squared radius $R^2$ in
+every call.
+
+To enclose this radius, write $x_i$ for the five vertices.  Summing the
+centred products gives
+\[
+ 0\le\left|\sum_i(x_i-c)\right|^2
+     =25R^2-\sum_{i<j} D_{ij}\le25R^2-40 ,
+\]
+so $R^2\ge8/5$.  Also $R^2\ge D_e/4$ for every edge and $R^2\ge f_F^2$
+for every triangle by projection.  The triangle bound is valid at the
+lower corner of the squared-length box.  Indeed, on $[4,8]^3$ the
+partials of $F_0$ are nonnegative, so $F_0\ge48$, and
+\[
+ \partial_{a_1}\log f_F^2
+     =\frac{a_1^2-(a_2-a_3)^2}{a_1F_0}\ge0
+\]
+with the same property for the other two coordinates.
+
+The lower bound $8/5$ is exact.  Its nearest binary64 number is slightly
+larger, so we use the preceding binary64 number $8/5-3/(5\cdot2^{52})$
+as a lower bound.  In the five-site thin test the lower endpoint must
+exceed the stored value of $1.9$, so an edge or triangle bound supplies
+that endpoint.  The strict positivity of $p$ is needed only at the
+represented legal pyramid.  A box may reach zero height when testing the
+expression in brackets.
