@@ -1,18 +1,15 @@
 \section{Certificates for the cubic count}\label{app:stars}
 
-This section supplies certificates for the local argument of
-Section~\ref{sec:local}. Besides the site budget, that argument uses
-positivity in three ways. First, a sum over the whole star controls
-dispersion (Section~\ref{local:mass}). Second, two inequalities on a set
-of 24 directions with marked additional directions bound the angular
-excess from below (Section~\ref{local:marked}). Finally, a single harmonic
-energy has an upper bound on the 24 directions and a lower bound in terms
-of the depths of the other directions (Sections~\ref{local:one}
-and~\ref{local:return}). We give here the polynomial identities, the
-domains and the verification of these assertions. We also give the
-polynomial for the site budget of Section~\ref{local:budget} and specify
-the exact angular identity that is used in the small excess argument of
-Section~\ref{local:small}.
+The argument of Section~\ref{sec:local} uses three certificates
+involving quartets of directions. The first bounds the dispersion of
+the whole star at mass 24. The second gives a lower bound for the angular excess
+of the 24 inner directions by assigning marks to the omitted ones.
+The third bounds a harmonic energy of the inner directions from above.
+To bound the same energy from below, we use a test polynomial for one
+deep direction or a joint estimate for all the omitted directions.
+We also give the polynomial for the site budget of
+Section~\ref{local:budget} and the kernel used in
+Section~\ref{app:pairing}.
 
 \subsection{Harmonic kernels and the number of sites}\label{stars:sites}
 
@@ -20,43 +17,37 @@ We begin with the harmonic kernels used throughout this section and with
 the polynomial for the site budget. Write $P_j=U_j/(j+1)$ on $S^3$, where
 $U_j$ is the Chebyshev polynomial of the second kind, and write
 $\mathcal L_j$ for the Legendre polynomial with $\mathcal L_j(1)=1$ on
-$S^2$. Both are Gram kernels by the addition formula. For example, an
-explicit feature for $P_j$ comes from the quaternion matrix
-\[
- Q(x)=
- \begin{pmatrix}
- x_1+\mathrm i x_2 & x_3+\mathrm i x_4\\
- -x_3+\mathrm i x_4 & x_1-\mathrm i x_2
- \end{pmatrix}.
-\]
-For unit $x$, let $Y_j(x)$ be the action of $Q(x)$ on symmetric
-tensors of degree $j$, in an orthonormal basis, divided by
-$\sqrt{j+1}$. We use the real part of the Frobenius inner product.
-To compute it, observe that the eigenvalues of $Q(x)^*Q(y)$ are
-$\exp(\pm\mathrm i\theta)$ with $\cos\theta=x\cdot y$, by the trace and
-determinant. On symmetric tensors its trace is therefore
-$\sum_{k=0}^j\exp(\mathrm i(j-2k)\theta)=U_j(\cos\theta)$, including
-the two limiting cases. Thus
+$S^2$. Both are Gram kernels by the addition formula
+\cite[Section~2]{BV}. In particular, on $S^3$ we can choose
+real vector-valued functions $Y_j$ with
 $\langle Y_j(x),Y_j(y)\rangle=P_j(x\cdot y)$.
 
-For the site budget we take $f=10^{-10}\sum_{j=0}^{16} A_jP_j$, where
+For the site budget we take $f=\sum_{j=0}^{16} A_jP_j$, where
 the integers $A_j$ are, in order,
 \[
-\begin{array}{rrrr}
- 9999900000 &37839153227 &76550636951 &114617382215\\
- 138818084351 &139678912705 &116446026628 &78168507600\\
- 39255908116 &11783184298 &0 &0\\
- 4277832495 &6908853196 &6002245948 &3192097209\\
- 837355959 &&&
-\end{array}
+ (80,304,615,921,1115,1122,935,628,315,95,0,0,34,56,48,26,7).
 \]
-We use a Sturm sequence to show that $f<0$ on $[-1,3/4]$. The rational
-sequence starts with $f,f'$, continues by negative remainders and ends in
-a nonzero constant. Omitting zeros, there are eight sign changes at each
-of $-1,3/4$, and both endpoint values of $f$ are negative. Thus $f<0$
-throughout the interval. This check uses $U_0=1$, $U_1=2t$ and
-$U_{j+1}=2tU_j-U_{j-1}$. The ratio of $f(1)$ to the constant harmonic
-coefficient of $f$ is $392188040449/4999950000<79$.
+
+\paragraph{Interval sign test.}
+Several one-variable signs in this section use the same test. Let
+$p=\sum_{k=0}^n c_kt^k$ have integer coefficients, and let $a<b$ and
+$d>0$ be integers. Put $t=(a+by)/(d(1+y))$, which maps $y\in[0,\infty)$
+onto $[a/d,b/d)$. If the polynomial
+\[
+ \sum_{k=0}^n c_k(a+by)^k\big(d(1+y)\big)^{n+1-k}
+ =\big(d(1+y)\big)^{n+1}p(t)
+\]
+has nonnegative coefficients in $y$, then $p\ge0$ on $[a/d,b/d)$, and by
+continuity on $[a/d,b/d]$. Up to positive factors, these coefficients are
+the Bernstein coefficients of $p$ of degree $n+1$ on $[a/d,b/d]$. The
+extra degree comes from the factor $1+y$.
+
+To show that $f\le0$ on $[-1,3/4]$, we expand $-7735f$ in
+monomials with the recurrence $U_0=1$, $U_1=2t$ and
+$U_{j+1}=2tU_j-U_{j-1}$. The result has integer coefficients and
+passes the interval sign test on four consecutive intervals with
+endpoints $-256,-178,11,112,192$ divided by 256. Since $P_j(1)=1$,
+we have $f(1)=6301$ and $f(1)/A_0=6301/80<79$.
 
 For triples we use the pivot construction of~\cite{BV}. Put
 $\xi_c(t)=2(1+t)/(1+c)-1$ and
@@ -90,7 +81,15 @@ $P_j(t)$ in place of $H_k$.
 Next, we construct a kernel on unordered pairs of directions. We use the
 four-dimensional pair construction of~\cite[Sections 2 and 3]{DLLK}. The
 following realization fixes the normalizations, including those for
-coinciding or antipodal directions.
+coinciding or antipodal directions. We represent a quaternion $x$
+by the matrix
+\[
+ Q(x)=
+ \begin{pmatrix}
+ x_1+\mathrm i x_2 & x_3+\mathrm i x_4\\
+ -x_3+\mathrm i x_4 & x_1-\mathrm i x_2
+ \end{pmatrix}.
+\]
 
 Fix integers $\ell\ge m\ge0$, and put $s=\ell-m$ and $d=\ell+m$. For a
 pair of real columns $V=(v_1,v_2)$, complex indeterminates $b,z$ of
@@ -139,41 +138,11 @@ averaging deletes odd powers of $g'$. We then reduce successively with
 \[
  (g')^2=1-c^2-(d')^2-f^2,\quad ef=-ac-bd',\quad e^2=1-a^2-b^2 .
 \]
-All terms still containing $e$ or $f$ cancel in the checked range, and
-no division by a minor occurs.
-
-We can perform the contraction by extracting a constant term. In this
-paragraph we write $b_1,b_2$ for the indeterminates and keep $b$ as a
-real frame coordinate. We set $b_2=z_1=1$, $b_1=u$ and $z_2=u v$. The
-first form is then
-\[
- u^\ell (2\mathrm i)^m(-\mathrm i)^i(1+v)^{s-i}(1-v)^i .
-\]
-Thus only $[u^\ell v^r]$ of the second form contributes at marker
-degree $r$. This coefficient had original exponents $r$ of $z_2$ and
-$\ell-r$ of $b_1$. The second form is a product of $\ell$ factors, namely
-$m$ determinants and $s$ linear factors of two kinds. We divide the
-determinant and each of the two linear factors by $u$ and mark them by
-independent scalars $w_1,w_2,w_3$. Their marked sum is $A+uB+u^{-1}C$,
-where $A,B,C$ do not depend on $u$, and the constant term in its $\ell$th
-power is
-\[
- \sum_{k=0}^{\lfloor\ell/2\rfloor}
- \binom{\ell}{k}\binom{\ell-k}{k}A^{\ell-2k}(BC)^k .
-\]
-Taking the coefficient of $w_1^m w_2^{s-j}w_3^j$ and dividing by
-$\binom{\ell}{m}\binom{s}{j}$ gives the required polynomial in $v$.
-In $BC$ we replace the outer product of $(e,f+\mathrm i g')^t$ with
-its conjugate by
-\[
- \begin{pmatrix}
- 1-a^2-b^2 & -ac-bd'-J\\
- -ac-bd'+J & 1-c^2-(d')^2
- \end{pmatrix},\qquad J=\mathrm i e g'.
-\]
-Reflection removes odd powers of $J$, and
-$J^2=(ac+bd')^2-(1-a^2-b^2)(1-c^2-(d')^2)$.
-Finally, the inner product sums over $r$ before we take the real part.
+All terms still containing $e$ or $f$ cancel in the checked range.
+Thus each inner product is a polynomial in $a,b,c,d'$, with no
+division by a minor. The formal proof derives the entries of the
+polynomial table from the features. It uses a recurrence for the
+central coefficient of a product of powers of three quadratics.
 
 \paragraph{From frames to pairs.}
 We now pass from frames to unordered pairs. For $A=\{x,y\}$, writing
@@ -190,11 +159,10 @@ column, and this preserves the feature because $k+m$ is even. The columns
 are orthogonal with squared lengths $2(1+t_A),2(1-t_A)$. We therefore
 apply the frame polynomial to the normalized columns and restore the
 lengths by homogeneity. We record each monomial in the cross products by
-its $2$ by $2$ exponent matrix, whose row sums are the degrees used in
-the two columns of $V_A$ and whose column sums are those used in the
-columns of $V_B$. We subtract the row sums from the two left degrees and
-the column sums from the right degrees, and we check that all four
-differences are even and nonnegative. Hence the remaining factors are
+its $2$ by $2$ exponent matrix. Its margins give the degrees used in
+the two columns of $V_A$ and in the two columns of $V_B$. Subtracting
+each from the corresponding degree of homogeneity gives four even
+nonnegative integers, as we check for every term. Hence the remaining factors are
 powers of squared lengths. By continuity we have the same polynomial for
 a zero column, including at exact antipodes. If $B=\{u,v\}$ and
 $(a,b,c,d')=(x\cdot u,x\cdot v,y\cdot u,y\cdot v)$, then
@@ -221,81 +189,50 @@ multiplicities $1,6,6$. Specifically, $K_2(A)=K(A,A)$,
 and $K_4$ counts all three partitions into pairs in both orders.
 All subsequent set sums are over distinct unordered sets.
 
-\subsection{The original angular identities}\label{stars:archive}
+\subsection{The matching kernel}\label{stars:archive}
 
-We now describe the identities used in the small excess argument. Besides
-pairs, the exact rational certificate of~\cite{DLLK} uses the empty
-set in block $(0,0)$ and a singleton in each block $(\ell,0)$.
-The singleton feature has $j=k=0$ at the repeated argument $(x,x)$,
-so its columns are $(2x,0)$. The empty feature is the constant one.
-Each original block is a congruence $TXT^t$ with rational $T$.
-In this subsection we write $p_j$ for the kernel grouped by union size
-$j$, including the extra features. The number of ordered pairs
-$(A,B)$ with $|A|,|B|\le2$ and specified union of size $j$ is
-$1,3,9,12,6$ for $j=0,\ldots,4$. For example, a triple has six
-overlapping pairs and six ordered singleton and complementary pair
-choices. This counts the whole quadratic form exactly once.
+For the small excess argument of Section~\ref{pair:quartets}, we adapt
+the construction of~\cite{DLLK} to a set of 24 directions. We use a
+separate family of 60 rational matrices. In each block $(\ell,0)$ we
+append a singleton feature to the pair features. At $x$ it is the
+feature with $j=k=0$ at the repeated argument $(x,x)$, with columns
+$(2x,0)$. In the constant block we can also include the empty set by
+adding $1/24$ of its feature to each singleton. Summing over the 24
+directions then supplies that feature once.
 
-The following integer test proves strict definiteness of $X$ for the 60
-kernel matrices and for the $2,15,50$ active slack matrices of orders
-$2,3,4$, respectively. For size $n$ we begin with
-$\lfloor 2^{288}X\rfloor-nI$, using entrywise floors. This is a lower
-bound for $2^{288}X$ in the semidefinite order by diagonal dominance
-of the difference. We require the first pivot $p$ to be positive and
-write $v$ for its remaining column and $B$ for the complementary
-square of size $m$. We then continue with
-\[
- B-\lfloor vv^t/p\rfloor-mI .
-\]
-The true Schur complement minus this matrix has diagonal at least
-$m-1$ and off-diagonal absolute entries below one, so the same dominance
-argument and induction apply. All 3726 pivots pass.
-
-For each slack we expand the quadratic form on the supplied polynomial
-basis and multiply by its scalar polynomial. At cap $1/2$ this
-polynomial must be a positive multiple of the constant one, the
-Gram determinant, an elementary symmetric function of
-$(1+t)(1/2-t)$ on the edges, or, in order
-four, an elementary symmetric function of the four principal minors
-of order three. We denote these sums by $S_j^{\rm orig}$. Each is
-nonnegative on physical configurations with all cosines at most $1/2$.
-Expanding with exact rational arithmetic, we obtain
-\[
- p_0=24,\qquad p_1=-1,\qquad
- p_j+S_j^{\rm orig}=0\quad(2\le j\le4).
-\]
-To check the identities, we enumerate the ordered subset pairs on
-the union, identify repeated dot products with one and compare
-every monomial through total degree 16. At order four there are
-$\binom{22}{6}=74613$ such monomials in the six edge variables. We also
-compare both lower orders coefficientwise with the polynomials
-used for the small excess estimates. At 24 sites the empty and
-singleton contributions cancel. Consequently
-$\sum_{j=2}^4\sum_{|I|=j}p_j(I)\ge0$ for any 24 unit directions, with no
-condition on their cosines.
-The polynomial identities hold even for nonphysical cosine tables.
-By contrast, when a cosine exceeds $1/2$, the factors in the slacks need
-separate estimates.
+We sum the resulting kernel over ordered choices of two sets, each a
+singleton or a pair. Each matrix passes the positivity test in
+Section~\ref{stars:bounds}, so the total is nonnegative. To group the
+terms by union size, we divide each singleton diagonal equally among
+its 23 incident pairs. Two distinct singletons contribute to $K_2$ in
+both orders. A singleton and a pair contribute in both orders to $K_2$
+if incident and to $K_3$ otherwise. Two pairs contribute as in
+Section~\ref{stars:frames}, so $K_4$ still counts exactly the disjoint
+pairs. This redistribution preserves the total for any cosines. When
+a cosine exceeds $1/2$, Lemma~\ref{pair:price} supplies a separate
+estimate for the quartet terms.
 
 \subsection{How the polynomial bounds are certified}\label{stars:bounds}
 
-The dispersion certificate, the two marked inequalities and the harmonic
+The dispersion certificate, the marked inequality and the harmonic
 upper bound each use their own pair matrices. In this subsection we
 describe the conventions for their finite checks.
 
 \paragraph{Positive matrices.}
-The dispersion certificate and the two marked inequalities use 1013
-positive matrices in total. For each integer numerator $H$, a
-224-bit ball Cholesky calculation on $2^{-192}H$ proposes a scaled
-inverse factor $B$. The proof itself uses the integer checks that $B$ is
-lower triangular with nonzero diagonal and that
+For each pair matrix or slack matrix we clear a positive denominator
+and write $G$ for the resulting symmetric integer matrix. The certificate
+supplies a positive integer $c$ and an integer matrix $Z$. Lean checks
+the following inequalities for $R=cG-ZZ^\top$,
 \[
- (BHB^t)_{ii}>\sum_{j\ne i}|(BHB^t)_{ij}|
+ R_{ii}\ge\sum_{j\ne i}|R_{ij}|
  \quad\text{for every }i.
 \]
-The inequality $2|uv|\le u^2+v^2$ proves positivity of the transformed
-matrix, and invertibility of $B$ then proves positivity of $H$. This test
-is independent of the precision of the proposal.
+The inequality $2|uv|\le u^2+v^2$ shows that $R$ is positive
+semidefinite. Hence so is $cG=R+ZZ^\top$, and therefore $G$.
+The four pair kernels use 240 matrices in all. We also apply the
+matrix test to the quartet slacks and the additional forms in the
+matching argument. In each case the proof checks the matrix entries
+against the supplied witnesses.
 
 \paragraph{Slacks.}
 Write $T_j$ for the Chebyshev polynomials of the first kind. On an
@@ -313,64 +250,54 @@ On a triple with caps $(c,b,b)$ we use the multipliers
  1,\quad g_c(t),\quad g_b(x)+g_b(y),\quad
  g_b(x)g_b(y),\quad \mathcal D(t,x,y).
 \]
-We use the first list for fully symmetric terms and the second when
-one edge is distinguished, even if the caps coincide. The bases are
-rational linear combinations of tensor Chebyshev polynomials in the
-mapped variables. We expand and average over the six permutations, or
-over the interchange of $x,y$ in the second list. The multiplier
-signs follow from the caps and the physical Gram condition.
+We use the first list for symmetric terms and the second when one
+edge is distinguished, even if the caps coincide. Each multiplier
+acts on a sum of positive semidefinite quadratic forms in
+polynomials. Their signs follow from the caps and the physical Gram
+condition. The proof checks the expanded polynomials, with the
+required permutations of the cosines.
 
 On a quartet with edge order $(12,13,14,23,24,34)$ the twelve
 multipliers are one, the full Gram determinant, the six elementary
 symmetric functions of the edge values $g_c$, and the four elementary
 symmetric functions of the principal minors of order three.
-All are nonnegative, including on singular Gram matrices. We expand
-the 58 positive forms, where each Gram matrix acts on every supplied
-basis vector for its block. We then sum those quadratic forms, multiply
-by the corresponding weights and average over all 24 vertex
-permutations. For a multiplier of degree $r$, the rational basis
-polynomials have total degree at most $\lfloor(16-r)/2\rfloor$.
-No orthogonality or symmetry of a rounded basis is necessary. The matrix
-denominators divide $2^{192}$ and the basis denominators divide $2^{56}$
-before the affine substitutions. For these quartet slacks the tensor
-polynomials use the coordinates $(1+t)/b-1$, with $b=7/8$ for
-dispersion and $b=1-(10000/20161)^2$ otherwise.
+All are nonnegative, including on singular Gram matrices. Each of the
+three certificates has 23 sums of quadratic forms, each attached to one
+of these multipliers. The entries of the vectors in a form are
+polynomials in six affine coordinates. We sum over the 24 permutations
+of the vertices and divide the weighted sum by $24\cdot 2^{304}$. The
+factor $2^{304}$ restores the scale of the integer data. This defines
+a nonnegative slack $S_4$. Its sign needs no assumption of linear
+independence or orthogonality of the polynomials in the forms.
 
 \paragraph{Face transfer.}
-Each certificate uses its own signed polynomial $D_3$ with
-147 coefficients, one for each $0\le i\le j\le k$ with $i+j+k\le14$.
-The corresponding basis polynomial is the mean of
-$T_i(\xi_c(t))T_j(\xi_c(x))T_k(\xi_c(y))$ over the six edge orders.
-Exactly the same polynomial is used in the triple row and on each
+Each certificate uses its own signed polynomial $F(t,x,y)$ of total
+degree at most 14 in the three cosines of a triangle, with rational
+coefficients. The face term $D_3$ is the mean of $F$ over the six orders
+of the three edges, so it does not depend on how the triangle is
+labeled. Exactly the same function is used in the triple residual and on each
 of the four faces in
 \begin{equation}\label{stars:quartet}
  R_4(I)=K_4(I)-\sum_{\substack{T\subset I\\|T|=3}}D_3(T)+S_4(I).
 \end{equation}
-Here $S_4$ is the quartet slack just described. We expand the residual
-exactly through total degree 16. The 74613 possible coefficients form
-3679 orbits under vertex permutations, and we count every coefficient
-with its full multiplicity.
+The total degree is at most 16. There are
+$\binom{22}{6}=74613$ possible monomials in six variables at this
+degree or below. Lean computes the coefficients over a common
+denominator and compares them with a second array for the residual.
 
 \paragraph{Uniform bounds.}
-To enclose an absolute residual on a product of closed intervals,
-we map each interval to $[-1,1]$ and convert powers with
+To bound the quartet residual we map each interval $[-1,c]$ to
+$[-1,1]$ and convert powers with
 \[
  z^m=2^{-m}\sum_{j=0}^m\binom mj T_{|m-2j|}(z).
 \]
-The sum of absolute coefficients then bounds its magnitude everywhere.
-In particular, the norm $e_4$ of~\eqref{stars:quartet} uses the actual
-cube $[-1,c]^6$, regardless of the scale used for the slack basis.
-Adding $e_4-R_4$ to the slack gives the exact identity
-\[
- \left(K_4-\sum D_3-e_4\right)+
- \left(S_4+e_4-R_4\right)=0.
-\]
-Indeed, $e_4-R_4$ is a sum of terms
-$|a|(1-\operatorname{sgn}(a)\prod_i T_{j_i})$ in mapped coordinates, so
-it is nonnegative on the cube. We charge the full amount $e_4$ for each
-quartet.
+Every product of these Chebyshev polynomials has absolute value at
+most one on the cube. We bound the sum of the absolute values of the
+resulting coefficients by $e_4$. Thus $R_4\le e_4$ on the entire
+cube, and on a physical quartet $S_4\ge0$ gives
+$K_4\le\sum D_3+e_4$.
 
-For smaller boxes we use Bernstein coefficients. On $[0,1]$ put
+For the triple and radial checks we use Bernstein coefficients. On $[0,1]$ put
 \[
  B_{r,i}(x)=\binom ri x^i(1-x)^{r-i},\qquad
  B_r(x)=(B_{r,i}(x))_{i=0}^r .
@@ -382,9 +309,7 @@ enclose the polynomial on the entire closed box. We subdivide at the
 midpoint by repeated averages of adjacent entries and take the
 left and right boundaries of the resulting triangle for the two
 children. This also follows by expanding the basis on each half.
-For three cosines we use degree 16 in every coordinate. Each complete
-split gives eight children, with a common denominator increased by
-a factor $2^{48}$.
+For three cosines we use degree 16 in every coordinate.
 
 The following strict exclusions suffice for the triple checks.
 For cosines in $[l_i,h_i]$ put
@@ -401,8 +326,9 @@ In each case the remaining test is
  uv-h_i>0,\qquad (uv-h_i)^2>(1-u^2)(1-v^2).
 \]
 This is the cosine addition formula, with the sign checked before
-squaring. We bound the residual on every surviving box, splitting
-further if needed. All operations on coefficients and endpoints
+squaring. To prove an upper bound $R\le e$ on a triple, we check that
+$e-R$ has nonnegative Bernstein coefficients on every surviving
+box, splitting further if needed. All operations on coefficients and endpoints
 here are rational.
 
 \subsection{Dispersion at mass 24}\label{stars:dispersion}
@@ -412,7 +338,7 @@ Section~\ref{local:mass} uses. For a separated star let $2\le d_i<L$,
 $h_i=(d_i-2)/g$, $w_i=(1-h_i)^3$ and $p_i=1-w_i$. Suppose that
 $\sum w_i=24$, and write $w_I=\prod_{i\in I}w_i$. We show that
 \[
-                     Z=\sum_i w_i p_i<.254675 .
+                     Z=\sum_i w_i p_i<.255 .
 \]
 All angular caps in this calculation are $c=3/4$. The proof uses three
 positive sums, with the following conventions.
@@ -449,35 +375,37 @@ The dispersion constant is $L_*$, and the count coefficient is
 $\gamma\ge0$. Besides~\eqref{stars:quartet}, the residuals are
 \begin{align*}
  R_1(i)&=w_i\big[(24-w_i)A_i-w_iG(i,i)/2-p_i+L_*/24\big]\\
-       &\hspace{12mm}-\gamma(78w_i/24-1)-S_1(i),\\
+       &\hspace{12mm}-\gamma(78w_i/24-1),\\
  R_2(ij)&=(24-w_i-w_j)\bar M_{ij}/22-w_iw_j K_2(ij)\\
        &\hspace{12mm}-G(i,j)-J_{ij}-A_i-A_j-S_2(ij),\\
  R_3(T)&=22\bigg[\sum_{i\in T}\big(w_i C_i(T)+H_i(j,l)\big)
                +\bigg(24-\sum_{i\in T}w_i\bigg)D_3(T)\bigg]\\
        &\hspace{12mm}+\sum_{\{i,j\}\subset T}\bar M_{ij}+S_3(T).
 \end{align*}
-In a pivot term, $j,l$ are the other members of $T$. The singleton
-slack is of order nine in $2h_i-1$, and its residual has degree at
-most 18.
+In a pivot term, $j,l$ are the other members of $T$. In the
+variable $b_i=1-h_i$ the singleton residual has degree at most 18.
+After clearing denominators, $R_1+e_1$ passes the interval sign test
+of Section~\ref{stars:sites} on 16 subintervals of $[0,1]$.
 
-For pairs we check both $[-1,1/2]$ and $[1/2,3/4]$. We take consecutive
-multiples $L_-<L<L_+$ of $10^{-24}$ and verify by squaring that they
-enclose $\sqrt8$. Put $\rho_i=2+(L_+-2)h_i$. The gap polynomial
+For pairs we check both $[-1,1/2]$ and $[1/2,3/4]$. Put
+\[
+ L_+=2828427124746190097603378/10^{24},\qquad
+ L_-=L_+-10^{-24}.
+\]
+Squaring gives $L_-<L<L_+$. Set $\rho_i=2+(L_+-2)h_i$.
+The gap polynomial
 \[
  \frac{\rho_i^2+\rho_j^2-4+16(L_+-L_-)-2t_{ij}\rho_i\rho_j}{8}
 \]
 is nonnegative. Indeed, the two squares only increase, the product
-increases by at most $6(L_+-L_-)$ and separation gives the original sign.
-For $S_2$ we multiply this gap by a degree-seven tensor Bernstein
-polynomial in the two radii with 36 distinct symmetric coefficients,
-each an interval slack of order seven in the cosine. We add a degree-nine
-tensor Bernstein polynomial with 55 distinct symmetric coefficients,
-each an interval slack of order eight in the cosine. We expand before extracting the degree-nine
-radial coefficients. This degree suffices separately in each radius,
-including the gap term. For each coefficient, a lower bound by the
-negative Chebyshev norm or by univariate Bernstein subdivision gives
-$R_2\ge-e_2$. A pure angular slack at a radial coefficient may also
-be set to zero when we certify the lower bound.
+increases by at most $6(L_+-L_-)$ and separation gives the original
+sign. For $S_2$ we multiply this gap by a tensor Bernstein polynomial
+of degree seven in each of $h_i,h_j$. Its coefficients form a
+symmetric array of interval slacks in the cosine. We expand
+$R_2+e_2$ in the tensor Bernstein basis of degree 16 in each of
+$t_{ij},b_i,b_j$ on each angular interval times $[0,1]^2$.
+Subdivision in the angular variable alone, to depth at most six,
+gives nonnegative coefficients on each resulting box.
 
 On a triple the terms before the slack are separately affine in the
 three $p_i$. Thus they equal the expectation of their values at the
@@ -491,8 +419,7 @@ opposite bit $a$ and $k=a_i+a_j$, we add the term
  \qquad(c_0,c_1,c_2)=(1/2,L_+/4,3/4),
 \]
 where $l$ is the opposite site. Here $W_a$ is a sum of positive
-forms on degree-seven tensor polynomials symmetric or antisymmetric
-in the last two variables, and it is independent of the endpoint bits.
+semidefinite forms in polynomials, independent of the endpoint bits.
 The triple slack $S_3$ is the expectation of the resulting expression.
 
 It remains to show that the added term has nonnegative expectation. Fix
@@ -508,18 +435,19 @@ increasing bilinear interpolant that dominates $s(d_i,d_j)$ by
 separate convexity. Thus the added term has nonnegative expectation
 for each fixed opposite bit, although its individual values may have
 either sign. The four bit counts represent the eight labeled patterns
-by permutation. We bound the residuals for these representatives
-by triple subdivision before taking expectations.
+by permutation. For each representative we check $R_3\le e_3$ by
+triple subdivision before taking expectations.
 
-To combine the rows, we sum $w_I R_4$, $w_I R_3/22$, $-w_I R_2$ and
+We sum $w_I R_4$, $w_I R_3/22$, $-w_I R_2$ and
 $-R_1$ at their respective orders. The completion weight outside a set is
 $24-\sum_{i\in I}w_i$. Hence the face, edge and singleton transfers
 cancel in turn. The sum equals $Z-L_*+\gamma(78-N)$ plus the three
 positive sums and the slacks with nonnegative weights, where $N$
 is the number of sites. Since $N\le78$ by Section~\ref{local:budget},
 the count term is nonnegative and there are at most 78 singleton
-residuals. For $e_1,e_3,e_4$ we use absolute residual
-bounds. The following table gives upper bounds, rounded outward.
+residuals. We have used $R_1\ge-e_1$, $R_2\ge-e_2$,
+$R_3\le e_3$ and $R_4\le e_4$. The following table gives upper bounds,
+rounded outward.
 \[
 \begin{array}{@{}cccccc@{}}
  &L_*&10^{15}e_1&10^{10}e_2&10^6e_3&10^7e_4\\ \midrule
@@ -530,13 +458,13 @@ Expanding $(\sum w_i)^k$ gives
 $\sum_{|I|=k}w_I\le24^k/k!$. Consequently, we obtain
 \[
  Z\le L_*+78e_1+288e_2+\frac{2304}{22}e_3+13824e_4
- <.254675 .
+ <.254675<.255 .
 \]
 
-\subsection{Two angular inequalities with marked directions}\label{stars:marked}
+\subsection{An angular inequality with marked directions}\label{stars:marked}
 
-In this subsection we prove the two inequalities that
-Section~\ref{local:marked} uses. Take a set $P$ of 24 unit directions and
+We now prove the lower bound for the angular excess used in
+Section~\ref{local:marked}. Take a set $P$ of 24 unit directions and
 a set $Q$ of at most 54 additional unit directions. Give each $e\in Q$ a
 mark $a_e\in[0,1]$, and suppose that $n=\sum_e a_e^2\le1$. Put
 $b(a)=(1-a)b_0+ab_1$. We require the three types of off-diagonal cosines
@@ -546,17 +474,13 @@ to satisfy
  \qquad(i,j\in P,\ e,f\in Q).
 \]
 With $\Delta(t)=(t-1/2)_+$ and
-$E=\sum_{\{i,j\}\subset P}\Delta(t_{ij})$, the two assertions are
+$E=\sum_{\{i,j\}\subset P}\Delta(t_{ij})$, we claim that
 \begin{equation}\label{stars:markedineq}
  E>L_0+(1-n)v_0 .
 \end{equation}
-The constants are as follows.
+We use the constants
 \[
- \begin{array}{@{}cccccc@{}}
- &c&b_0&b_1&L_0&v_0\\ \midrule
- \mathrm I&.50641&.70717&.62036&.06668&-.072149\\
- \mathrm {II}&.514846&.70741&.59407&.13559&-.155143
- \end{array}
+ (c,b_0,b_1,L_0,v_0)=(.514846,.70741,.59407,.13559,-.155143).
 \]
 
 We use the pair kernel on $P$. In addition, we take the following positive
@@ -606,7 +530,7 @@ $a_ea_f$. There are exactly 24 choices for $i$.
 In these rules each off-diagonal counts the two orders of the
 corresponding half sum.
 
-Row II also uses singleton features in the pair kernel. In each
+We also include singleton features in the pair kernel. In each
 block $(\ell,0)$ for $1\le\ell\le14$ we append to the pair feature sums
 the vector
 \[
@@ -614,8 +538,8 @@ the vector
  \gamma_\ell=2^{-192}\left\lfloor
  \sqrt{2^{384}(\ell+1)/8^\ell}\right\rfloor .
 \]
-The 14 enlarged matrices are positive and have the previous matrices
-as pair principal blocks. We write $p(t,x,y)$ for the pair and singleton
+The 14 enlarged matrices are positive semidefinite and contain the
+pair matrices as principal blocks. We write $p(t,x,y)$ for the pair and singleton
 cross term, including both orders and the factor $\gamma_\ell$,
 summed over the blocks with the mark extracted. The cross products
 are $2(x+y),2(x-y),0,0$ and the singleton squared lengths are $4,0$.
@@ -639,29 +563,31 @@ $\sum_e a_e\le\sqrt{54}<M$ and
 $2\sum_{e<f}a_ea_f=(\sum_e a_e)^2-n\le53n\le M^2-1$. We take two free
 edge polynomials $R,V$ of degree at most 16, an objective $\lambda$ and
 scalars $\eta,\zeta\ge0$. Both $R$ and $V$ use $T_0,\ldots,T_{16}$
-at $\xi_c(t)$, whereas the pair slacks use their own interval coordinates.
-Besides~\eqref{stars:quartet}, the rows are
+at $\xi_c(t)$.
+Besides~\eqref{stars:quartet}, the residuals are
 \begin{align*}
  R_2&=R(t)+\Delta(t)-V(t)-M\eta
-       -(M^2-1)\zeta/23-\lambda/276-S_2,\\
+       -(M^2-1)\zeta/23-\lambda/276,\\
  R_3&=22K_3+\sum_{\rm edges}(K_2+R)+462D_3+F_*+S_3,\\
  R_A&=A(a)-\eta-aV(t)+(1-a)S_{A0}+a S_{A1}+S_X(a),\\
  R_B&=B_*-\zeta+S_B .
 \end{align*}
-The pair slack is of order eight on each closed piece cut at $1/2$.
+We check $R_2\ge0$ directly by the interval sign test of
+Section~\ref{stars:sites}. We use 28 subintervals on $[-1,1/2]$
+and a single test on $[1/2,c]$.
 For the mixed triple slacks $S_{Ai}$ and $S_B$ the caps are
 $(c,b_0,b_0)$ and $(3/4,b_0,b_0)$, respectively. The moving term is
 \[
  S_X(a)=g_{b(a)}(x)W(t,x,y)+g_{b(a)}(y)W(t,y,x)
 \]
-with a single positive form $W$ in all 120 tensor Chebyshev
-monomials of total degree at most seven. We bound $R_A$ at both
-$a=0,1$ on the same larger domain, with caps $(c,b_0,b_0)$ and the
-physical Gram condition. Affine interpolation then bounds its
-absolute value at the actual mark. We use the sign $S_X(a)\ge0$
-only at this mark, where both $x,y\le b(a)$.
+with a common positive semidefinite form $W$ in polynomials.
+We check $R_A\le e_A$ at $a=0,1$ on the same larger domain, with
+caps $(c,b_0,b_0)$ and the physical Gram condition. Affine interpolation
+then gives $R_A\le e_A$ at the actual mark. We use the sign $S_X(a)\ge0$
+only at this mark, where both $x,y\le b(a)$. The checks for these two
+endpoints, $R_B\le e_B$ and $R_3\le e_3$ all use triple subdivision.
 
-We now sum the rows. Let $T$ be the sum of $R_3/22$, $R_4$, $a_eR_A$ and
+Let $T$ be the sum of $R_3/22$, $R_4$, $a_eR_A$ and
 $a_ea_fR_B$ over their respective sets. The face terms cancel, since each
 triple in $P$ has 21 completions and $462/22=21$. Each pair in $P$ lies in
 22 triples in $P$, so $R$ occurs once per pair. The coefficient of
@@ -671,65 +597,51 @@ $V$ on that pair is $-\sum_e a_e^2=-n$. The scalar subtractions total
  \le C,\qquad C=276M\eta+12(M^2-1)\zeta .
 \]
 The pure triples and quartets have total weights $\binom{24}3/22=92$
-and $\binom{24}4=10626$. For absolute residual bounds $e_i$ put
+and $\binom{24}4=10626$. Thus the upper bounds on the residuals give
 \[
- \mathcal E=276e_2+92e_3+10626e_4+276M e_A+12(M^2-1)e_B .
+ T\le\mathcal E,\qquad
+ \mathcal E=92e_3+10626e_4+276M e_A+12(M^2-1)e_B .
 \]
-We sum $R$ and $V$ over the 276 unordered pairs in $P$. In the first
-line below, the residual bounds give the upper bound on $T$, while
-nonnegativity of the combined kernel sum and slacks gives the lower bound.
-The second line follows from $R_2\ge-e_2$ and $S_2\ge0$ on each pair.
+Write $\sum R$ and $\sum V$ for the sums over the 276 unordered
+pairs in $P$. Nonnegativity of the combined kernel sum and the
+slacks gives the first inequality below. Summing $R_2\ge0$ gives
+the second.
 \[
- \begin{aligned}
-  \mathcal E-276e_2 &\ge T\ge\sum R-n\sum V-C,\\
-  \sum R &\ge -E+\sum V+C+\lambda-276e_2 .
- \end{aligned}
+ T\ge\sum R-n\sum V-C,\qquad
+ \sum R\ge -E+\sum V+C+\lambda .
 \]
-Substitution cancels $C$ and counts the pair error just once in
-$\mathcal E$. Thus
+Substitution cancels $C$, so
 \[
  E\ge\lambda+(1-n)\sum V-\mathcal E .
 \]
 It remains to bound the signed price $\sum V$ from below. We subtract
-$\sum_{j=1}^{24}\rho_j(P_j(t)+1/23)$ from $V(t)$, with the supplied
-$\rho_j\ge0$. The removed sum over edges is nonnegative by the
-addition formula. We bound the remainder below by its Bernstein
-coefficients of degree 24 on 256 equal closed subintervals of
-$[-1,c]$ and multiply the minimum by 276.
+$\theta(t)=\sum_j\theta_j(P_j(t)+1/23)$ from $V(t)$, with supplied
+rational $\theta_j\ge0$. These are nonzero precisely for
+$j=1,2,3,4,5,11,15,21$. The sum of $\theta$ over the 276
+edges is nonnegative by the addition formula. The polynomial
+$V-\theta-v_0/276$ has degree 21. After
+clearing denominators, it passes the interval sign test of
+Section~\ref{stars:sites} on 26 closed subintervals covering
+$[-1,c]$. Summing over
+the edges gives $\sum V\ge v_0$.
 
-The following table gives the resulting bounds, with the indicated factors
-on the errors. The objective and price entries are rounded down and the
-errors are rounded up.
+The following bounds round the objective down and the quartet error up.
 \[
-\begin{array}{lrr}
- \toprule
- &\mathrm I&\mathrm {II}\\ \midrule
- \lambda& .06718251220&.13594902464\\
- 10^{12}e_2&.8474&2.511\\
- 10^6e_3&1.54684&1.79765\\
- 10^{11}e_4&2090.27&3.82118\\
- 10^8e_A&5.81283&8.71134\\
- 10^8e_B&3.17194&2.44578\\
- \sum V&-.072148562&-.155142676\\ \bottomrule
+\begin{array}{@{}ccccc@{}}
+ \lambda&10^6 e_3&10^{11}e_4&10^8 e_A&10^8 e_B\\ \midrule
+ .13594902464&1.79764665&3.82118&8.71133285&2.44577281
 \end{array}
 \]
-The last row can also be checked directly. Let $p$ be its printed entry
-and $V_{\rm rem}$ the remainder after subtracting the harmonic terms
-from $V$. The polynomial $276V_{\rm rem}-p$ is positive at $-1,c$. Its
-degree is 16 in case I and 21 in case II. Its Sturm sequence has eight
-sign changes at both endpoints in case I and eleven at both in case II,
-which gives strict positivity throughout $[-1,c]$.
-
 Even with these rounded bounds, $\lambda-\mathcal E$ exceeds
-$.06668002$ and $.13559099$, respectively. Since $1-n\ge0$,
+$.13559099$. Since $1-n\ge0$,
 this proves~\eqref{stars:markedineq}.
 
 \subsection{A harmonic upper bound}\label{stars:harmonic}
 
-In this subsection we prove the upper bound (U) of
-Section~\ref{local:one}. Let $P$ consist of 24 unit directions $u_i$ with
-$t_{ij}\le c=.503$ off the diagonal. We use the same $E$ as above. For
-both harmonic inequalities the vector of coefficients is
+The upper bound of Section~\ref{local:return} concerns a set $P$ of
+24 unit directions $u_i$ with $t_{ij}\le c=.503$ off the diagonal.
+We use the same $E$
+as above. The upper bound and both lower bounds use the coefficients
 \[
  2^{59}(\mu_1,\ldots,\mu_5)=
  \begin{pmatrix}
@@ -752,26 +664,22 @@ We use the pure triple construction for $F_*$ above, with leg vectors
 $V_k(t;c)$ for $0\le k\le8$ and only the two scalar global terms
 at degrees 15 and 16. This certificate has its own matrices, signed
 polynomial $R$ and face transfer $D_3$. The coefficients of $R$ again
-refer to $T_0,\ldots,T_{16}$ at $\xi_c(t)$. The pair and triple rows are
+refer to $T_0,\ldots,T_{16}$ at $\xi_c(t)$. The pair and triple residuals are
 \begin{align*}
- R_2&=R(t)+\Delta(t)-M_\mu(t)-\lambda/276-S_2,\\
+ R_2&=R(t)+\Delta(t)-M_\mu(t)-\lambda/276,\\
  R_3&=22K_3+\sum_{\rm edges}(K_2+R)+462D_3+F_*+S_3,\\
  \lambda&=-732165177347338023/1801439850948198400000 .
 \end{align*}
-The quartet row is~\eqref{stars:quartet}. The 60 pair and 58
-quartet matrices pass 224-bit ball Cholesky on integer numerators.
-For the 30 remaining matrices, after clearing positive denominators,
-all coefficients of $\det(tI+H)$ are positive. This proves that they are
-positive, because any nonpositive eigenvalue of the real symmetric $H$
-would give a nonnegative root.
+The quartet residual is~\eqref{stars:quartet}. All matrices of this
+certificate pass the test of Section~\ref{stars:bounds}.
 
-For the pair row we take the larger Chebyshev coefficient norm on the
-two pieces meeting at $1/2$. At orders three and four the norms
-use the entire cubes $[-1,c]^3$ and $[-1,c]^6$. The slack signs
-need only hold on physical Gram matrices. The bounds are
+The interval sign test gives $R_2\ge0$ on 22 subintervals
+of $[-1,1/2]$ and on $[1/2,c]$. We retain a small allowance $e_2$
+by using the weaker inequality $R_2\ge-e_2$. Triple subdivision gives
+$R_3\le e_3$, and the Chebyshev bound gives $R_4\le e_4$ with
 \[
- e_2<2.072\cdot10^{-12},\qquad e_3<8.370\cdot10^{-13},
- \qquad e_4<4.369\cdot10^{-11}.
+ e_2=2.072\cdot10^{-12},\qquad e_3=8.370\cdot10^{-13},
+ \qquad e_4=4.369\cdot10^{-11}.
 \]
 Adding the quartet sum to the triple sum divided by 22 cancels
 the face terms and gives $\sum R\le92e_3+10626e_4$. The lower
@@ -780,83 +688,154 @@ sign for $R_2$ then yields
  \mathcal M-E\le-\lambda+276e_2+92e_3+10626e_4<.000407 .
 \]
 
+\subsection{A test function for one direction}\label{stars:single}
+
+The first lower bound in Section~\ref{local:return} uses just one
+omitted direction $e$. Suppose that $u_i\cdot e\le u$ for all 24
+inner directions. For any polynomial
+\[
+ \varphi(t)=\sum_{j=1}^5\varphi_jP_j(t)\le -1\quad(-1\le t\le u),
+ \qquad W=\sum_{j=1}^5\frac{\varphi_j^2}{\mu_j},
+\]
+we have $W\mathcal M\ge576$. Indeed, in degree $j$ we give each inner
+direction weight one and $e$ weight $\lambda\varphi_j/\mu_j$.
+Multiplying the squared norm by $\mu_j$ and summing gives, for
+$\lambda\ge0$,
+\[
+ 0\le\mathcal M+2\lambda\sum_i\varphi(u_i\cdot e)+\lambda^2 W
+ \le\mathcal M-48\lambda+\lambda^2 W .
+\]
+This forces $W>0$, and taking $\lambda=24/W$ proves the claim.
+
+Put $a_1=.70711>L/4$. If $u\le a_1-h$ with
+$7/500\le h\le113/2000$, we obtain $\mathcal M\ge4.5h^2$.
+To see this, expand
+\[
+ p_h(t)=(t-a_1+h)\big(t^2+(a_1+6h/5)t+59h/100\big)^2
+       =\sum_{j=0}^5 c_j(h)P_j(t).
+\]
+The coefficients have degree at most three in $h$. On the indicated
+interval we have
+\[
+ c_0(h)\ge10^{-6},\qquad
+ 576c_0(h)^2-\frac92 h^2\sum_{j=1}^5\frac{c_j(h)^2}{\mu_j}\ge0 .
+\]
+After clearing denominators, each inequality passes a single interval
+sign test of Section~\ref{stars:sites}. We take $n=4$ and $9$ respectively,
+one more than the degree in each case. Thus
+$\varphi=p_h/c_0(h)-1$ has zero constant coefficient in the $P_j$
+basis and is at most $-1$ on $[-1,u]$. Since $4.5h^2 W\le576$,
+the claimed lower bound follows.
+
 \subsection{Depths of exterior directions}\label{stars:exterior}
 
-In this subsection we prove the lower bound (L) of
-Section~\ref{local:one}. We take
-24 inner unit directions $u_i$ and at most 190 exterior unit directions
-$e$ with mutual cosines at most $3/4$. Put $a_0=L/4=1/\sqrt2$ and
-$d_*=17/625$. We give the exterior directions depths $0\le h_e\le d_*$
-and require
+Our second lower bound in Section~\ref{local:return} uses all the
+omitted directions together. Put $a_0=L/4$ and $\Delta=11/200$.
+Take 24 inner directions $u_i$ and at most 54 further directions $e$,
+all of unit length. Assign depths $0\le h_e\le\Delta$ satisfying
 \[
- u_i\cdot e\le a_0-h_e \quad\text{when }h_e>0 .
+ u_i\cdot e\le a_0-h_e\quad(h_e>0),\qquad
+ e\cdot f\le s(L-4h_e,L-4h_f)\quad(e\ne f).
 \]
-No condition on the total mass enters this argument. Set
-\[
- Q_0(t)=(t-a_0)t^2(t+a_0)^2,\qquad
- F_0(t)=t^2(t+a_0)^2-1/4 .
-\]
-Expanding in $P_1,\ldots,P_5$ gives the coefficient vectors
-\[
- q=(1,3a_0,4,5a_0,3)/16,\qquad
- f=(16a_0,15,16a_0,5,0)/16 .
-\]
-For $h_e>0$, the mixed cosine $t$ satisfies
-$Q_0(t)+h_e F_0(t)\le-h_e/4$. To see this, we factor out $t-a_0+h_e$ from
-the term containing $t^2(t+a_0)^2$.
+We will show that $\mathcal M\ge3.7\sum_eh_e^2$. No mass condition
+enters this estimate.
 
-Let $x_e=h_e/d_*$, and take the three vector sums
+Put $x_e=h_e/\Delta$. In degree $j$ we form the three sums
 \[
- T_j'=\sum_iY_j(u_i),\quad
- A_j'=\sum_e h_eY_j(e),\quad
+ T_j'=\sum_i Y_j(u_i),\qquad A_j'=\sum_e h_eY_j(e),\qquad
  B_j'=\sum_e h_ex_eY_j(e).
 \]
-Put $\tau=47589446802879/70368744177664$ and $\eta=10^{-5}$.
-For $1\le j\le5$ we use on these sums the matrix
+For $1\le j\le5$ we use the following matrix on these sums,
+with $\tau=681624560443/2^{40}$,
 \[
  \begin{pmatrix}
- \mu_j&\tau q_j&\tau d_* f_j\\
+ \mu_j&\tau q_j&\tau\Delta f_j\\
  \tau q_j&p_j&r_j\\
- \tau d_* f_j&r_j&s_j
- \end{pmatrix}.
+ \tau\Delta f_j&r_j&s_j
+ \end{pmatrix},\qquad
+ \begin{aligned}
+ q&=(1,3a_0,4,5a_0,3)/16,\\
+ f&=(16a_0,15,16a_0,5,0)/16 .
+ \end{aligned}
 \]
-For $6\le j\le14$ we use just the lower two by two matrix on the last
-two sums. Here $(p_j,r_j,s_j)$ are the rational triples of the
-exterior certificate. To prove that the first five matrices are positive,
-we use $\mu_j>0$ and consider $\mu_j$ times the Schur complement. Its diagonal entries
-$\mu_jp_j-\tau^2 q_j^2$ and $\mu_js_j-\tau^2d_*^2 f_j^2$ are positive,
-and their product exceeds the square of
-$\mu_jr_j-\tau^2 d_* q_j f_j$. This last comparison uses both
-rational endpoints enclosing $a_0$, since $q_j f_j/a_0$ is rational
-and the square is convex. The higher blocks pass the two diagonal
-and determinant tests directly.
-
-The sum of these quadratic forms is nonnegative. Its pure inner
-term is $\mathcal M$. The mixed term equals the left side of
+In degrees six and seven we use only the lower two by two block on
+$A_j',B_j'$. The remaining coefficients are
 \[
- 2\tau\sum_e h_e\sum_{i=1}^{24}
- \big[Q_0(u_i\cdot e)+h_e F_0(u_i\cdot e)\big]
- \le -12\tau\sum_e h_e^2 .
+ \begin{array}{@{}rrrr@{}}
+ j&2^{40}p_j&2^{40}r_j&2^{40}s_j\\ \midrule
+ 1&228632831863&-10226693072&122272249241\\
+ 2&243018183514&32224729166&80161464238\\
+ 3&816456065381&127010754600&19758247650\\
+ 4&714291822592&17783827756&11734586180\\
+ 5&1049877356995&-21386862&35695899\\
+ 6&529107735402&-142416140196&38333144440\\
+ 7&508308295186&-199751133094&78496695800
+ \end{array}
 \]
-A zero depth contributes zero without any mixed cosine test.
+All seven matrices are positive definite. For the first five,
+$\mu_j>0$ and the two diagonal entries of $\mu_j$ times the Schur
+complement are
+$\mu_jp_j-\tau^2q_j^2$ and $\mu_js_j-\tau^2\Delta^2 f_j^2$.
+Both are positive rationals since $a_0^2=1/2$. Their product exceeds
+$(\mu_jr_j-\tau^2\Delta q_j f_j)^2$. As $q_j f_j/a_0$ is rational,
+this last comparison follows by convexity in $a_0$ from substitution
+of the two endpoints of $2.828427124746190<4a_0<2.828427124746191$.
+The remaining two blocks have positive diagonals and determinants
+by direct substitution.
+
+The pure inner term of the sum of the seven forms is $\mathcal M$.
+The choice of $q,f$ gives a negative contribution for each positive
+depth. Indeed,
+\[
+ \begin{aligned}
+ Q_0(t)&=\sum_{j=1}^5q_jP_j(t)=(t-a_0)t^2(t+a_0)^2,\\
+ F_0(t)&=\sum_{j=1}^5 f_jP_j(t)=t^2(t+a_0)^2-1/4 .
+ \end{aligned}
+\]
+If $h_e>0$, then $t=u_i\cdot e\le a_0-h_e$ and
+\[
+ Q_0(t)+h_e F_0(t)=(t-a_0+h_e)t^2(t+a_0)^2-h_e/4\le-h_e/4 .
+\]
+When $h_e=0$ the weight vanishes. Thus the mixed terms in both
+orders sum to at most $2\tau\sum_e 24 h_e(-h_e/4)=-12\tau\sum_eh_e^2$.
+
 The exterior term is $\sum_{e,f}h_eh_f K(e\cdot f,x_e,x_f)$, where
 \[
- K(t,x,y)=\sum_{j=1}^{14}(p_j+(x+y)r_j+xy s_j)P_j(t).
+ K(t,x,y)=\sum_{j=1}^7\big(p_j+(x+y)r_j+xy s_j\big)P_j(t).
 \]
-For $(x,y)=(0,0),(0,1),(1,1)$ the polynomials
-$K(t,x,y)-4\eta/27$ have strictly negative Bernstein coefficients
-on the terminal intervals of rational bisection of $[-1,3/4]$.
-Symmetry and bilinear interpolation extend the bound to the whole
-unit square. The diagonal $K(1,x,x)$ is convex since $s_j\ge0$.
-Off the diagonal we use $2h_eh_f\le h_e^2+h_f^2$. Since
-$189\cdot4/27=28$, the exterior sum is at most
-$C\sum_e h_e^2$ with
+For $e\ne f$ we prove $K(e\cdot f,x_e,x_f)\le10^{-5}$ by splitting
+the square of depth ratios. The comparison radii $L-4h_e$ lie in
+$[2,L]$, so $e\cdot f\le s(L,L)=3/4$. If both ratios are at least
+$1/2$, then both radii are at most $L-.11$, giving the stronger bound
+$s(L-.11,L-.11)\le.73$.
+
+For fixed $t$, the function $K$ is affine in each ratio separately.
+By symmetry it suffices to check the corners of $[0,1/2]\times[0,1]$
+for $-1\le t\le.75$ and those of $[1/2,1]^2$ for $-1\le t\le.73$.
+The corner $(1/2,1)$ of the second square is already covered by
+the first rectangle. After clearing denominators, $10^{-5}-K(t,x,y)$
+passes the interval sign test on the following subdivisions, with
+all endpoints multiplied by 1000.
 \[
- C=\max\{K(1,0,0),K(1,1,1)\}+28\eta .
+ \begin{array}{@{}cl@{}}
+ (x,y)&\text{Endpoints}\\ \midrule
+ (0,0)&-1000,-403,-217,230,279,480,750\\
+ (0,1/2)&-1000,-366,39,731,750\\
+ (0,1)&-1000,-598,-477,59,198,750\\
+ (1/2,1)&-1000,-436,217,750\\
+ (1/2,1/2)&-1000,-366,285,730\\
+ (1,1)&-1000,-392,254,730
+ \end{array}
 \]
-We conclude that
+On the diagonal, $K(1,x,x)$ is convex since $\sum_j s_j\ge0$,
+and both endpoint values are at most $3.71956$. Thus the exterior
+term is at most
 \[
- \mathcal M\ge G\sum_e h_e^2,\qquad
- G=12\tau-C=\frac{2919030365743176031593867}{720575940379279360000000}
- >4 .
+ 3.71956\sum_e h_e^2+10^{-5}\Big(\sum_e h_e\Big)^2
+ \le3.7201\sum_e h_e^2
+\]
+by the Cauchy inequality on at most 54 terms. Nonnegativity of the
+sum of the seven forms now gives
+\[
+ \mathcal M\ge(12\tau-3.7201)\sum_eh_e^2\ge3.7\sum_eh_e^2 .
 \]

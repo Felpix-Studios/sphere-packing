@@ -1,0 +1,152 @@
+\section{Angle fractions and the finite volume bound}\label{sec:account}
+In this section we give every full cell and every sector a score, and we
+derive the first inequality in \eqref{eq:union} from the signs of the
+full-cell scores, which Section~\ref{sec:signs} establishes. The sectors are
+disjoint, so their scores can be summed, whereas the sign of a full-cell
+score is a question about at most five sites.
+
+Let $S$ be a label and let $K$ be $K_S$ or $C_S$.
+For a site or an edge midpoint $p$ in the labeled simplex, define the
+direction cone and its angle fraction by
+\[
+ D(K,p)=\{u:\exists\,s>0,\ p+s u\in K\},\qquad
+ A(K,p)=v^{-1}\left|D(K,p)\cap B_1(0)\right|.
+\]
+For each edge $e=\{p,q\}$ set $m_e=(p+q)/2$ and $\ell_e=|p-q|$. The score is
+\begin{equation*}\tag{4}\label{eq:score}
+ \gamma_S(K)=|K|-12\sum_{p\in S} A(K,p)
+             +\frac13\sum_{\substack{e\subseteq S\\\#e=2}}w(\ell_e)A(K,m_e).
+\end{equation*}
+We write $\gamma(K_S)=\gamma_S(K_S)$, and similarly for $C_S$.
+Each edge of a label has $\ell_e\le2r_S<L$ and hence positive
+weight. In sums over all pairs of sites of $X$ we can omit the
+pairs at distance at least $L$, since their weight is zero.
+
+\begin{proposition}[Volume bound from the cell scores]\label{prop:account}
+Let $X$ be a finite packing.
+\begin{enumerate}[label=(\alph*)]
+\item For every label $S$ there is a number $\theta_S\ge0$
+with $\gamma(C_S)=\theta_S\gamma(K_S)$.
+\item If $\gamma(K_S)\ge0$ for every label $S$, then
+\[
+ \left|\bigcup_{p\in X} B_a(p)\right|
+ \ge 12\,\#X-\frac13\sum_{\substack{e\subseteq X\\\#e=2}} w(\ell_e)
+ =8\,\#X+\frac16\sum_{p\in X}(24-B_X(p)).
+\]
+\end{enumerate}
+\end{proposition}
+
+We prove (a) in Section~\ref{account:multiplier} and (b) in
+Section~\ref{account:summation}. We first express the angle fractions
+by small balls.
+
+Let $p\in\operatorname{conv}S$ and $0<\tau\le1$. If
+$x=\sum_s\lambda_ss+tz$ lies in a mixed set, then so does
+$p+\tau(x-p)$, because its site coefficients are $\tau\lambda_s$ plus
+nonnegative numbers, and its endpoint coefficient is $\tau t$ with the
+same $z$. Consequently the sets $\epsilon^{-1}(K-p)\cap B_1(0)$
+increase as $\epsilon$ decreases to zero. Already the sequence
+$\epsilon=1/n$ exhausts $D(K,p)\cap B_1(0)$, so this set is
+measurable. By scaling and continuity from below,
+\[
+ A(K,p)=\lim_{\epsilon\downarrow0}
+   \frac{|K\cap B_\epsilon(p)|}{|B_\epsilon(p)|}.
+\]
+This also holds when $p\notin K$.
+
+Now let $p=m_e$ for an edge $e=\{q,q'\}$. We claim that adding any multiple of the
+edge vector $q'-q$ preserves $D(K,m_e)$. Indeed, suppose that
+$m_e+su\in K$. Then $m_e+s'u\in K$ for $0<s'\le s$, and its
+coefficients at $q$ and $q'$ tend to $1/2$ as $s'\downarrow0$. Adding
+$s'\alpha(q'-q)$ changes only these two coefficients, by $-s'\alpha$
+and $s'\alpha$. Therefore, for small $s'$ the point
+$m_e+s'(u+\alpha(q'-q))$ still lies in $K$. It follows that the direction cone is
+a product of the edge line with a transverse cone in the
+orthogonal three-space. This cone fills the same fraction of each
+positive-radius slice perpendicular to the edge, so $A(K,m_e)$ is
+the usual transverse fraction. This identifies \eqref{eq:score} with
+the angle convention in the full-cell formulas. The finite account
+itself only uses small balls.
+
+\subsection{A common multiplier}\label{account:multiplier}
+To prove (a), we show that passing from the full cell to the sector
+multiplies the volume and all the angle fractions by the same factor. When
+$T_S=\varnothing$ we take $\theta_S=1$, since $C_S=K_S$. Otherwise the set
+with $t=0$ lies in a proper affine subspace and is null. On the positive
+part of $K_S$ each point has a unique endpoint, by
+Proposition~\ref{prop:partition}(b) applied to the packing $S$, for which
+$C_S=K_S$. This endpoint map is measurable, because the inverse image of any
+closed subset of $T_S$ in the positive part is the countable compact-image
+union for the corresponding positive coefficients.
+
+Let $W$ be any measurable set preserved by all isometries fixing every
+site in $S$. We push volume on $K_S\cap W$ to $T_S$ by the endpoint,
+ignoring the null simplex. Each such isometry carries a representation
+to one with the same coefficients, so by uniqueness it commutes with
+the endpoint map. The perpendicular bisector of any two distinct
+endpoints contains $S$, and reflection in it exchanges them while
+preserving volume and $W$. Thus the induced measure gives the same
+mass to all open balls of a fixed radius centered in $T_S$.
+
+To see directly that any two of these measures $\mu,\nu$ are proportional on
+closed sets, denote their open ball masses at radius $\epsilon>0$ by $m,n$.
+Fubini applied to $|z-z'|<\epsilon$ gives $n\mu(T_S)=m\nu(T_S)$. Restricting
+$z$ to a closed subset $F\subseteq T_S$ gives $n\mu(F)\le m\nu(F_\epsilon)$,
+where $F_\epsilon$ is the open $\epsilon$-neighborhood of $F$.
+For nonzero measures both ball masses are positive, since finitely
+many such balls cover $T_S$. Hence
+\[
+ \frac{\mu(F)}{\mu(T_S)}
+ \le \frac{\nu(F_\epsilon)}{\nu(T_S)}.
+\]
+By finiteness, $\nu(F_\epsilon)$ decreases to $\nu(F)$ as
+$\epsilon\downarrow0$. Exchanging the measures gives equality of
+the normalized masses of $F$. The cross-multiplied identity holds
+also when either measure vanishes. We now take $F=Y_S$ and compare
+the measures for $W$ and for the whole space. This gives
+\[
+ |C_S\cap W|=\theta_S|K_S\cap W|,\qquad \theta_S=|C_S|/|K_S|\ge0,
+\]
+where we set $\theta_S=0$ if $|K_S|=0$, since then $C_S\subseteq K_S$
+gives zero on both sides.
+
+Every isometry fixing the sites of $S$ fixes their convex hull
+pointwise. Thus the small balls about the vertices and edge
+midpoints are invariant tests. Passing to the limit gives the same
+multiplier on all fractions, and hence $\gamma(C_S)=\theta_S\gamma(K_S)$.
+This proves (a).
+
+\subsection{Summation}\label{account:summation}
+To prove (b), we sum the scores of the sectors and compare the total with
+the volume of the union. Assume that $\gamma(K_S)\ge0$ for every label $S$.
+The sector scores are then nonnegative by (a). Call $C_S$ incident to a site
+$p$ if $p\in S$, and to a midpoint $m_e$ if $e\subseteq S$. Every point of
+the open unit ball about $p\in X$ has $p$ as its unique nearest site.
+Therefore, by Proposition~\ref{prop:partition}, the sectors incident to $p$
+cover that ball and are disjoint, and so their fractions sum to one. At an
+edge midpoint the incident sectors are disjoint, so the fractions sum to at
+most one. Both statements follow by passing finite sums to the small-ball
+limits.
+
+We now sum \eqref{eq:score} over the sectors. By Proposition~\ref{prop:partition}
+the volumes of the sectors add up to the volume of the open
+neighborhood, which is also the volume of the union of the closed
+balls. Since $w\ge0$, the edge credits add up to at most
+$\frac13\sum_e w(\ell_e)$. This gives the inequality in (b). Each
+unordered positive edge occurs twice in the sum of the star counts
+$B_X(p)$, which gives the identity. Both also hold for the empty packing.
+
+We now deduce \eqref{eq:union}. Let $S$ be a label. By
+Proposition~\ref{prop:partition} its sites are affinely independent and
+$\#S\le5$. They are at pairwise distance at least two since $X$ is a
+packing, and $r_S<a$ by the definition of a label. Thus
+Proposition~\ref{prop:cell} below gives $\gamma(K_S)\ge0$, which is the
+hypothesis of (b). Now let $X$ be a finite subset of a packing $\Lambda$.
+Only the finitely many centers within distance $L$ of $p$ can
+contribute to $B_\Lambda(p)$. Since $w\ge0$, for every $p\in X$ we have
+\[
+ 24-B_X(p)\ \ge\ 24-B_\Lambda(p)\ \ge\ 0,
+\]
+where the last inequality is \eqref{eq:count}. Substitution in (b)
+gives both inequalities in \eqref{eq:union}.
+

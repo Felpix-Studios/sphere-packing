@@ -1,0 +1,5 @@
+import WordSquareChunkPureU0
+import WordSquareChunkPureU1
+import WordSquareChunkPureU2
+import WordSquareChunkPureU3
+import WordSquareChunkPureU4

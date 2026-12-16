@@ -1,99 +1,78 @@
 \section{Verification}\label{sec:verification}
 
-The proof of Theorem~\ref{thm:main} is computer-assisted. We separate the computer-assisted assertions from the
-geometric deductions. The geometric deductions include the
-normalization to mass 24, the implication from the angular estimates
-to \eqref{eq:count}, the sector partition and summation, the argument
-for a negative minimum, and the passage to windows and periodic
-equality. The finite checks fall into the following eight groups.
-Each group requires both a successful exit and the full inventory of
-outputs.
+The formalization in Lean~4~\cite{Lean} with Mathlib~\cite{Mathlib}
+proves Theorem~\ref{thm:main} and Proposition~\ref{prop:local}, including
+both equality cases. We describe how to identify the statements in the
+formalization and how the kernel checks their proofs.
 
-\begin{enumerate}
-\item \emph{Local geometry.} This group checks the one-, two- and
-three-site inequalities, the Sturm signs of the site polynomial, the
-endpoint estimates for the two marked ranges, and the tangent
-quadratic form. The direct lower-cell proof in
-Section~\ref{cells:lower} also has a separate check by ball
-arithmetic. Separated physical configurations and the regular contact
-shell serve as controls.
+\subsection{From the statements to the proof}\label{verify:statement}
 
-\item \emph{Angular archive.} We reconstruct the rational identities
-of \cite{DLLK} from the original entries. We also check the 127
-positive definite matrices, the 490 frame polynomials, the union
-multiplicities $1,3,9,12,6$, and the degree-16 expansion with
-$74\,613$ quartet coefficients. This calculation uses the polynomial
-identities also on the enlarged interval, but it transfers no sign
-beyond its verified domain.
+The file \texttt{EndStatement.lean} imports only Mathlib. It defines
+a packing as a set of points in four-dimensional Euclidean space with
+each pair of distinct points at distance at least two. It uses Lebesgue
+measure for the covered fraction. For each radius it takes the supremum
+over the centers of the observation ball before taking the upper limit
+as the radius tends to infinity. In particular the maximizing sequence of
+windows need not have a common center. The file defines periodicity by
+requiring finitely many orbits of the group of translations preserving the
+packing.
 
-\item \emph{Near contacts.} This group verifies the excess price and
-matching inequality in Section~\ref{app:pairing}, including the
-independent expansion of the triple polynomial. It also verifies the
-harmonic upper bound and the exterior inequality of
-Section~\ref{app:stars} with the same five rational coefficients. The
-upper calculation uses 60 kernel blocks, 58 quartet blocks and 30
-lower-order blocks, while the exterior calculation uses 14 blocks.
+The two optimality statements use the predicate
+\texttt{IsGreatest}. Thus each gives both an upper bound on the set of
+possible densities and membership of the proposed value in that set.
+The attainment theorem identifies a simultaneous maximizer, and the
+periodic uniqueness theorem characterizes equality for either density
+separately.
 
-\item \emph{Dispersion and angular marks.} We check the three rational
-witnesses and the budgets for their residuals. Two expansions
-compare $1\,013$ matrices, $223\,839$ quartet coefficients and
-26 budget entries. The density proof uses only the conclusions at
-mass 24. For the separate estimate in Section~\ref{stars:radial},
-we also check the allowance for a mass shortfall and the marked
-inequalities on the extended ranges. The comparison on each of the
-$5\,120\,000$ radial intervals then bounds the weight of the other
-neighbors.
+The file \texttt{PaperStatements.lean} states the three parts of
+Theorem~\ref{thm:main} and the local count of
+Proposition~\ref{prop:local}. It also states that deleting the origin
+from $\sqrt2D_4$ preserves both densities and destroys periodicity, and
+that the greatest density for disjoint open balls of any fixed positive
+radius, measured in open windows about the origin, is $\pi^2/16$.
 
-\item \emph{Arithmetic and domains.} This group checks the coefficient
-identities for the score, the determinant and its change of
-coordinate. It also checks the rounding constants, analytic branches,
-arithmetic guards and four-site domains. The error bounds assume that
-operations are not contracted (Section~\ref{arith:contract}). In the
-strict build we found no fused multiply-add in the $42\,720$
-instructions of \texttt{guard4} or the $97\,966$ of \texttt{xcover}.
+All these statements have proofs in \texttt{SpherePacking.lean}.
+The accompanying index maps the main statements and intermediate
+estimates to their formal proofs.
 
-The next checks concern the exception flags and traps described in
-Section~\ref{arith:contract}. We followed the branches, including the
-five-site jump table. On every normal path to a trace write or
-successful five-site return, the worker clears the flags before the
-calculation and tests them afterward. For each of $4096$ roots and
-$1084$ units we induced overflow, division by zero and invalid
-operation in separate trials just after the clear. All $15\,540$
-trials ended in rejection at the final flag test. With synchronous
-traps, each of six controls stopped at the offending operation. Both
-complete covers then passed with traps enabled. The four-site word and
-index, five-site predicate counts and traversal agreed with the strict
-run under the contracts of Section~\ref{arith:contract}.
+\subsection{Exact arithmetic}\label{verify:trust}
 
-\item \emph{Four sites.} We recompute every numerical decision in the
-four-site word and compare its bytes and index, checking underflow
-separately. The strict build reproduced all $12\,242\,616$ decisions
-and recorded underflow at the same $548$ of $4096$ roots as the
-original build. We also check both reconstructions of the partition
-and the contact restrictions against the totals of
-Section~\ref{sec:tiling}.
+The polynomial and matrix certificates supply candidate coefficients
+and factorizations. For each symmetric integer matrix $G$ tested in
+Section~\ref{stars:bounds}, the certificate gives an integer scale $c$
+and an integer matrix $Z$. Lean checks that $c>0$ and that each diagonal
+entry of $cG-ZZ^\top$ is at least the sum of the absolute values of
+the other entries in its row. From these integer inequalities Lean
+deduces that $G$ is positive semidefinite over $\R$. The programs
+used to find the certificates supply no premises.
 
-\item \emph{Five sites.} We use the recorded paths and interval choices
-to evaluate each predicate again, and we require every selected
-interval to pass. A proposed record, a failed trial and an approximate
-minimum provide no inequality on their own.
+\subsection{Kernel verification}\label{verify:build}
 
-\item \emph{Five-site coverage.} This group regenerates the census,
-checks every prefix and compares the two independent readings with the
-traversal of the numerical checker. Across all units the expanded
-traversal comprises $3\,155\,341\,352$ bytes. The tests include
-corrupted inputs, missing branches and altered determinant endpoints.
-\end{enumerate}
+The public theorems use exactly the three standard axioms
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The proof uses no \texttt{sorry}, added axioms or
+\texttt{native\_decide}. Checking it requires the Lean kernel and the
+pinned toolchain and libraries. Interpreting the result also requires
+checking that the definitions, including the measure and the order of
+the limits, express the intended sphere packing problem.
 
-It remains to state the arithmetic and the assumptions behind these
-checks. The checks use exact integer and rational operations, Arb ball
-arithmetic \cite{Arb,FLINT} and the enclosures of
-Section~\ref{app:arithmetic}. The local certificates use 224-bit
-checks, the four-site center calculation uses 64 bits with a 40-bit
-accuracy goal, and the five-site proof uses guarded binary64.
-We assume faithful compilation and execution and correct implementation
-of the arithmetic and library contracts. The programs verify fixed
-witnesses without an optimization solver.
+The verification procedure compiles all local modules and checks
+their declarations. Starting from the external libraries alone, it
+then submits the local declarations to the kernel in dependency order
+at trust level zero. It also traces axiom dependencies through the
+external libraries.
+
+As a separate check, we compare six expressions with an independent
+specification written using Mathlib alone. Two are the types of the
+full density theorem and the unrestricted upper bound. The other four
+are the definitions in \texttt{PaperStatements.lean} of the cubic
+count, Theorem~\ref{thm:main}(a), the result on deleting the origin
+and the result for open balls. The kernel verifies definitional
+equality in all six comparisons. It must also distinguish nine pairs
+of expressions chosen as controls. One such pair consists of the
+unrestricted upper bound and its consequence for windows centered at
+the origin. The accompanying verification guide gives instructions
+for repeating these checks.
 
 % The contents list shows numbered sections only.
 \addtocontents{toc}{\protect\setcounter{tocdepth}{0}}

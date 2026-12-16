@@ -1,0 +1,168 @@
+\section{Strict sectors partition the open neighborhood}\label{sec:partition}
+
+Fix a finite packing $X$ and call its points sites. We partition the
+open neighborhood $\bigcup_{p\in X}\{x:|x-p|<a\}$ into sectors, one
+for each of the labels defined below. Strictly positive site
+coefficients will ensure that the label of a point is unique even
+when several sites are equally near.
+
+As labels we take the nonempty sets $S\subseteq X$ admitting an equidistant
+point at distance strictly below $a$ from every site of $S$. Orthogonal
+projection onto $\operatorname{aff}S$ gives the unique equidistant point
+there, the circumcenter $c_S$, of radius $r_S<a$. It is unique because two
+such points would differ by a vector in the span of the site differences
+and orthogonal to that span. Every nonempty subset of a label is a
+label, since we can use the same equidistant point.
+
+For a label $S$ let $T_S$ consist of the points $z$ with $|z-s|=a$ for all
+$s\in S$, and let $Y_S$ be the subset with $|z-p|\ge a$ for all $p\in X$.
+For $Y\subseteq T_S$ we define the mixed set
+\[
+ \begin{aligned}
+ M(S,Y)=\Big\{&\sum_{s\in S}\lambda_s s+t z:
+     \ \lambda_s>0,\quad t\ge0,\quad \sum_s\lambda_s+t=1,\\
+ &\hspace{32mm} t>0\ \Longrightarrow\ z\in Y\Big\}.
+ \end{aligned}
+\]
+The full cell is $K_S=M(S,T_S)$ and the sector is $C_S=M(S,Y_S)$.
+Thus $C_S\subseteq K_S$, and the full cell depends on $S$ alone, whereas
+the sector also depends on the other sites of $X$ through $Y_S$. When $t=0$ the
+relative interior of $\operatorname{conv}S$ is included even for $Y=\varnothing$.
+
+\begin{proposition}[Partition into sectors]\label{prop:partition}
+Let $X$ be a finite packing.
+\begin{enumerate}[label=(\alph*)]
+\item The sites of a label $S$ are affinely independent, so
+$\#S\le5$. The circumcenter $c_S$ is a convex combination of the
+sites of $S$ with all coefficients positive. Every site of $X$
+outside $S$ is at distance greater than $r_S$ from $c_S$.
+\item Every point of the open neighborhood lies in exactly one
+sector, and the sectors contain no other point. If one representation
+$\sum_s\lambda_s s+tz$ of a point in its sector has $t>0$, then every
+representation of that point in the sector has positive endpoint
+coefficient and the same endpoint $z$.
+\item The label of the sector containing a point $x$ of the
+open neighborhood includes every site nearest to $x$.
+\end{enumerate}
+\end{proposition}
+
+By (a) the convex hull of a label $S$ is a simplex, which we call the
+labeled simplex. First, Section~\ref{partition:centering} proves (a). Next,
+Section~\ref{partition:coverage} shows that every point of the open
+neighborhood lies in a sector whose label includes all its nearest
+sites. Finally, Section~\ref{partition:unique} proves the rest of (b),
+and then (c) follows from the uniqueness in (b).
+
+\subsection{Strict centering}\label{partition:centering}
+To prove (a), we translate the circumcenter to the origin and examine
+the signs of the inner products. Write $c=c_S$ and $r=r_S$. For $p\ne q$ in $S$,
+\[
+ (p-c)\cdot(q-c)=r^2-|p-q|^2/2<0.
+\]
+A linear dependence among the translated vectors with both signs would give
+two positive combinations on disjoint supports representing the same vector.
+Their inner product would be negative, contradicting the sign of its squared
+norm. Furthermore, a nonzero dependence with one sign cannot omit a site, as
+we see by taking the product with the omitted vector. Since
+$c\in\operatorname{aff}S$, any affine coefficients of $c$ give a nonzero
+dependence among the translated vectors, and thus they are positive. An
+affine dependence is impossible, since its coefficients would sum to zero.
+In particular $\#S\le5$.
+
+If $q\in X\setminus S$ satisfied $|q-c|\le r$, then for every $p\in S$
+we would have
+\[
+ 2(q-c)\cdot(p-c)=|q-c|^2+r^2-|p-q|^2\le2r^2-4<0.
+\]
+This contradicts the positive combination of the $p-c$ that gives
+zero. The argument includes singletons.
+
+Write $V=\operatorname{aff}S-c$. Then $T_S$ is the sphere of radius
+$\sqrt{2-r^2}$ in $c+V^\perp$, empty when $\#S=5$. Both $T_S$ and $Y_S$
+are compact. For Section~\ref{sec:account} we also need that $M(S,Y)$
+is bounded and Borel for closed $Y$. We write it as a countable union
+of compact images by bounding each positive coefficient below by $1/n$
+and treating $t=0$ separately with $z=0$.
+
+\subsection{Coverage}\label{partition:coverage}
+We now show that every point of the open neighborhood lies in a sector
+whose label includes all its nearest sites. The idea is to move the point
+away from the circumcenter of its nearest sites, adding sites as they become
+equally near.
+
+Let $x$ be a point at distance below $a$ from $X$, and let $J_0$ be
+the set of its nearest sites. It is a label, with $x$ as an
+equidistant point. Put $y_0=x$. Suppose that $y_i$ has nearest sites
+$J_i$, at common distance below $a$. If $y_i=c_{J_i}$, we stop. Otherwise
+we move from $y_i$ along the ray from $c_{J_i}$ through $y_i$. This ray
+is orthogonal to $\operatorname{aff}J_i$, so the distances to the
+sites of $J_i$ stay equal and strictly increase. The difference of
+the squared distances to any two sites is affine along the ray.
+
+Suppose that some other site becomes equally near at a common
+distance below $a$. Then let $y_{i+1}$ be the first such point and
+$J_{i+1}$ its set of nearest sites, which strictly contains $J_i$.
+Since a label has at most five sites, this happens at most four times.
+Otherwise the common distance reaches $a$ at a point $z$, possibly
+with new ties at that level. No site is nearer to $z$ than $a$, so
+$z\in Y_{J_i}$. We use $z$ as the endpoint and stop without adding
+these ties.
+
+Let $k$ be the last index with common distance below $a$.
+Either $y_k=c_{J_k}$, which has positive
+coefficients on $J_k$, or $y_k=(1-\tau)c_{J_k}+\tau z$ with
+$0<\tau<1$. In both cases $y_k\in C_{J_k}$. For $i<k$ we have
+$y_i=(1-\tau_i)c_{J_i}+\tau_iy_{i+1}$ with $0<\tau_i<1$, and
+$J_i\subseteq J_k$. Therefore, if $y_{i+1}\in C_{J_k}$, then
+$y_i\in C_{J_k}$, with the same endpoint when there is one. Hence
+$x\in C_{J_k}$, and $J_k$ contains all sites nearest to $x$.
+
+\subsection{Uniqueness and containment}\label{partition:unique}
+It remains to prove disjointness, uniqueness of the endpoint in (b)
+when $t>0$, and containment in the open neighborhood. The idea is that
+every representation of a point maximizes the same quantity over the
+empty open balls of radius at most $a$.
+
+For $x=\sum_s\lambda_s s+t z$ in $C_S$, choose $(z,R)=(c_S,r_S)$ if $t=0$ and $R=a$
+otherwise. The open ball centered at $z$ of radius $R$ contains no site.
+Every $s\in S$ satisfies $|z-s|=R$, including when $S$ is a singleton and
+$R=0$. For another empty open ball of center $y$ and radius $0\le b\le a$,
+expansion gives
+\[
+ \begin{aligned}
+ &(R^2-|z-x|^2)-(b^2-|y-x|^2)\\
+ &\qquad=\sum_{s\in S}\lambda_s\big(|y-s|^2-b^2\big)
+    +t(2-b^2)+t|z-y|^2\ge0 .
+ \end{aligned}
+\]
+Thus any two representations attain the same maximum, with equality in all
+summands in both comparisons. If $t>0$, the last two summands force
+$b=a$ and $y=z$ for the second representation. Its endpoint
+coefficient must also be positive, since the radius for a zero
+coefficient is strictly less than $a$.
+When both coefficients vanish, the sites at distance $R$ from $z$ are
+exactly those of $S$ by strict centering. Equality in each comparison thus
+gives inclusion of one label in the other, so the labels coincide.
+
+In the positive case the translated vectors $s-z$ on the union of the
+two labels have pairwise nonpositive products. We extend both families
+of coefficients by zero and subtract the two representations of $x-z$.
+Only on $S$ can a first coefficient exceed the second, so the positive
+part of the difference is supported on $S$. Likewise the negative part
+is supported on the second label. The two parts give equal vectors with
+nonpositive inner product, so both vectors vanish. Yet no nonempty
+positive combination within either label can vanish. Indeed, for $s\in S$,
+\[
+ 2(s-z)\cdot(c_S-z)=2+|c_S-z|^2-r_S^2>0.
+\]
+Thus the site coefficients agree and their positive supports give the
+same label, even at a multiple tie. Finally, if $x$ lay outside the open
+neighborhood, the competing ball $(x,a)$ would force $R=a$ and $z=x$,
+which is impossible by the same positive combination test.
+
+The sectors therefore partition the open neighborhood exactly.
+This proves Proposition~\ref{prop:partition}. Passing to closed
+balls changes only a subset of finitely many null spheres. At the configuration
+$\{\pm a e_i:1\le i\le4\}$ the origin is an eight-way tie at distance $a$. It belongs
+to no sector, and no choice of five of the eight tied sites is required.
+

@@ -1,14 +1,15 @@
 \documentclass{amsart}
 
 \usepackage{microtype}
+\UseMicrotypeSet[expansion]{basictext}
 \usepackage{booktabs}
 \usepackage{mathtools,amssymb}
 \usepackage{tabularx,graphicx,float}
 \usepackage{enumitem}
 \usepackage[colorlinks,citecolor=black,linkcolor=black,urlcolor=black,bookmarksnumbered=true]{hyperref}
 \hypersetup{pdftitle={The sphere packing problem in dimension 4},
- pdfsubject={A computer-assisted proof of the sharp density bound and periodic rigidity},
- pdfkeywords={sphere packing, four dimensions, 24-cell, positive definite kernels, interval arithmetic, rigidity},
+ pdfsubject={The sharp density bound and periodic equality in dimension four, formalized in Lean 4},
+ pdfkeywords={sphere packing, four dimensions, 24-cell, positive definite kernels, formal verification, Lean, rigidity},
  pdfauthor={},pdflang={en-US}}
 \usepackage{xurl}
 % Keep large delimiters and sums legible when copying a formula from the PDF.
@@ -37,29 +38,24 @@
 \makeatother
 
 \newcommand{\R}{\mathbb{R}}
-\newcommand{\vol}{\operatorname{vol}}
 
 \title{The sphere packing problem in dimension 4}
-\date{December 14, 2026}
+\date{December 16, 2026}
 
 \begin{document}
 
 \begin{abstract}
-We prove that every packing of congruent balls in four dimensions has
-upper density at most $\pi^2/16$, which is the density of the $D_4$
-lattice packing. Furthermore, up to scaling and isometry, the $D_4$
-packing is the only periodic packing that attains this bound. The proof
-is computer-assisted. It is based on a volume inequality. For any finite
-set of centers in a packing of unit balls, enlarging the radius to
-$\sqrt2$ gives a union of volume at least eight times the number of
-centers. To prove this inequality, we partition the union into sectors
-and check inequalities on cells with at most five sites. The resulting
-bound contains a correction term, which measures the deficit in a cubic
-weighted count of neighbors. We prove that this count is at most $24$
-by reducing to the case of total weight exactly $24$ and controlling the
-geometry of the nearest $24$ directions. The finite checks use rational
-identities, ball arithmetic and guarded binary64 enclosures, under stated
-assumptions on the arithmetic. The author was made aware of a
+We prove that the greatest upper density of a packing of
+congruent balls in four dimensions is $\pi^2/16$. Up to scaling and
+isometry, the $D_4$ lattice packing is the unique periodic maximizer.
+For any finite set of centers in a packing of unit balls, the balls of
+radius $\sqrt2$ about those centers have a union of volume at least eight
+per center. The proof combines a sharp cubic weighted count of neighbors
+with a partition of the open neighborhood into sectors. A single angular
+comparison on chains of faces yields the score inequalities for cells
+with four or five sites. The formal proof checks the polynomial and
+matrix certificates by exact arithmetic.
+The author was made aware of a
 solution produced by an internal version of Claude at Anthropic
 several months ago.
 \end{abstract}
@@ -68,16 +64,16 @@ several months ago.
 
 \tableofcontents
 
-% Retain the seven reference numbers from the reviewed version.
-\nocite{BV,DLLK,Hales,Arb,Marchal,FLINT,Tomar}
+\nocite{BV,DLLK,Hales,Lean,Marchal,Mathlib,Tomar}
 \input{sections/introduction}
-\input{sections/argument}
+\input{sections/local}
+\input{sections/partition}
+\input{sections/account}
+\input{sections/signs}
+\input{sections/window}
 \input{sections/stars}
-\input{sections/radial}
 \input{sections/pairing}
 \input{sections/cells}
-\input{sections/arithmetic}
-\input{sections/tiling}
 \input{sections/verification}
 \bibliographystyle{unsrt}
 \bibliography{refs}

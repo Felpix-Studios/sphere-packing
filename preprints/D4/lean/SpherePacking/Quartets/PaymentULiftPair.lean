@@ -1,0 +1,18 @@
+import SievePairU
+import PaymentStage
+
+namespace D4.Quartet.CertU
+open Seed
+set_option maxHeartbeats 180000000
+set_option maxRecDepth 65536
+set_option exponentiation.threshold 4096
+noncomputable section
+
+def liftPair : ℤ := widenWord% 448 1472 93248106826834995404134171527528907518835528274502697020086995667467405689850007912448000000000000000000000000000000000000000000000000 16 pairWord
+
+theorem liftPairOK : Unsigned.widen 448 1472 93248106826834995404134171527528907518835528274502697020086995667467405689850007912448000000000000000000000000000000000000000000000000 6 16 pairWord = liftPair := by
+  decide +kernel
+
+#print axioms liftPairOK
+end
+end D4.Quartet.CertU

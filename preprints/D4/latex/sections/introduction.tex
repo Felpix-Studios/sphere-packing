@@ -11,18 +11,16 @@ known packing places the centers on a scaled copy of the lattice
 \[
  D_4=\{z\in\mathbb Z^4:\textstyle\sum_i z_i\ \text{is even}\},
 \]
-and its density is $\pi^2/16\approx0.616850$. Korkine and Zolotarev
+and its density is $\pi^2/16\approx0.6168502751$. Korkine and Zolotarev
 proved that no lattice packing is denser \cite{KZ}.
 
-We prove that no packing of any kind is denser. In other words,
+We prove that no packing is denser. Thus
 $\pi^2/16$ is the greatest density of a sphere packing in $\R^4$. We
 also prove that, up to scaling and isometry, the $D_4$ packing is the
-only periodic packing of this density. The proof is computer-assisted
-and depends on the following assumptions. Where its finite checks use
-floating point, they assume correctly rounded IEEE binary64 arithmetic.
-They also assume the ball arithmetic and integration contracts of FLINT
-\cite{FLINT} and faithful execution of the checking programs.
-Section~\ref{arith:contract} states these assumptions.
+only periodic packing of this density. The proof is formalized in
+Lean~4~\cite{Lean} with Mathlib~\cite{Mathlib}. In particular, the
+formalization proves the geometric reductions and verifies the
+polynomial identities and inequalities on which they depend.
 
 Throughout, the balls have radius one, so that a packing is a set of
 centers $\Lambda\subset\R^4$ at pairwise distance at least two. We allow
@@ -36,8 +34,8 @@ $2(\sqrt2)^4=8$.
 
 Our main theorem gives a lower bound for the volume of a union of balls
 of radius $\sqrt2$ about centers of a packing. The bound contains a
-correction term that depends on a weighted count of neighbors. To
-define this count, we set
+correction term that depends on a weighted count of neighbors. Write
+$x_+=\max\{x,0\}$. For $p\in\Lambda$ and $X\subseteq\Lambda$, put
 \[
  \begin{gathered}
  a=\sqrt2,\qquad L=2a,\qquad g=L-2,\\
@@ -54,7 +52,7 @@ indicates a weighted count, whereas a subscript that denotes a radius
 indicates a ball.
 
 \begin{theorem}[Sharp density bound and periodic uniqueness]\label{thm:main}
-Let $\Lambda$ be a packing.
+Let $\Lambda$ be a packing of unit balls in $\R^4$.
 \begin{enumerate}[label=(\alph*)]
 \item For every finite $X\subseteq\Lambda$,
 \begin{equation*}\tag{1}\label{eq:union}
@@ -69,9 +67,9 @@ $B_t(y)$ covered by the unit balls is at most
 \end{equation*}
 Consequently the upper density is at most $\pi^2/16$, and the upper
 number of centers per unit volume is at most $1/8$.
-\item The lattice $\sqrt2D_4$ attains both values. Every packing
-with finitely many translation orbits attaining either value is
-isometric to that lattice.
+\item The lattice $\sqrt2D_4$ attains both values. For a packing
+with finitely many translation orbits, equality in either density
+bound holds if and only if the packing is isometric to $\sqrt2D_4$.
 \end{enumerate}
 \end{theorem}
 
@@ -83,15 +81,17 @@ Here the upper density is the upper limit, as $t\to\infty$, of
 The upper number of centers per unit volume, or center density, is
 defined in the same way with the numerator replaced by
 $\#(\Lambda\cap B_t(y))$. Since \eqref{eq:window} is uniform in $y$, the
-same bounds hold for a fixed window center. Rescaling gives the packing
-density bound for any common positive radius.
+same bounds hold for a fixed window center. Rescaling preserves upper
+density for any common positive radius. Disjoint open balls have the
+same maximum even with all windows centered at the origin.
 
-A packing has finitely many translation orbits if the translations
-preserving it have finitely many orbits on its centers. We call such a
-packing \emph{periodic}. For a packing of positive density this means
-invariance under a lattice of rank four. The uniqueness in (c) does not
-extend to all packings, since deleting one ball from the lattice packing
-changes neither density (Section~\ref{window:attainment}).
+We call a packing \emph{periodic} if its group of translations has
+finitely many orbits on the centers. A packing invariant under a
+full-rank lattice of translations has this property, since a bounded
+fundamental region contains only finitely many centers. The periodicity
+hypothesis in Theorem~\ref{thm:main}(c) is necessary. Deleting one ball
+from the lattice packing gives a nonperiodic packing with both densities
+unchanged (Section~\ref{window:attainment}).
 
 \subsection{Previous results}
 
@@ -99,9 +99,9 @@ For arbitrary packings in $\R^4$, upper bounds on the density include
 the linear programming bound of Cohn and Elkies \cite{CE}, the
 three-point bound $0.636108$ of Cohn, de Laat and Salmon \cite{CdLS},
 and the bound $0.63477$ of Bhattacharjee, Bhattacharya, Mandal and
-Bhattacharya from truncated Voronoi cells \cite{BBMB}. As of November
-2026, Cohn's table of records lists the upper bound $0.629521$ and its
-sources \cite{CohnTable}.
+Bhattacharya from truncated Voronoi cells~\cite{BBMB}. The November 28,
+2026 version of Cohn's table~\cite{CohnTable} lists an upper bound due
+to Kravatskiy, which rounds up to $0.629521$.
 
 Locally, a ball in $\R^4$ touches at most 24 others \cite{Musin}, and
 the centers of 24 balls that touch it are the vertices of a regular
@@ -114,10 +114,10 @@ Our starting point is a covering property of the lattice $\sqrt2D_4$.
 Every point of $\R^4$ lies within $\sqrt2$ of this lattice, by the
 rounding argument at the end of Section~\ref{window:propagation}. Thus
 the balls of radius $\sqrt2$ about the lattice points cover $\R^4$.
-Since the covolume is eight, their union has eight units of volume per
-lattice point. For an arbitrary packing we enlarge every ball to radius
-$\sqrt2$ and bound the volume of the union of the enlarged balls from
-below. A ball of radius $\sqrt2$ about one center can meet many of the
+Since the covolume is eight, their union covers an average of eight units
+of volume per lattice point. For an arbitrary packing we enlarge all
+balls to radius $\sqrt2$ and bound the volume of their union from below.
+A ball of radius $\sqrt2$ about one center can meet many of the
 other enlarged balls, so this volume is shared between centers. The
 inequalities in \eqref{eq:union} give a lower bound of eight units per
 center for every finite subset of an arbitrary packing.
@@ -143,15 +143,34 @@ carry all the weight and form a regular 24-cell of radius two. This
 also rules out a count above 24, because then every neighbor would
 have moved beyond distance two.
 
-The exact certificate of \cite{DLLK} for the uniqueness of the 24-cell
-gives polynomial identities whose slack terms are nonnegative when all
-cosines are at most $1/2$. In our setting a cosine above $1/2$ can occur
-when a neighbor lies beyond distance two, and we bound what the
-identities then lose. Sections~\ref{app:stars} and~\ref{app:pairing}
-give the certificates. They use harmonic kernels on the sphere, the
-three-point kernels of \cite{BV}, the kernel on pairs of directions and
-the exact rational certificate of \cite{DLLK}, and a rigidity estimate
-with weights from \cite{Tomar}.
+The argument has three parts. First, a positivity certificate bounds
+the number of neighbors of positive weight by 78. Second, positivity
+certificates at total weight exactly 24 show that the nearest 24
+neighbors have total radial excess less than $10^{-4}$ over radius
+two. Third, in this range a pairing argument places the 24 nearest
+directions near the vertices of a regular 24-cell, and an infinitesimal
+rigidity estimate then forces equality. The exact certificate of
+\cite{DLLK} for the uniqueness of the 24-cell gives polynomial
+identities whose slack terms are nonnegative when all cosines are at
+most $1/2$. In our setting a cosine above $1/2$ can occur when a
+neighbor lies beyond distance two, and we bound what the identities then
+lose. Sections~\ref{app:stars} and~\ref{app:pairing} give the
+certificates. They use harmonic kernels on the sphere, the three-point
+kernels of \cite{BV}, the kernel on pairs of directions of
+\cite{DLLK}, and an integer certificate for the rigidity estimate.
+Our estimate is related to Tomar's
+infinitesimal rigidity bound for the 24-cell~\cite{Tomar}.
+
+To bound the total radial excess $\sigma$, Section~\ref{local:return}
+uses the weights $w_i$ outside the nearest 24. If one weight is large
+enough, we test its direction alone. Otherwise the bound on each weight
+and the total weight give a lower bound on $\sum_i w_i^{2/3}$, and
+we test all these directions together. Once $\sigma<10^{-4}$, the
+rigidity estimate puts each of the 24 directions within $10\sigma$ of
+its assigned unit vector. The nearest 24 lose at least $\sigma$ in
+weight, while separation allows the others to supply at most
+$54(52\sigma)^3$ (Section~\ref{local:small}). Since the total weight
+of all neighbors is 24, we must have $\sigma=0$.
 
 \paragraph{The volume inequality.}
 For the first inequality in \eqref{eq:union} we adapt the idea of
@@ -171,46 +190,30 @@ Section~\ref{sec:account} gives each full cell a score. The score is the
 volume of the cell, minus twelve times the fraction of directions that
 the cell occupies at each of its sites, plus $w(\ell)/3$ times the
 fraction that it occupies at the midpoint of each of its edges, where
-$\ell$ is the length of the edge. The corresponding score of a sector is
-a fraction between zero and one of the score of its full cell.
-Consequently, if every full cell has a nonnegative score, then so does
-every sector. In that case, summing over the sectors gives
-\[
- \left|\bigcup_{p\in X} B_a(p)\right|
- \ge 12\,\#X-\frac13\sum_{\substack{\{p,q\}\subseteq X\\ p\ne q}} w(|p-q|)
- =8\,\#X+\frac16\sum_{p\in X}(24-B_X(p)),
-\]
-and the first inequality in \eqref{eq:union} follows because
-$B_X(p)\le B_\Lambda(p)$.
+$\ell$ is the length of the edge. The score of each sector is a
+nonnegative multiple of the score of its full cell. If every full cell
+has nonnegative score, then so does every sector. Summing over the
+sectors gives the volume bound of Proposition~\ref{prop:account}(b)
+with the count $B_X(p)$. Since $B_X(p)\le B_\Lambda(p)$, replacing it
+by the ambient count can only decrease the deficit. This proves the
+first inequality in~\eqref{eq:union}.
 
 Thus the first inequality reduces to the claim that the scores of the
 full cells are nonnegative, which we prove in Section~\ref{sec:signs}.
 For at most three sites this is a direct calculation. For four and five
-sites the score is a function of the six or ten squared distances
-between the sites. We show that a negative value would force the score
-to attain a negative minimum, and we exclude such a minimum by
-elementary signs and two finite covers. In the second cover a
-determinant can serve as a coordinate on a thin part of a box
-(Sections~\ref{signs:determinant} and~\ref{arith:five}). This separates
-the principal square-root singularity from the variation in the other
-coordinates.
+sites we subdivide the cells into simplices indexed by nested faces.
+We need only control the sum of their scores. A single angular
+comparison, averaged with the barycentric coordinates of the
+circumcenters, gives a nonnegative total in both cases.
+Section~\ref{app:cells} proves this comparison.
 
-\paragraph{Formulas and finite checks.}
-Sections~\ref{app:cells} and~\ref{app:arithmetic} give the cell
-formulas and the error bounds for their evaluation. Since the argument
-needs both finite covers to be complete, Section~\ref{sec:tiling}
-explains how to verify, independently of the numerical signs, that no
-box is missing from either of them. Finally,
-Section~\ref{sec:verification} lists the finite checks.
+Section~\ref{sec:verification} explains how Lean expresses the density
+bounds and how its kernel checks the proof.
 
 \subsection{Organization and conventions}
 
-All terminating decimals in mathematical bounds denote exact rationals
-unless a rounded machine number is specified.
-Section~\ref{stars:radial} contains a supplementary estimate that the
-proof of Theorem~\ref{thm:main} does not use. The following table shows
-where each statement is proved and which sections supply its
-certificates and finite checks.
+All terminating decimals in mathematical bounds denote exact rationals.
+The table separates the main deductions from the estimates they use.
 
 \begin{center}
 \small
@@ -227,9 +230,11 @@ Volume inequality from the cell scores
  & Section~\ref{sec:account} & none\\
 Nonnegative scores of the full cells
  & Section~\ref{sec:signs}
- & Sections~\ref{app:cells} to~\ref{sec:tiling}\\
+ & Section~\ref{app:cells}\\
 Density bound, attainment and periodic equality
  & Section~\ref{sec:window} & none\\
+Formal statements and verification
+ & Section~\ref{sec:verification} & throughout\\
 \bottomrule
 \end{tabular}
 \end{center}

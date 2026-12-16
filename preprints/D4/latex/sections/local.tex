@@ -1,0 +1,417 @@
+\section{The cubic count at a single center}\label{sec:local}
+
+This section proves the second inequality in \eqref{eq:union} and
+determines when equality holds.
+
+\begin{proposition}[Local count]\label{prop:local}
+For every packing $\Lambda$ and every center $p\in\Lambda$,
+\begin{equation*}\tag{3}\label{eq:count}
+ \begin{aligned}
+ &B_\Lambda(p)\le24,\\[-2pt]
+ &B_\Lambda(p)=24\quad\Longleftrightarrow\quad
+ \text{the positive support is a regular}\\[-2pt]
+ &\phantom{B_\Lambda(p)=24\quad\Longleftrightarrow\quad}
+ \text{24-cell of radius two about }p .
+ \end{aligned}
+\end{equation*}
+Here the positive support consists of the $q\in\Lambda\setminus\{p\}$
+with $|p-q|<L$.
+\end{proposition}
+
+The proof occupies the rest of this section, and its certificates are in
+Sections~\ref{app:stars} and~\ref{app:pairing}. First, we bound the
+number of neighbors of positive weight. If their total weight, which we
+call the mass, is at least 24, we then move them outward until the mass
+is exactly 24. For a configuration of mass 24, we call the nearest 24
+sites inner and the others omitted. Let $D$ be the mass of the
+omitted sites. Let $\sigma$ be
+the sum of the amounts by which the inner radii exceed two, and $E$
+the sum of the amounts by which the cosines between inner directions
+exceed $1/2$. We bound these quantities in several steps until we reach
+$\sigma=0$ and $D=0$. The following table lists the steps and the
+certificates that they use.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+Section & Conclusion & Certificate\\
+\midrule
+\ref{local:budget} & At most 78 sites
+ & Section~\ref{stars:sites}\\
+\ref{local:mass} & Mass exactly 24 and $D<.16$
+ & Section~\ref{stars:dispersion}\\
+\ref{local:excess} & Linear bounds for $\sigma$ in terms of $D$, and $E\le9\sigma/4$ under a cosine cap
+ & in the text\\
+\ref{local:marked} & $D<.02$ and $\sigma<.0055606$
+ & Section~\ref{stars:marked}\\
+\ref{local:return} & $\sigma<.0001$
+ & Sections~\ref{stars:harmonic}, \ref{stars:single} and~\ref{stars:exterior}\\
+\ref{local:small} & $\sigma=0$ and $D=0$
+ & Proposition~\ref{pair:statement}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+We translate the center to zero and keep only the sites $d_i u_i$ of
+positive weight, where $|u_i|=1$ and $2\le d_i<L$. We call this
+configuration a star with radii $d_i$ and directions $u_i$, and we write
+$N$ for its number of sites. It is convenient to measure a radius by its
+inward fraction
+\[
+ b_i=\frac{L-d_i}{g}\in(0,1],\qquad d_i=L-gb_i,\qquad w_i=w(d_i)=b_i^3 .
+\]
+Put $t_{ij}=u_i\cdot u_j$, including $t_{ii}=1$.
+For distinct indices the separation condition $|d_iu_i-d_ju_j|\ge2$ is
+\[
+ t_{ij}\le s(d_i,d_j),\qquad
+ s(d,r)=\frac{d^2+r^2-4}{2dr}.
+\]
+For fixed $r\in[2,L]$, the function $d\mapsto s(d,r)$ is nondecreasing
+and convex for $d\ge2$, since
+\[
+ \partial_d s=\frac{d^2+4-r^2}{2d^2r}\ge0,\qquad
+ \partial_d^2s=\frac{r^2-4}{d^3r}\ge0.
+\]
+The same holds with the two variables exchanged. In particular,
+$t_{ij}\le s(L,L)=3/4$ for $i\ne j$. Finally, if
+$x,y\ge2$ then
+\begin{equation}\label{local:pair}
+ 4s(x,y)\le x+y-2,
+\end{equation}
+because the difference of the two sides, multiplied by $xy$, equals
+$(x-2)(y-2)(x+y+2)\ge0$.
+
+\subsection{Site budget}\label{local:budget}
+We begin by showing that a star has at most 78 sites. The degree-16
+polynomial $f=\sum_j A_j P_j$ of Section~\ref{stars:sites} has integer
+coefficients $A_j\ge0$ in the basis $P_j=U_j/(j+1)$, where $U_j$ is the
+Chebyshev polynomial of the second kind. Thus $P_j$ is the Gegenbauer
+polynomial with parameter one normalized by $P_j(1)=1$. We have
+$f\le0$ on $[-1,3/4]$. On $N$
+directions the harmonic addition formula gives $A_0N^2\le\sum_{i,j}f(t_{ij})$,
+while the sign of $f$ off the diagonal gives $\sum_{i,j}f(t_{ij})\le N f(1)$.
+If $N>0$, it follows that
+\[
+ N\le\frac{f(1)}{A_0}=\frac{6301}{80}<79.
+\]
+Thus $N\le78$ in all cases.
+
+\subsection{Exact normalization}\label{local:mass}
+Next, we reduce to stars of mass exactly 24 and show that $D<.16$ for
+such a star.
+
+Let $B=\sum_i w_i$ be the mass of the star. Suppose $B\ge24$, so
+$N\ge24$ since each weight is at most one. We choose $0<z\le1$ with
+$z^3B=24$ and replace each inward fraction $b_i$ by $zb_i$. This
+multiplies each weight by $24/B$, so the new mass is 24. The radii stay
+in $[2,L)$, increase weakly and preserve order and ties. Thus the new
+star is separated, by the monotonicity of $s$. If $B>24$, then every new
+radius is strictly greater than two. We will show that mass 24 forces
+the entire positive support to be a regular 24-cell of radius two, and
+this also rules out $B>24$. From now on we use the normalized radii.
+
+Write $P$ for the nearest 24 sites, breaking ties arbitrarily, and $Q$
+for the rest. Thus $P$ consists of the inner sites and $Q$ of the
+omitted ones. With $\delta_i=d_i-2=g(1-b_i)$ put
+\[
+ D=\sum_{i\in P}(1-w_i)=\sum_{e\in Q} w_e,\qquad Z=\sum_iw_i(1-w_i),\qquad
+ \sigma=\sum_{i\in P}\delta_i .
+\]
+The two expressions for $D$ agree because the mass is 24, and the sum
+$Z$ runs over all sites.
+
+Put $m_0=\min_{i\in P} w_i$. The ordering of the sites gives $w_e\le m_0$
+on $Q$. Thus $w_i(1-w_i)\ge m_0(1-w_i)$ for $i\in P$ and
+$w_e(1-w_e)\ge(1-m_0)w_e$ for $e\in Q$. Hence
+\[
+ \begin{aligned}
+ Z&\ge m_0D+(1-m_0)D=D,\\
+ Z&=2D-\sum_{i\in P}(1-w_i)^2-\sum_{e\in Q}w_e^2\ge2D(1-D).
+ \end{aligned}
+\]
+The last step holds because the sum of the squared losses on $P$ and the
+sum of the squared weights on $Q$ are each at most $D^2$. The dispersion
+certificate of Section~\ref{stars:dispersion} at mass
+\emph{exactly 24} gives $Z<.255$. Consequently, the first inequality
+excludes $D\ge1/2$ and the second excludes $[.16,1/2]$, since there
+$2D(1-D)\ge.2688$. This proves that $D<.16$.
+
+Section~\ref{stars:dispersion} obtains the dispersion bound from four
+residual polynomials, weighted and summed over the sets of one to
+four sites. The summation uses the fact that the weights outside a set $I$
+total $24-\sum_{i\in I}w_i$, which requires mass exactly 24. It also
+uses the bound $N\le78$ from Section~\ref{local:budget}.
+
+\subsection{Angular excess}\label{local:excess}
+We now bound $\sigma$ in terms of $D$, and $E$ in terms of $\sigma$ when
+the cosines between inner directions are suitably capped. Put
+$\Delta(t)=(t-1/2)_+$ and
+\[
+ E=\sum_{\{i,j\}\subset P}\Delta(t_{ij}).
+\]
+We prove three facts.
+\begin{enumerate}[label=(\roman*)]
+\item If $m,k\ge0$, $D<1-m^3$ and $k(1+m+m^2)\ge.82843$, then
+$\sigma\le kD$. In particular $\sigma\le .285D$ if $D\le.08$,
+$\sigma\le.294D$ if $D\le.16$, and $\sigma\le.27803D<.0055606$ if $D<.02$.
+\item For distinct $i,j\in P$ we have
+$t_{ij}\le1/2+(\delta_i+\delta_j)/4$. Consequently
+$t_{ij}\le1/2+\sigma/4$ and $4\Delta(t_{ij})\le\delta_i+\delta_j$.
+\item If the inner cosines are at most $c=.514846$, then
+$E\le9\sigma/4$.
+\end{enumerate}
+
+For (i), let $i\in P$. Since $1-b_i^3\le D<1-m^3$, we have $b_i>m$.
+As $g<.82843$, this gives
+\[
+ \delta_i=g(1-b_i)\le k(1+m+m^2)(1-b_i)\le k(1+b_i+b_i^2)(1-b_i)=k(1-w_i),
+\]
+and summing over $P$ gives $\sigma\le kD$. The three special cases use
+$(k,m)=(.285,.972)$, $(.294,.943)$ and $(.27803,.9932)$, together with
+$.27803\cdot.02=.0055606$.
+
+For (ii), we use \eqref{local:pair} with $x=d_i$ and $y=d_j$ and the
+separation condition. Since $d_i+d_j-2=2+\delta_i+\delta_j$, this gives
+$4t_{ij}\le2+\delta_i+\delta_j$.
+
+For (iii), suppose that the inner cosines are at most $c$. We
+first show that each direction has at most nine other
+inner directions with cosine above $1/2$. To see why, we project those
+directions to the orthogonal three-space and normalize. For two of them
+with pivot cosines $x,y>1/2$, the projected cosine is at most
+\[
+ \frac{c-xy}{\sqrt{(1-x^2)(1-y^2)}}\le\frac{4c-1}3=\bar c,\qquad
+ \bar c=\frac{44141}{125000}.
+\]
+Indeed, the pivot cosines lie in $(1/2,c]$. The derivative of the left side
+in $x$ has the sign of $cx-y$, which is negative since $cx\le c^2<1/2<y$.
+The same holds in $y$, so the left side is at most its value at $x=y=1/2$.
+The polynomial $(t-\bar c)(t+1)(t+3/5)^2$ is nonpositive on $[-1,\bar c]$.
+In increasing Legendre degree its coefficients are
+\[
+ 18/25-82\bar c/75,\quad (42-54\bar c)/25,\quad
+ 282/175-22\bar c/15,\quad (22-10\bar c)/25,\quad 8/35 .
+\]
+They are positive, and the value at one, $128(1-\bar c)/25$, is below ten times
+the constant coefficient. The argument of Section~\ref{local:budget}, with
+Legendre polynomials on $S^2$ in place of the $P_j$, therefore gives fewer
+than ten projected directions. Finally, we sum the bound in (ii) over the
+pairs with cosine above $1/2$, at most nine of which contain any given site,
+and obtain $E\le9\sigma/4$.
+
+\subsection{The marked inequality}\label{local:marked}
+We show that $D<.02$. If the omitted sites carry mass at least $.02$, the
+separation conditions force enough angular excess among the inner
+directions to contradict Section~\ref{local:excess}(iii).
+
+We use the angular inequality of Section~\ref{stars:marked}. Give
+each omitted direction $e$ a mark $a_e\in[0,1]$ with
+$n=\sum_Q a_e^2\le1$. Suppose that the inner cosines are at most $c$,
+the mixed cosines are at most $(1-a_e)b_0+a_e b_1$ and the cosines
+between distinct omitted directions are at most $3/4$. Then
+$E>L_0+(1-n)v_0$, where
+\[
+ (c,b_0,b_1,L_0,v_0)=(.514846,.70741,.59407,.13559,-.155143).
+\]
+
+Suppose $.02\le D\le.16$ and put $U=2.048$, $q=.20$ and $k=.58$.
+There are at most $78-24=54$ omitted sites by
+Section~\ref{local:budget}. By Section~\ref{local:excess}(i) we have
+$\sigma\le.294D\le.04704$, so that $2+\sigma\le U\le4c$.
+Thus every inner radius is at most $U$, and (ii) gives inner cosines at
+most $(2+\sigma)/4\le c$. Consequently $E\le9\sigma/4$ by (iii).
+
+We now choose the marks. Let $\beta=(\sum_Qb_e^2)^{1/2}$, put
+$\zeta=\max\{k,\beta\}$ and $a_e=b_e/\zeta$. Then $n=\beta^2/\zeta^2\le1$,
+so each mark lies in $[0,1]$, and $ka_e\le b_e$ because $\zeta\ge k$. We
+also have
+\[
+ D^2\le q^2n^3 .
+\]
+Indeed, each $b_e$ is at most $\beta$, so that $D=\sum_Qb_e^3\le\beta^3$. If
+$\beta\le k$ this gives $D^2\le\beta^6=k^6n^3\le q^2n^3$, since $k^3\le q$.
+Otherwise $n=1$ and $D\le q$.
+
+For the mixed cap, we have $d_e=L-gb_e\le L-gka_e$.
+Squaring gives $2.82842<L<2.82843$, so $d_e\le2.82843-.82842ka_e$.
+Since $U\in[2,L]$, the function $s(U,\cdot)$ is nondecreasing and convex
+on $[2,\infty)$. Its secant bound gives
+\[
+ t_{ie}\le s(U,d_e)\le(1-a_e)\,s(U,2.82843)+a_e\,s(U,2.82843-.82842k).
+\]
+The two values of $s$ are at most $b_0$ and $b_1$ by exact rational
+evaluation. The marked inequality therefore applies, and
+$E>L_0+(1-n)v_0$.
+
+We use the same marks throughout, but take two linear lower bounds
+for $n$. On each interval $[d_0,d_1]$ in the following display, the cubic
+$d^2-q^2(\alpha d+\gamma)^3$ has nonnegative coefficients in the basis
+$(d_1-d)^{3-j}(d-d_0)^j$ for $0\le j\le3$, where $\alpha d+\gamma$
+is the indicated linear function. Since $D^2\le q^2n^3$, this gives
+\[
+ n\ge
+ \begin{cases}
+  5.45D+.1063 & \text{if } .02\le D\le.08,\\
+  3.95D+.225 & \text{if } .08\le D\le.16 .
+ \end{cases}
+\]
+In the first interval we also have the stronger bound
+$\sigma\le.285D$ from Section~\ref{local:excess}(i). Thus
+\[
+ .64125D\ge E>.13559-.155143(.8937-5.45D).
+\]
+In the second interval we obtain
+\[
+ .6615D\ge E>.13559-.155143(.775-3.95D).
+\]
+In each case the right side exceeds the left at both endpoints,
+hence throughout the interval. Since $D<.16$, this proves
+\[
+ D<.02,\qquad \sigma\le KD<\sigma_1,\qquad
+ K=.27803,\qquad \sigma_1=.0055606.
+\]
+
+\subsection{Two cases at exact mass}\label{local:return}
+We next prove that $\sigma<.0001$. The omitted sites must carry
+mass $D\ge\sigma/K$. If one of them carries a large share of the
+required mass, its direction alone forces a large harmonic energy
+on the inner directions. Otherwise the sum of the squared inward
+fractions is large, and we use all the omitted directions together.
+
+For the five positive coefficients $\mu_j$ of
+Section~\ref{stars:harmonic}, put
+\[
+ \mathcal M=\sum_{i,k\in P}\sum_{j=1}^5\mu_jP_j(t_{ik}).
+\]
+This includes both orders and the diagonal. The corresponding price
+for an unordered pair is $2\sum_j\mu_j(P_j(t)+1/23)$, since
+$2\cdot276/23=24$. We use the following bounds.
+\begin{enumerate}
+\item[(U)] If the inner cosines off the diagonal are at most $.503$,
+then $\mathcal M\le E+.000407$ (Section~\ref{stars:harmonic}).
+\item[(S)] If one direction has cosine at most $.70711-h$ with
+every inner direction, where $.014\le h\le.0565$, then
+$\mathcal M\ge4.5h^2$ (Section~\ref{stars:single}).
+\item[(L)] Give the at most 54 omitted directions depths
+$0\le h_e\le11/200$. Suppose $t_{ie}\le L/4-h_e$ for every
+$i\in P$ whenever $h_e>0$, with no mixed condition at zero depth.
+If also $t_{ef}\le s(L-4h_e,L-4h_f)$ for distinct $e,f\in Q$,
+then $\mathcal M\ge3.7\sum_Q h_e^2$ (Section~\ref{stars:exterior}).
+\end{enumerate}
+Since $1/2+\sigma/4<.503$, Section~\ref{local:excess}(ii) and (iii)
+and (U) give
+\[
+ \mathcal M\le E+.000407\le\tfrac94\sigma+.000407 .
+\]
+
+To measure the space needed by a direction $e\in Q$, put
+\[
+ C=.2057,\qquad h_e=(Cb_e-\sigma^2/8)_+ .
+\]
+These depths satisfy both cosine conditions of (L). Indeed, with
+$r=d_e=L-gb_e$ the identity
+\[
+ 4r(2+\sigma)\big(L/4-s(2+\sigma,r)\big)
+   =(2r-L\sigma)(L-r)-2\sigma^2
+\]
+gives $L/4-s(2+\sigma,r)\ge Cb_e-\sigma^2/8$, since $r\ge2$ and
+$g(1-L\sigma/4)/(2(2+\sigma))\ge C$ for $0\le\sigma\le\sigma_1$.
+Thus $t_{ie}\le s(2+\sigma,r)\le L/4-h_e$ when $h_e>0$.
+Also $4C\le g$, so $d_e\le L-4h_e$, and monotonicity of $s$ gives
+the condition on $t_{ef}$. For $\varepsilon=1/1000$ we have
+\[
+ h_e^2\ge (1-\varepsilon)C^2b_e^2-\frac{\sigma^4}{64\varepsilon},
+\]
+by $(x-z)_+^2\ge x^2-2xz$ and $2xz\le\varepsilon x^2+z^2/\varepsilon$
+for $x,z\ge0$.
+
+Suppose now that $.0001\le\sigma<\sigma_1$. Put $y=(\sigma/K)^{1/3}$,
+so $.0711\le y\le.2715$. Exact mass gives
+$\sum_Q b_e^3=D\ge y^3>0$. Choose $e_*\in Q$ with $b_{e_*}$ maximal.
+
+\paragraph{Case 1.} Suppose $b_{e_*}\ge.97y$. Since $\sigma<\sigma_1$,
+\[
+ h_{e_*}\ge h=.97Cy-\sigma_1^2/8,\qquad .014\le h\le.0565 .
+\]
+Thus every $t_{ie_*}$ is at most $L/4-h<.70711-h$, and (S)
+gives $\mathcal M\ge4.5h^2$.
+
+\paragraph{Case 2.} Suppose $b_{e_*}<.97y$. Then
+$h_e\le.97C\cdot.2715<11/200$ for every $e\in Q$, so (L) applies.
+We claim that $\sum_Q b_e^2\ge1.13y^2$. Write $z_e=b_e/y$ and
+$x=z_{e_*}$. Since $\sum_Q z_e^3\ge1$, if $x\le.88$ then
+$\sum_Q z_e^2\ge1/.88>1.13$. Otherwise
+\[
+ \Big(\sum_{e\ne e_*}z_e^2\Big)^3
+ \ge\Big(\sum_{e\ne e_*}z_e^3\Big)^2
+ \ge(1-x^3)^2\ge(1.13-x^2)^3 .
+\]
+The first inequality follows by bounding each $z_e$ in the sum
+by the square root of the sum of squares. The last follows by the
+interval sign test of Section~\ref{stars:sites} on $[.88,.97]$.
+Adding $x^2$ after taking cube roots proves the claim. By (L) and
+the squared depth bound we obtain
+\[
+ \mathcal M\ge3.7\left((1-\varepsilon)C^2\cdot1.13y^2
+                    -\frac{54\sigma_1^4}{64\varepsilon}\right).
+\]
+
+In each case the lower bound contradicts the upper bound.
+Indeed, writing $H(y)=9Ky^3/4+.000407$, we have $\mathcal M\le H(y)$,
+whereas
+\[
+ \begin{aligned}
+ 4.5(.97Cy-\sigma_1^2/8)^2-H(y)&\ge10^{-7},\\
+ 3.7\left((1-\varepsilon)C^2\cdot1.13y^2
+           -\frac{54\sigma_1^4}{64\varepsilon}\right)-H(y)&\ge10^{-7}.
+ \end{aligned}
+\]
+Both cubic inequalities follow by the same interval sign test on
+$[.0711,.2715]$. This proves $\sigma<.0001$.
+
+\subsection{Small excess}\label{local:small}
+It remains to show that $\sigma<.0001$ forces $\sigma=0$ and $D=0$.
+By Section~\ref{local:excess}, for distinct $i,j\in P$ we have
+$t_{ij}\le1/2+(\delta_i+\delta_j)/4$ and $E\le 9\sigma/4$, and
+the cap is now below $20001/40000$. Proposition~\ref{pair:statement}
+therefore gives an orthogonal alignment and a labeling of the 24 directions
+by all normalized roots $v_i=(\pm e_j\pm e_k)/\sqrt2$, $j<k$, with
+\[
+ y=\sum_{i\in P}|u_i-v_i|^2\le100\sigma^2 .
+\]
+In particular $|u_i-v_i|\le10\sigma$ for every inner site.
+
+We next show that the omitted sites lie so far out that they cannot
+balance the mass lost by the inner ones unless $\sigma=0$.
+Every unit vector $x$ satisfies $x\cdot v_i\ge1/\sqrt2$ for some $i$.
+Indeed, in the coordinates of Section~\ref{window:propagation}, the
+$v_i$ are the eight signed unit axes and the sixteen vectors with
+coordinates $\pm1/2$. If some $|x_j|\ge1/\sqrt2$, a signed axis
+suffices. Otherwise
+\[
+ 1=\sum_j x_j^2\le \frac1{\sqrt2}\sum_j|x_j|,
+\]
+so we may take the vector with coordinates $\pm1/2$ whose signs
+agree with those of $x$ on its nonzero entries. In either case,
+$x\cdot u_i\ge x\cdot v_i-10\sigma$, and therefore
+$L\le4x\cdot u_i+40\sigma$.
+We take $x=u_e$ for an omitted site $e$. By separation and
+\eqref{local:pair},
+\[
+ 4u_e\cdot u_i\le4s(d_e,d_i)\le d_e+d_i-2\le d_e+\sigma .
+\]
+Hence $gb_e=L-d_e\le41\sigma$, and $b_e\le52\sigma$ since $g>.8$. The omitted
+mass is therefore $D\le54(52\sigma)^3$. The inner loss
+satisfies $\delta_i=g(1-b_i)\le1-b_i^3$, since $g<1\le1+b_i+b_i^2$, and
+thus $\sigma\le D$. Both bounds together give
+$\sigma\le54\cdot52^3\sigma^3$, and $54\cdot52^3\sigma^2<1$ because
+$\sigma<10^{-4}$. Thus $\sigma=0$, so $D=0$ and $y=0$. There are no
+omitted positive weights, every inner radius equals two and $u_i=v_i$
+for all $i$.
+
+Finally, reversing the initial normalization proves the forward implication
+in \eqref{eq:count} and rules out $B_\Lambda(p)>24$. Indeed, every
+normalized inward fraction equals $zb_i=1$ with $z,b_i\le1$, which forces
+$z=1$. The reverse implication follows from $w(2)=1$. This completes the
+proof of Proposition~\ref{prop:local}.\hfill$\square$

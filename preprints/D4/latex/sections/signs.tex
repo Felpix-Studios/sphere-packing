@@ -1,0 +1,540 @@
+\section{The full-cell inequalities}\label{sec:signs}
+
+This section proves that every full-cell score is nonnegative, which is
+the hypothesis of Proposition~\ref{prop:account}(b).
+
+\begin{proposition}[Nonnegative full-cell scores]\label{prop:cell}
+Let $S$ consist of $k$ affinely independent sites, $1\le k\le5$,
+with all pairwise distances at least two and circumradius strictly
+less than $\sqrt2$. Then $\gamma(K_S)\ge0$.
+\end{proposition}
+
+We call a set $S$ satisfying these hypotheses a legal configuration. The
+full cell depends only on the sites in $S$. A legal configuration is a
+label of the packing $S$, so Proposition~\ref{prop:partition}(a) applies
+to it. In particular its circumcenter is a convex combination of its
+sites with positive coefficients, which we call the barycentric weights.
+Every nonempty subset of a legal configuration is again legal. Projecting
+the original circumcenter onto the affine span of the subset gives its
+circumcenter and cannot increase the radius.
+
+For $k\le3$, Section~\ref{signs:low} gives explicit lower bounds for the
+score, and Sections~\ref{cells:sections} and~\ref{cells:lower} prove
+them positive. For four and five sites we first divide the cell into
+pyramids with tetrahedral bases. Each pyramid in turn splits into
+twelve simplices, one for each choice of a triangular face of the base
+and an edge of that face. We call such a chain of faces a \emph{flag}.
+
+Sections~\ref{signs:high} and~\ref{signs:flags} show that the score of
+a pyramid divided by its volume is a weighted average of a function
+$\varphi$ of four squared distances. Each weight is the product of
+two barycentric coordinates, one from each cut. Our lower bound for
+$\varphi$ includes correction terms of either sign.
+Section~\ref{signs:averages} shows how to discard them after averaging
+with these weights. The corrections let us use a single comparison
+with a regular tetrahedron for both sizes of cell.
+We state the comparison and deduce the result
+in Section~\ref{signs:proof}. Section~\ref{app:cells} proves the
+comparison using polynomial inequalities in at most three variables.
+
+\subsection{One to three sites}\label{signs:low}
+One site gives the open ball of radius $a$ with score $2\pi^2-12>0$.
+For two sites we put $h=a\cos t$, $0<t\le\pi/4$, where $h$ is half the
+edge length. The cell contains the open double cone whose apices are the
+two sites and whose middle section is a three-ball of radius
+$\sqrt{2-h^2}$. The cone apertures bound the vertex charges from above,
+and the midpoint has full angle. This gives the lower bound
+\[
+ \frac{8\pi}{3}\cos t\sin^3t-\frac{24}{\pi}(t-\sin t\cos t)+\frac13w(2a\cos t).
+\]
+
+For three sites the circumcenter divides the triangle into three smaller
+triangles. For each outer edge, we form an open wedge by joining the
+interior of that edge to the open disk of radius $\sqrt{2-r^2}$
+centered at the circumcenter in the normal plane. Here $r$ is the
+circumradius of the original triangle. We write $h=a\cos t$ for half
+the edge length, $r=a\cos\beta$, $u=\sin\beta/\sin t$ and $b=\sqrt{1-u^2}$.
+Strict centering gives $h<r$, and hence $0<\beta<t\le\pi/4$. Summing the
+following expression over the three edges gives a lower bound for the score:
+\[
+ \frac{2\pi}3 u^2 b\sin^3t\cos t
+ -\frac{12}{\pi}\big(\arctan(b\tan t)-bt\big)
+ +\frac{w(2a\cos t)u^2}{6(1+b)}.
+\]
+Indeed, the open wedges are disjoint. At each vertex the closed vertex cones
+of the incident wedges cover all charged directions. The open sections of
+each midpoint cone give a lower bound for its positive credit.
+Sections~\ref{cells:sections} and~\ref{cells:lower} give the
+integrations and prove strict positivity throughout the two domains.
+
+\subsection{Cells as unions of simplices}\label{signs:high}
+Let $S$ be a legal configuration of four or five sites. Up to a null
+set we can write $K_S$ as a disjoint union of open simplices. At five sites
+$T_S$ is empty, so $K_S=M(S,\varnothing)$ is the open $4$-simplex with
+vertex set $S$. At four sites $T_S$ consists of two points $Z,Z'$,
+which lie on the line through $c_S$ orthogonal to $\operatorname{aff}S$
+(Section~\ref{partition:centering}). By the definition of the mixed set,
+$K_S$ is then the union of the open simplices with vertex sets
+$S\cup\{Z\}$ and $S\cup\{Z'\}$ and the relative interior of
+$\operatorname{conv}S$. The reflection in $\operatorname{aff}S$
+exchanges the two simplices and fixes every site and every edge
+midpoint, while the relative interior of $\operatorname{conv}S$ is null
+in every ball.
+
+We extend the score \eqref{eq:score} to an open simplex $K$ and a set
+$S$ of its vertices by the same formula,
+\[
+ \gamma_S(K)=|K|-12\sum_{p\in S} A(K,p)
+             +\frac13\sum_{\substack{e\subseteq S\\\#e=2}}w(\ell_e)A(K,m_e).
+\]
+We call $S$ the charged set. The other vertices of $K$ carry no charge.
+For $y$ in the closure of $K$, contracting $K$ toward $y$ by any factor
+in $(0,1]$ maps $K$ into itself. The argument of Section~\ref{sec:account} shows
+that $A(K,y)$ is the limit of $|K\cap B_\epsilon(y)|/|B_\epsilon(y)|$
+as $\epsilon\downarrow0$. By the preceding paragraph,
+\begin{equation}\label{signs:double}
+ \gamma(K_S)=2\gamma_S(\Delta)\quad(\#S=4),\qquad
+ \gamma(K_S)=\gamma_S(K_S)\quad(\#S=5),
+\end{equation}
+where $\Delta$ denotes the open simplex with vertex set $S\cup\{Z\}$.
+
+The following lemma cuts an open simplex at the circumcenter of its
+charged vertices. We use it once for a five-site cell and twice for
+every pyramid.
+
+\begin{lemma}[Splitting at a center]\label{signs:split}
+Let $\Delta$ be a nondegenerate open $4$-simplex with vertex set $V$.
+Suppose that $S\subseteq V$ is a legal configuration with $\#S\ge3$.
+Let $\beta_p$ be the barycentric coordinates of its circumcenter $c$
+with respect to $S$. For $p\in S$ let $\Delta_p$ be the
+open simplex with vertex set $(V\setminus\{p\})\cup\{c\}$. Then the
+following hold.
+\begin{enumerate}[label=(\alph*)]
+\item The sets $\Delta_p$ are pairwise disjoint subsets of $\Delta$ that
+cover $\Delta$ up to a null set, and $|\Delta_p|=\beta_p|\Delta|$.
+\item The scores satisfy
+$\gamma_S(\Delta)=\sum_{p\in S}\gamma_{S\setminus\{p\}}(\Delta_p)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $(y_v)_{v\in V}$ denote barycentric coordinates with respect to $V$,
+so that $\Delta$ is the set where all of them are positive. The weights
+$\beta_p$ for $p\in S$ are positive and sum to one. We put
+$\beta_v=0$ for $v\in V\setminus S$, so that $c$ has coordinates
+$\beta$. For $p\in S$ the affine map $g_p(x)=x+y_p(x)(c-p)$ fixes the
+vertices other than $p$ and sends $p$ to $c$. Let $d_p$ be the linear
+part of $y_p$. The linear part of $g_p$ is the identity plus the
+rank-one map $u\mapsto d_p(u)(c-p)$, so its determinant is
+$1+d_p(c-p)=1+y_p(c)-y_p(p)=\beta_p>0$. Thus $g_p$ maps $\Delta$
+bijectively onto $\Delta_p$, and $|\Delta_p|=\beta_p|\Delta|$.
+The barycentric coordinates of $g_p(x)$ are $\beta_p y_p(x)$
+at $p$ and $y_v(x)+\beta_v y_p(x)$ at $v\ne p$. Hence
+$\Delta_p\subseteq\Delta$, and every point of $\Delta_p$ satisfies
+\begin{equation}\label{signs:minimal}
+ y_p/\beta_p<y_v/\beta_v\qquad\text{for all } v\in S\setminus\{p\}.
+\end{equation}
+Consequently the sets $\Delta_p$ are pairwise disjoint. Their
+volumes add up to $|\Delta|$. Since the pieces are disjoint subsets of
+$\Delta$, they cover $\Delta$ up to a null set, which proves (a). In
+particular $|\Delta\cap W|=\sum_p|\Delta_p\cap W|$ for every measurable
+set $W$.
+
+For (b) let $y$ be a vertex $v\in S$ or the midpoint $m_e$ of an edge
+$e\subseteq S$. Taking small balls about $y$ for $W$, we see that
+$A(\Delta,y)$ is the sum over $p\in S$ of the limits of
+$|\Delta_p\cap B_\epsilon(y)|/|B_\epsilon(y)|$. Suppose first that
+$p=v$, or that $p\in e$, respectively. Choose $v'\in S$ outside
+$\{v\}$, or outside $e$, which is possible since $\#S\ge3$. At $y$ the
+coordinate at $p$ is at least $1/2$ and the coordinate at $v'$
+vanishes. Thus the strict inequality $y_p\beta_{v'}>y_{v'}\beta_p$
+holds on a neighborhood of $y$, which misses $\Delta_p$ by
+\eqref{signs:minimal}, and the limit for $p$ vanishes. In all other
+cases $y$ is a vertex, or the midpoint of an edge, of the charged set
+$S\setminus\{p\}$ of $\Delta_p$, and the limit is $A(\Delta_p,y)$.
+Summing the terms of the score with their weights therefore proves
+(b).
+\end{proof}
+
+\subsection{Flags}\label{signs:flags}
+Let $T$ be a legal configuration
+of four sites and let $Z$ be a point at the same squared distance $x_4$
+from all sites of $T$, where $x_4>r_T^2$. The open simplex with vertex
+set $T\cup\{Z\}$ is nondegenerate, since the only equidistant point in
+$\operatorname{aff}T$ is $c_T$. We call it the pyramid with base $T$ and
+apex $Z$. By \eqref{signs:double}, a four-site cell gives such a
+pyramid with $x_4=2$. A five-site cell gives five pyramids with apex
+$c_S$ and $x_4=r_S^2$, as we show in Section~\ref{signs:proof}.
+In either case we split the pyramid first at the circumcenter of $T$
+and then at the circumcenters of its triangular faces. To describe the
+resulting simplices, we determine the distances between these centers.
+
+For a legal configuration $F$ we write $\beta^F_p$ for the barycentric
+weights of its circumcenter $c_F$. Expanding
+$|p-z|^2=|p-c_F|^2+2(p-c_F)\cdot(c_F-z)+|c_F-z|^2$ and using
+$\sum_p\beta^F_p(p-c_F)=0$, we obtain for every point $z$
+\begin{equation}\label{signs:average}
+ \sum_{p\in F}\beta^F_p|p-z|^2=r_F^2+|c_F-z|^2 .
+\end{equation}
+Suppose next that $z$ is equidistant from the sites of $F$. For
+$p,p'\in F$ the equations $|z-p|=|z-p'|$ and $|c_F-p|=|c_F-p'|$ give
+$(z-c_F)\cdot(p-p')=0$. Since $c_F\in\operatorname{aff}F$, it follows
+that $z-c_F$ is orthogonal to $\operatorname{aff}F$, and
+\begin{equation}\label{signs:pyth}
+ |z-p|^2=r_F^2+|z-c_F|^2\qquad\text{for } p\in F .
+\end{equation}
+
+\begin{lemma}[A face and its facets]\label{signs:faces}
+Let $F$ be a legal configuration of $n\ge2$ sites, let $i\in F$ and put
+$F'=F\setminus\{i\}$, $x=r_F^2$, $y=r_{F'}^2$ and $h=|c_F-c_{F'}|$.
+\begin{enumerate}[label=(\alph*)]
+\item We have $x=y+h^2$, and $c_F-c_{F'}$ is orthogonal to
+$\operatorname{aff}F'$.
+\item We have $2-x\le r_Fh$. Consequently $h>0$, $y<x$ and
+$xy\le4x-4$.
+\item We have $h\le\beta^F_i(r_F+h)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) This is \eqref{signs:pyth} for $F'$ at $z=c_F$.
+
+(b) The sites of $F'$ are at distance at least two from $i$, so
+\eqref{signs:average} for $F'$ at $z=i$ gives
+$4\le y+|c_{F'}-i|^2\le y+(h+r_F)^2=2x+2r_Fh$, where we used (a).
+Hence $2-x\le r_F h$, and since $x<2$, we have $h>0$ and $y<x$.
+Squaring gives $(2-x)^2\le xh^2=x(x-y)$, which is equivalent to
+$xy\le4x-4$.
+
+(c) By \eqref{signs:average} for $F$ at $z=c_{F'}$, and since the sites
+of $F'$ are at squared distance $y$ from $c_{F'}$, we have
+$\beta^F_i(|i-c_{F'}|^2-y)=x+h^2-y=2h^2$. The left side is at most
+$\beta^F_i((r_F+h)^2-y)=2\beta^F_ih(r_F+h)$. Dividing by $2h>0$ proves
+(c).
+\end{proof}
+
+The function giving the score per unit volume has two integrals, one
+for the two vertex charges together and one for the edge credit. For
+$0<x\le2$ we put
+\[
+ \omega(x)=\big(2+\sqrt2-(1+\sqrt2)\sqrt x\big)^3 ,
+\]
+so that $\omega(x)=w(2\sqrt x)$. For $1\le x_1<x_2<x_3<x_4$ with
+$x_1\le2$ and $u,v\in[0,1]$ put
+\[
+ k=k(u,v)=x_2-x_1+(x_3-x_2)u^2+(x_4-x_3)u^2v^2 .
+\]
+Since $k\ge x_2-x_1>0$, the following integrals are finite. We define
+\begin{equation}\label{signs:phi}
+ \varphi(x_1,x_2,x_3,x_4)=1-\frac{144}{\pi^2}\int_0^1\!\!\int_0^1\!\!\int_0^1
+   \frac{uz^2\,dz\,du\,dv}{(x_1+kz^2)^2}
+ +\frac{\omega(x_1)}{\pi\sqrt{x_1}}\int_0^1\!\!\int_0^1
+   \frac{u\,du\,dv}{k^{3/2}} .
+\end{equation}
+
+\begin{lemma}[Flag simplices]\label{signs:flag}
+Let $T$, $Z$ and $x_4$ be as above, and let $L\subset F\subset T$ with
+$\#L=2$ and $\#F=3$. Put $x_1=r_L^2$, $x_2=r_F^2$ and $x_3=r_T^2$. Let
+$p,p'$ be the sites of $L$, and let $P$ be the open simplex with
+vertices $p,p',c_F,c_T,Z$.
+\begin{enumerate}[label=(\alph*)]
+\item We have $1\le x_1<x_2<x_3<x_4$. The vectors $p-c_L$, $c_L-c_F$,
+$c_F-c_T$ and $c_T-Z$ are pairwise orthogonal, with squared lengths
+$x_1$, $x_2-x_1$, $x_3-x_2$ and $x_4-x_3$, and $p'-c_L=c_L-p$.
+\item The score of $P$ with charged vertices $L$ is
+$\gamma_L(P)=|P|\,\varphi(x_1,x_2,x_3,x_4)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) The midpoint $c_L$ satisfies $x_1=|p-p'|^2/4\ge1$, and
+Lemma~\ref{signs:faces}(b) gives $x_1<x_2<x_3$. By
+\eqref{signs:pyth}, applied to $L$ at $z=c_F$, to $F$ at $z=c_T$ and to
+$T$ at $z=Z$, the vectors $c_F-c_L$, $c_T-c_F$ and $Z-c_T$ are
+orthogonal to $\operatorname{aff}L$, $\operatorname{aff}F$ and
+$\operatorname{aff}T$, respectively. Since $p-c_L$, $c_L-c_F$ and
+$c_F-c_T$ are parallel to $\operatorname{aff}L$, $\operatorname{aff}F$
+and $\operatorname{aff}T$, respectively, the four vectors are pairwise
+orthogonal. The same applications of \eqref{signs:pyth} give
+$x_2=x_1+|c_F-c_L|^2$, $x_3=x_2+|c_T-c_F|^2$ and
+$x_4=x_3+|Z-c_T|^2$.
+Part (b) is proved in Section~\ref{cells:flag}.
+\end{proof}
+
+The twelve flags in $T$ correspond to ordered pairs of distinct sites
+$i,j\in T$. Deleting $i$ gives a triangle, and deleting $j$ from that
+triangle gives an edge. We weight the first deletion by $\beta_i^T$
+and the second by $\beta_j^{T\setminus\{i\}}$. This gives the
+average
+\begin{equation}\label{signs:nestedsum}
+ N_T(x_4)=\sum_{i\in T}\beta^T_i\sum_{j\in T\setminus\{i\}}
+   \beta^{T\setminus\{i\}}_j\,
+   \varphi\big(r^2_{T\setminus\{i,j\}},\,r^2_{T\setminus\{i\}},\,
+   r_T^2,\,x_4\big).
+\end{equation}
+
+\begin{proposition}[Pyramid score]\label{signs:pyramid}
+The pyramid $\Delta$ with base $T$ and apex $Z$ satisfies
+$\gamma_T(\Delta)=|\Delta|\,N_T(x_4)$.
+\end{proposition}
+
+\begin{proof}
+We apply Lemma~\ref{signs:split} to $\Delta$ with $S=T$ and $c=c_T$.
+The piece $\Delta_i$ has vertex set $(T\setminus\{i\})\cup\{c_T,Z\}$,
+charged set $F_i=T\setminus\{i\}$ and volume $\beta^T_i|\Delta|>0$. Next
+we apply the lemma to $\Delta_i$ with $S=F_i$ and $c=c_{F_i}$. Its
+pieces are the simplices $P$ of Lemma~\ref{signs:flag} for the flags
+$F_i\setminus\{j\}\subset F_i\subset T$, with charged set
+$F_i\setminus\{j\}$ and volume $\beta^T_i\beta^{F_i}_j|\Delta|$.
+Lemma~\ref{signs:flag}(b) evaluates their scores, and the proposition
+follows from Lemma~\ref{signs:split}(b).
+\end{proof}
+
+\subsection{Averages over faces}\label{signs:averages}
+Our aim is to bound the average \eqref{signs:nestedsum} from below.
+It suffices to bound each summand up to a correction whose weighted
+average is nonnegative. We construct this correction by tracking a
+sum over edges as we pass from each face to its facets.
+
+For distinct sites $p,q$ of a legal configuration we call
+\[
+ e_{pq}=|p-q|^2/4-1\ge0
+\]
+the excess of the pair, and we put $e_{pp}=0$. For a legal
+configuration $F$ we write $\sigma(F)=\sum_{\{p,q\}\subseteq F}e_{pq}$
+for the total excess, summing over unordered pairs of distinct sites.
+We set $\sigma(\varnothing)=0$. For $n\ge1$ and real $x$ we set
+\[
+ \kappa_n(x)=1-n(2-x)/2 .
+\]
+For an edge $L$ we have $\sigma(L)=r_L^2-1=\kappa_2(r_L^2)$.
+
+\begin{lemma}[Barycentric weights]\label{signs:weights}
+Let $F$ be a legal configuration of $n$ sites and put $x=r_F^2$ and
+$\beta=\beta^F$.
+\begin{enumerate}[label=(\alph*)]
+\item For $p\in F$ we have
+$\beta_p=(2-x)/2+\sum_{q\in F}\beta_qe_{qp}$. In particular
+$\beta_p\ge(2-x)/2$.
+\item We have $\sum_{p\in F}\beta_p\sum_{q\in F}e_{pq}=\kappa_n(x)$.
+In particular $\kappa_n(x)\ge0$, that is, $x\ge2-2/n$.
+\item We have $\sum_{p\in F}\sigma(F\setminus\{p\})=(n-2)\sigma(F)$ and
+$\sum_{p\in F}\beta_p\,\sigma(F\setminus\{p\})=\sigma(F)-\kappa_n(x)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For $q\ne p$ we have $|q-p|^2/4=1+e_{qp}$. Thus \eqref{signs:average}
+at $z=p$ gives $x/2=\sum_q\beta_qe_{qp}+1-\beta_p$, which is (a).
+Summing (a) over $p$ gives (b). Finally,
+$\sigma(F\setminus\{p\})=\sigma(F)-\sum_qe_{pq}$, and summing over $p$,
+without and with the weights $\beta_p$, gives (c) by (b).
+\end{proof}
+
+We can refine the common lower bound for $\beta_i^F$ by using the
+radius of the facet opposite $i$.
+
+\begin{lemma}[A bound using the opposite facet]\label{signs:chord}
+Let $F$ be a legal configuration of $n\ge3$ sites, let $i\in F$, and put
+$x=r_F^2$ and $y=r^2_{F\setminus\{i\}}$. Then
+\[
+ 2-x\le\beta^F_i\big(n(2-x)+x\,\kappa_{n-1}(y)\big).
+\]
+\end{lemma}
+
+\begin{proof}
+The factor multiplying $\beta^F_i$ is positive by
+Lemma~\ref{signs:weights}(b). It equals
+$2+\frac{n-1}{2}(xy-4x+4)\le2$ by Lemma~\ref{signs:faces}(b), which
+explains the improvement over Lemma~\ref{signs:weights}(a).
+
+Let $h=|c_F-c_{F\setminus\{i\}}|$, which is positive by
+Lemma~\ref{signs:faces}(b), and put $\zeta=r_F/h$ and $m=n-1\ge2$. The
+same lemma gives $(x-y)\zeta^2=x$, $(2-x)\zeta\le x$ and
+$1\le\beta^F_i(1+\zeta)$. Since $2-x>0$, it suffices to prove
+\[
+ (2-x)\zeta\le m(2-x)+x\,\kappa_m(y),
+\]
+because adding $2-x$ to both sides and using $1\le\beta^F_i(1+\zeta)$
+then gives the lemma. Lemma~\ref{signs:weights}(b) gives
+$\kappa_m(y)\ge0$, which proves the inequality if $\zeta\le m$.
+Otherwise, using $(x-y)\zeta^2=x$ we have the identity
+\[
+ \zeta^2\big(m(2-x)+x\,\kappa_m(y)-(2-x)\zeta\big)
+ =\big(x-(2-x)\zeta\big)\Big(\zeta^2-\frac m2\big(x+(2-x)\zeta\big)\Big).
+\]
+The first factor on the right is nonnegative. Since $x<2$ and
+$(2-x)\zeta\le x$ we have $x+(2-x)\zeta\le4$, and hence
+$\frac m2(x+(2-x)\zeta)\le2m\le m^2\le\zeta^2$. Thus the second factor
+is also nonnegative.
+\end{proof}
+
+\begin{lemma}[Averaging step]\label{signs:step}
+Let $F$ be a legal configuration of $n\ge3$ sites, put $x=r_F^2$ and
+$y_i=r^2_{F\setminus\{i\}}$ for $i\in F$, and let
+\[
+ R_i(F)=\big(2(2-x)+x\,\kappa_{n-1}(y_i)\big)\,\sigma(F\setminus\{i\})
+   -(n-2)(2-x)\,\kappa_n(x).
+\]
+Let $\alpha,\theta,\ell$ and $f_i$ $(i\in F)$ be real numbers with
+$\ell\ge0$ and
+\[
+ \alpha+\theta\big(\sigma(F\setminus\{i\})+\kappa_n(x)\big)+\ell\,R_i(F)
+ \le f_i\qquad\text{for all } i\in F.
+\]
+Then $\alpha+\theta\,\sigma(F)\le\sum_{i\in F}\beta^F_if_i$.
+\end{lemma}
+
+\begin{proof}
+We multiply the $i$th inequality by $\beta^F_i>0$ and sum. By
+Lemma~\ref{signs:weights}(c) the first two terms give
+$\alpha+\theta\sigma(F)$, so it suffices to show that
+$\sum_i\beta^F_i R_i(F)\ge0$. We multiply the bound in
+Lemma~\ref{signs:chord} by
+$\sigma(F\setminus\{i\})\ge0$ and sum over $i$. By both parts of
+Lemma~\ref{signs:weights}(c), the left side becomes
+$(n-2)(2-x)\sigma(F)$ and the right side becomes
+\begin{multline*}
+ n(2-x)\big(\sigma(F)-\kappa_n(x)\big)
+   +\sum_i\beta^F_i\,x\,\kappa_{n-1}(y_i)\,\sigma(F\setminus\{i\})\\
+ =(n-2)(2-x)\sigma(F)+\sum_i\beta^F_i R_i(F) .
+\end{multline*}
+This proves $\sum_i\beta^F_i R_i(F)\ge0$.
+\end{proof}
+
+\subsection{The comparison and the proof of
+Proposition~\ref{prop:cell}}\label{signs:proof}
+We now state the comparison inequality for $\varphi$ and deduce the
+cases $k=4$ and $k=5$ of Proposition~\ref{prop:cell}. Let $\mathcal D$
+be the set of $(x_1,x_2,x_3,x_4)$ with
+\[
+ \begin{gathered}
+ 1\le x_1<x_2<x_3<x_4\le2,\qquad
+ x_2\ge\tfrac43,\qquad x_3\ge\tfrac32,\qquad x_4\ge\tfrac85,\\
+ x_1x_2\le4x_2-4,\qquad x_2x_3\le4x_3-4,\qquad x_3x_4\le4x_4-4 .
+ \end{gathered}
+\]
+With $\kappa_2(x_1)=x_1-1$, $\kappa_3(x_2)=3x_2/2-2$ and
+$\kappa_4(x_3)=2x_3-3$ we define
+\begin{align*}
+ \tau(x)&=-\frac{(2-x_4)(5x_4-8)}{80}
+   +\frac{3x_4-4}{120}\big(\kappa_2(x_1)+\kappa_3(x_2)+\kappa_4(x_3)\big),\\
+ \delta_1(x)&=\big(2(2-x_2)+x_2\kappa_2(x_1)\big)\kappa_2(x_1)
+   -(2-x_2)\kappa_3(x_2),\\
+ \delta_2(x)&=\big(2(2-x_3)+x_3\kappa_3(x_2)\big)
+   \big(\kappa_2(x_1)+\kappa_3(x_2)\big)-2(2-x_3)\kappa_4(x_3).
+\end{align*}
+
+\begin{theorem}[Flag comparison]\label{signs:comparison}
+There are functions $\lambda(x_2,x_3,x_4)\ge0$ and $\mu(x_3,x_4)\ge0$
+such that every $x\in\mathcal D$ satisfies
+\[
+ \varphi(x)\ge\varphi\big(1,\tfrac43,\tfrac32,2\big)+\tau(x)
+   +\lambda(x_2,x_3,x_4)\,\delta_1(x)+\mu(x_3,x_4)\,\delta_2(x).
+\]
+Furthermore, $\varphi(1,\frac43,\frac32,2)=0$.
+\end{theorem}
+
+The point $(1,\frac43,\frac32,2)$ corresponds to a regular tetrahedron
+of edge length two and an apex at distance $\sqrt2$ from each vertex.
+Section~\ref{cells:contact} proves the value there. Section~\ref{cells:comparison}
+proves the inequality, with $\lambda$ and $\mu$ the positive parts of
+explicit polynomials. The multiplier $\lambda$ does not depend on
+$x_1$, and $\mu$ depends on neither $x_1$ nor $x_2$. This allows us to
+average first over the edges of a triangle and then over the triangles
+of a tetrahedron.
+
+\begin{proposition}[Averaged flags]\label{signs:nested}
+Let $T$ be a legal configuration of four sites, and let $x_4$ satisfy
+$r_T^2<x_4\le2$ and $r_T^2x_4\le4x_4-4$. Then
+\[
+ N_T(x_4)\ge\chi_T(x_4)=-\frac{(2-x_4)(5x_4-8)}{80}
+   +\frac{3x_4-4}{120}\,\sigma(T).
+\]
+\end{proposition}
+
+\begin{proof}
+First we check that every term of \eqref{signs:nestedsum} has its
+arguments in $\mathcal D$. Let $L\subset F\subset T$ be a flag and put
+$x=(r_L^2,r_F^2,r_T^2,x_4)$. Lemma~\ref{signs:weights}(b) gives
+$x_1\ge1$, $x_2\ge\frac43$ and $x_3\ge\frac32$.
+Lemma~\ref{signs:faces}(b) gives $x_1<x_2<x_3$, $x_1x_2\le4x_2-4$ and
+$x_2x_3\le4x_3-4$, while the remaining conditions $x_3<x_4\le2$ and
+$x_3x_4\le4x_4-4$ hold by hypothesis. Finally, $x_3\ge\frac32$ and
+$x_3x_4\le4x_4-4$ give $x_4\ge\frac85$. Thus
+Theorem~\ref{signs:comparison} applies to every term.
+
+Write $\eta=-(2-x_4)(5x_4-8)/80$ and $\vartheta=(3x_4-4)/120$, and set
+$x_3=r_T^2$ and $\mu=\mu(x_3,x_4)$. Fix $i\in T$, let $F=T\setminus\{i\}$
+and $x_2=r_F^2$, and apply Lemma~\ref{signs:step} to $F$ with $n=3$,
+\[
+ \alpha=\eta+\vartheta\kappa_4(x_3)-2\mu(2-x_3)\kappa_4(x_3),\qquad
+ \theta=\vartheta+\mu\big(2(2-x_3)+x_3\kappa_3(x_2)\big),
+\]
+$\ell=\lambda(x_2,x_3,x_4)$ and
+$f_j=\varphi(r^2_{F\setminus\{j\}},x_2,x_3,x_4)$. For the edge
+$L=F\setminus\{j\}$ we have $\sigma(L)=\kappa_2(x_1)$ with
+$x_1=r_L^2$. Hence $R_j(F)=\delta_1(x)$ in Lemma~\ref{signs:step}, and
+$\alpha+\theta(\sigma(L)+\kappa_3(x_2))=\tau(x)+\mu\,\delta_2(x)$.
+The hypothesis of Lemma~\ref{signs:step} is therefore the inequality of
+Theorem~\ref{signs:comparison}, and the lemma gives
+\begin{multline*}
+ \eta+\vartheta\big(\sigma(F)+\kappa_4(x_3)\big)
+ +\mu\Big(\big(2(2-x_3)+x_3\kappa_3(x_2)\big)\sigma(F)
+   -2(2-x_3)\kappa_4(x_3)\Big)\\
+ \le\sum_{j\in F}\beta^F_j\,\varphi\big(r^2_{F\setminus\{j\}},x_2,x_3,x_4\big).
+\end{multline*}
+The expression multiplying $\mu$ is exactly $R_i(T)$. Thus the last
+inequality is the hypothesis of Lemma~\ref{signs:step} for $T$ with
+$n=4$, $\alpha=\eta$, $\theta=\vartheta$ and $\ell=\mu$. The lemma gives
+$\eta+\vartheta\sigma(T)\le N_T(x_4)$, as claimed.
+\end{proof}
+
+At $x_4=2$ the constant term of $\chi_T(x_4)$ vanishes. For
+$\frac85<x_4<2$ it is negative. If $T$ is a regular tetrahedron of
+edge length two, then $\sigma(T)=0$ and the bound itself is negative.
+This explains the final average over the five tetrahedra.
+
+\begin{proof}[Proof of Proposition~\ref{prop:cell} for $k=4$ and $k=5$]
+Let $S$ be a legal configuration of four sites, and let $Z\in T_S$.
+Then $Z$ is at squared distance $2>r_S^2$ from every site, and
+$2r_S^2\le4$. By \eqref{signs:double},
+Proposition~\ref{signs:pyramid} and Proposition~\ref{signs:nested},
+\[
+ \gamma(K_S)=2|\Delta|\,N_S(2)\ge2|\Delta|\,\chi_S(2)
+   =|\Delta|\,\sigma(S)/30\ge0 .
+\]
+
+Now let $S$ be a legal configuration of five sites, and put $x_4=r_S^2$
+and $\beta=\beta^S$. We apply Lemma~\ref{signs:split} to the open
+simplex $K_S$ with charged set $S$ and $c=c_S$. The piece for $i\in S$
+is the pyramid $\Delta_i$ with base $T_i=S\setminus\{i\}$ and apex
+$c_S$, which is at squared distance $x_4$ from the sites of $T_i$. By
+Lemma~\ref{signs:faces}(b), $r_{T_i}^2<x_4$ and
+$r_{T_i}^2x_4\le4x_4-4$, and also $x_4<2$. Using
+Lemma~\ref{signs:split}(b), $|\Delta_i|=\beta_i|K_S|$ and
+Propositions~\ref{signs:pyramid} and~\ref{signs:nested}, we obtain
+\[
+ \gamma(K_S)=\sum_{i\in S}\gamma_{T_i}(\Delta_i)
+ \ge|K_S|\sum_{i\in S}\beta_i\,\chi_{T_i}(x_4).
+\]
+It remains to show that this sum is nonnegative. Write
+$\Sigma=\sum_i\beta_i\sigma(T_i)$. Lemma~\ref{signs:weights}(c) gives
+$\Sigma=\sigma(S)-\kappa_5(x_4)$ and $\sum_i\sigma(T_i)=3\sigma(S)$,
+while Lemma~\ref{signs:weights}(a) gives $\beta_i\ge(2-x_4)/2$. Hence
+\[
+ \Sigma\ge\frac{3(2-x_4)}2\,\sigma(S)
+   =\frac{3(2-x_4)}2\big(\Sigma+\kappa_5(x_4)\big).
+\]
+Since $1-3(2-x_4)/2=(3x_4-4)/2$ and $\kappa_5(x_4)=(5x_4-8)/2$, this
+gives $(3x_4-4)\Sigma\ge\frac32(2-x_4)(5x_4-8)$. Consequently
+\[
+ \sum_{i\in S}\beta_i\,\chi_{T_i}(x_4)
+ =\frac{1}{120}\Big((3x_4-4)\Sigma-\tfrac32(2-x_4)(5x_4-8)\Big)\ge0 .
+\]
+\end{proof}
+
+Together with Section~\ref{signs:low}, this proves
+Proposition~\ref{prop:cell}. The summation in
+Section~\ref{sec:account} now proves \eqref{eq:union}, which is part
+(a) of Theorem~\ref{thm:main}.

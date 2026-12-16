@@ -6,85 +6,85 @@ close to the normalized roots of $D_4$, with a total squared error
 quadratic in the excess.
 
 \begin{proposition}[Angular rigidity at small excess]\label{pair:statement}
-Let $u_1,\ldots,u_{24}$ be unit vectors in $\mathbb R^4$ and let
-$\delta_i\ge 0$, with $\sigma=\sum_i\delta_i\le 10^{-4}$. Write
-$t_{ij}=u_i\cdot u_j$ and $\Delta(t)=(t-1/2)_+$. Suppose that
+Consider a separated star of mass 24 as in Section~\ref{local:mass}.
+Number its 24 inner sites $d_i u_i$ from 1 to 24. Write
+$\delta_i=d_i-2$, $t_{ij}=u_i\cdot u_j$ and $\Delta(t)=(t-1/2)_+$.
+Suppose that
 \[
-  4\Delta(t_{ij})\le\delta_i+\delta_j\quad(i\ne j),
+  \sigma=\sum_i\delta_i<10^{-4},
   \qquad E=\sum_{i<j}\Delta(t_{ij})\le 9\sigma/4 .
 \]
 Then in some orthonormal basis the vectors
 $(\pm e_j\pm e_k)/\sqrt2$, $1\le j<k\le4$, admit a labeling
 $v_1,\ldots,v_{24}$ such that
 \[
-                  \sum_i |u_i-v_i|^2\le 4\sigma^2 .
+                  \sum_i |u_i-v_i|^2\le 100\sigma^2 .
 \]
 \end{proposition}
 
 The proof has five steps, one in each subsection. First, we bound the
-loss in the quartet identity when cosines exceed $1/2$. A three-point
-polynomial inequality then forces twelve nearly opposite pairs. The
+quartet terms of a positive kernel when cosines exceed $1/2$. A
+three-point inequality then forces twelve nearly opposite pairs. The
 lines of these pairs determine three nearly orthogonal bases. Aligning
-one basis places the directions near the vertices of a regular 24-cell.
-This gives enough control to apply an infinitesimal rigidity estimate,
-which yields the bound $4\sigma^2$.
+one basis places the directions within squared distance $.187$ of the
+roots of a regular 24-cell. Finally, an infinitesimal rigidity estimate
+at the best alignment gives the bound $100\sigma^2$.
 
-The hypotheses give $t_{ij}\le c=20001/40000$ for distinct indices.
-The entire argument permits equality at this cap.
+Separation and \eqref{local:pair} give
+$4\Delta(t_{ij})\le\delta_i+\delta_j\le\sigma$ for distinct indices.
+In particular $t_{ij}\le c=20001/40000$. The estimates below permit
+equality at this cap.
 
 \subsection{A bound for the quartet contribution}\label{pair:quartets}
-We use the kernel of de Laat, Leijenhorst and de Muinck Keizer
-\cite{DLLK} in the normalization of Section~\ref{app:stars}.
-Let $p_k(S)$ be its sum over ordered pairs of subsets of size at most
-two with union $S$, where $|S|=k$. There are $1,3,9,12,6$ terms
-per set for $k=0,\ldots,4$. Since $p_0=24$ and $p_1=-1$, the
-terms with $|S|\le1$ cancel, and the positive semidefinite kernel gives
+We use the matching kernel of Section~\ref{stars:archive}, based on
+the construction of de Laat, Leijenhorst and de Muinck Keizer~\cite{DLLK}.
+We write $K_2,K_3,K_4$ for its contributions on pairs, triples and
+quartets after the redistribution of the empty and singleton terms.
+Thus $K_4$ sums the six terms on ordered pairs of disjoint two-element
+sets, and positivity gives
 \begin{equation}\label{pair:union}
-  \sum_{|S|=2}p_2(S)+\sum_{|S|=3}p_3(S)+\sum_{|S|=4}p_4(S)\ge0 .
+  \sum_{|S|=2}K_2(S)+\sum_{|S|=3}K_3(S)+\sum_{|S|=4}K_4(S)\ge0 .
 \end{equation}
-This holds even if some cosines exceed $1/2$. The following lemma bounds
-the possible positive contribution from $p_4$ in that case.
+This holds even if some cosines exceed $1/2$. To bound the possible
+positive contribution from $K_4$ in that case, we use the constant
+\[
+ \alpha=\left(\frac{931686048952910}{10^{15}}\right)^2 .
+\]
 
 \begin{lemma}[Quartet bound]\label{pair:price}
 For four unit vectors with mutual cosines $t_e\le c$ indexed by the
 six edges $e$ of a tetrahedron,
 \[
-                       p_4\le \frac1{1600}\sum_e\Delta(t_e).
+                K_4\le \frac{\alpha}{1600}\sum_e\Delta(t_e)+10^{-9}.
 \]
 \end{lemma}
 
 \begin{proof}
 Put $s_e=(1+t_e)(1/2-t_e)$ and let $e_j$ denote the elementary
-symmetric polynomial of degree $j$. The polynomial identity for the
-quartet is
+symmetric polynomial of degree $j$. The certificate gives an identity
 \[
-             -p_4=A_0+\sum_{j=1}^6 e_j(s)A_j(t).
+ K_4=\rho-\alpha\left(A_0+\sum_{j=1}^6 e_j(s)A_j(t)\right).
 \]
-Here $A_0$ consists of squares weighted by one, the Gram determinant,
-or elementary symmetric polynomials of the four principal minors of
-order three. Thus $A_0\ge0$ on Gram matrices. Each $A_j$, $j\ge1$,
-is a sum of positive semidefinite quadratic forms. Consequently $p_4$
-can be positive only if some $e_j(s)$ is negative.
+Here $A_0$ is a sum of positive semidefinite forms weighted by one,
+the Gram determinant, or one of the first three elementary symmetric
+polynomials of the four principal minors of order three. Thus $A_0\ge0$
+on Gram matrices. Each $A_j$, $j\ge1$,
+is a sum of positive semidefinite quadratic forms in polynomials of
+degree at most $8-j$. We average these forms over the permutations
+of the four vertices as in Section~\ref{stars:bounds}.
 
-We first describe the accuracy needed for these six polynomials.
-Of the 50 active quartet matrices, the groups for $e_j$ contain
-$5,5,5,4,4,4$ matrices in order. Once the scalar weight is checked
-against $e_j$ coefficient by coefficient, each summand has the form
+The remainder $\rho$ has total degree at most 16 in the six cosines.
+After multiplication by $2^{240}3^5 5^{30}1001^2$, the exact expansion
+has integer coefficients of absolute value at most $2^{224}$.
+Since each monomial has absolute value at most one, this gives
 \[
-             \rho\,p^\top TXT^\top p,\qquad \rho>0 ,
+ |\rho|\le
+ \frac{\binom{22}{6}2^{224}}{2^{240}3^5 5^{30}1001^2}<10^{-9}.
 \]
-where $p$ is a vector of polynomials of degree at most $8-j$.
-Using 224-bit ball arithmetic, the check encloses both entries at
-positions $(a,b),(b,a)$ of $TXT^\top$ within $2^{-120}$ of the
-same multiple of $2^{-120}$. Replacing the entries by these dyadics
-gives a polynomial $\widehat A_j$. With $\|p_a\|_1$ the sum of the
-absolute values of its coefficients, the error on $[-1,1]^6$ satisfies
-\[
- |A_j-\widehat A_j|\le E_j
-   =2^{-120}\sum_{\text{summands}}\rho
-          \left(\sum_a\|p_a\|_1\right)^2 <10^{-19}.
-\]
-Positivity is used only for the exact forms.
+It therefore suffices to prove that
+\begin{equation}\label{pair:bill}
+ -\sum_{j=1}^6 e_j(s)A_j(t)\le\frac1{1600}\sum_e\Delta(t_e).
+\end{equation}
 
 \paragraph{Loose and tight edges.}
 Set
@@ -106,8 +106,9 @@ increasing $e_j$. At this endpoint the value divided by $h^j$ is
 \]
 as checked by rational substitution for the 21 pairs $(j,n)$.
 
-Suppose some excess is positive, since otherwise every weight is
-nonnegative and $p_4\le0$. Since $w(3/2-w)>h$ and $c-1/2<w$,
+Suppose some excess is positive, since otherwise every $s_e$ is
+nonnegative and the left side of \eqref{pair:bill} is at most zero.
+Since $w(3/2-w)>h$ and $c-1/2<w$,
 a tight cosine lies within $w$ of either $-1$ or $1/2$, and at least one
 lies near $1/2$. Two kinds of triangle cannot occur. First, two edges
 near $-1$ in one triangle would force the third cosine to be
@@ -118,8 +119,9 @@ $1-2w$ on the third vector, also impossible.
 
 \paragraph{The negative products.}
 Let $r$ be the number of loose edges. If $j\le r$ then $e_j(s)\ge0$
-by the claim. Since $A_j\ge0$, such a term does not increase $p_4$, and
-only the terms with $j>r$ need be considered. A negative $s_e$ means
+by the claim. Since $A_j\ge0$, such a term does not increase the left
+side of \eqref{pair:bill}, and only the terms with $j>r$ need be
+considered. A negative $s_e$ means
 $t_e>1/2$, and then $|s_e|=(1+t_e)\Delta(t_e)\le1.501\Delta(t_e)$.
 Every negative product in $e_j$ contains such a factor. We bound the
 product by $|s_e|$ times the absolute product of its other factors,
@@ -135,42 +137,25 @@ $\binom m{b+\ell}\le\binom mb m^\ell$ and costs $\ell$ additional
 powers of $h$. Consequently it suffices to bound
 \begin{equation}\label{pair:box}
  1.501\prod_{i\ {\rm loose}}(s_i+mh)
-    \sum_{j=r+1}^6\binom m{j-1-r}h^{j-1-r}
-                           (\widehat A_j+E_j)
+    \sum_{j=r+1}^6\binom m{j-1-r}h^{j-1-r}A_j
 \end{equation}
 by $1/1600$ for each possible pattern.
 
 \paragraph{Evaluation on the patterns.}
-The three choices for each edge, namely loose, near $-1$ and near $1/2$,
-give $3^6-2^6=665$ patterns containing an edge near $1/2$.
-The rounded polynomials are invariant under the adjacent transpositions of the four vertices, by coefficient
-comparison. There are 55 orbits, of which the two triangle tests
-eliminate 36.
-
-For each remaining orbit, we translate the tight variables in the sum
-in \eqref{pair:box} by their respective endpoints. For each monomial
-of positive total tight degree $k$, we bound its contribution by $w^k$
-times the coefficient one-norm of its polynomial in the loose variables.
-For $r=1$ we use instead the largest absolute Bernstein coefficient of
-that polynomial on $[-1,c]$. We multiply the resulting error by
-$1.501(9/16+mh)^r$. For the term of tight degree zero, we first multiply
-by the full prefactor in \eqref{pair:box} and then bound this
-polynomial on $[-1,c]^r$. This order uses the sign of the prefactor
-only where the designated loose edges really are loose.
-
-For clarity, the degree $N$ Bernstein coefficient at index $a$ of
-$t^k$ on this interval, $N\ge k$, is
+The three choices for each edge, namely loose, tight near $-1$ and
+tight near $1/2$, give $3^6-2^6=665$ patterns containing an edge of
+the last kind. The two triangle tests leave 183 patterns in 19 orbits
+under the permutations of the four vertices. For each representative,
+we use the three intervals
 \[
-  \frac{1}{\binom Na}
-      \sum_{i=0}^{\min(k,a)}
-         \binom ki\binom{N-k}{a-i}(-1)^{k-i}c^i .
+ [-1,1/2],\qquad [-1,-1+w],\qquad [1/2-w,c].
 \]
-In several variables we use the tensor product. The basis functions are
-nonnegative and sum to one. We round each coefficient upward to a
-multiple of $2^{-130}$. At bisection the de Casteljau averages are also
-rounded upward, which preserves the upper bound. The 19 orbits require
-20 final boxes. Including the error above, the largest upper bound
-is below $.000623225<1/1600$.
+We map each of the six edge intervals affinely onto $[-1,1]$ and expand
+\eqref{pair:box} in products of Chebyshev polynomials $T_k$ of the first
+kind. The sum of the absolute values of the coefficients bounds
+\eqref{pair:box} on the whole box. In all 19 cases this sum is at most
+$1/1600$. Lean carries out these 19 checks exactly, with the interval
+endpoints on a grid of mesh $1/760000$.
 \end{proof}
 
 \subsection{A three-point inequality for opposite pairs}\label{pair:opposites}
@@ -182,12 +167,13 @@ twelve nearly opposite pairs. Put
 \]
 where $U_g$ is the Chebyshev polynomial of the second kind.
 Let $\mathcal L_g$ be the Legendre polynomial normalized to equal one
-at one. For $0\le g\le7$ we use the transverse kernel of
-Section~\ref{app:stars} with one fewer leg coordinate and write
+at one. For $0\le g\le8$ we use the transverse kernel of
+Section~\ref{app:stars} with a positive semidefinite matrix $F_g$
+of size $9-g$. Its entries are integers divided by $2^{192}$. We write
 \[
  \begin{aligned}
  \widehat V_g(x)&=\left(\mathcal L_i\left(\frac{2(1+x)}{1+c}-1\right)
-                                        \right)_{i=0}^{7-g},\\
+                                        \right)_{i=0}^{8-g},\\
  W(x,y)&=(1-x^2)(1-y^2),\\
  H_g(z,x,y)&=W(x,y)^{g/2}\,
                \mathcal L_g\left(\frac{z-xy}{\sqrt{W(x,y)}}\right),\\
@@ -198,64 +184,56 @@ Parity gives a polynomial extension of $H_g$ through $W=0$.
 These are the projected harmonic kernels of the three-point method
 \cite{BV}.
 
-The certificate gives each $F_g$ and each scalar block as
-$LL^\top/10^{30}$ for an integer matrix $L$. The scalar coefficients
-$a_g$ have blocks for odd $g$ through 15 and for $g=2,4,10$, and
-are zero otherwise. The other two scalars are
+The scalar coefficients $a_g$ are squares of rational numbers with
+denominator $10^{15}$. They are nonzero for odd $g$ through 15 and for
+$g=2,4,10$. Put
 \[
- \begin{aligned}
- \alpha&=8680388938134842089073974681/10^{28},\\
- q_*&=97389473027674033569860289/(25\cdot10^{28}).
- \end{aligned}
+ q_*=\left(\frac{19737220982466}{10^{15}}\right)^2 .
 \]
 Define
 \[
  \begin{aligned}
- C(x)&=\alpha p_2(x)+q_* b(x)-\Delta(x)
+ C(x)&=K_2(x)+q_* b(x)-\Delta(x)
           +\sum_{g=1}^{16} a_g\bigl(P_g(x)+1/23\bigr),\\
- \mathcal K(x,y,z)&=\sum_{g=0}^7 \mathcal K_g(x,y,z).
+ \mathcal K(x,y,z)&=\sum_{g=0}^8 \mathcal K_g(x,y,z).
  \end{aligned}
 \]
 For $x,y,z\in[-1,c]$ with $G=1+2xyz-x^2-y^2-z^2\ge0$, the
 certified inequality is
 \begin{equation}\label{pair:triple}
  \begin{aligned}
- 22\alpha p_3(x,y,z)
-   &+\sum_{\rm cyc}\bigl(C(x)+22\mathcal K(x,y,z)+\mathcal K(x,x,1)\bigr)\\
-   &\le 1/800000 .
+ 22K_3(x,y,z)
+   &+\sum_{\rm cyc}\bigl(C(x)+22\mathcal K(x,y,z)+\mathcal K(x,x,1)\bigr)
+   \le \frac1{800000} .
  \end{aligned}
 \end{equation}
 
+To relate this formula to the face transfer of Section~\ref{stars:bounds},
+start with a penalty $-(1+231\alpha/1600)\Delta(x)$ per edge and
+assign $\alpha(\Delta(x)+\Delta(y)+\Delta(z))/3200$ to each triangle.
+Each edge belongs to two faces of a quartet, so the four assignments
+sum to the excess term in Lemma~\ref{pair:price}. Each triangle occurs
+in 21 quartets. Thus, in the triple inequality scaled by 22, the
+assignment adds $22\cdot21\alpha/3200=231\alpha/1600$ to the coefficient
+of each excess, leaving $-\Delta(x)$ in $C(x)$.
+
 \paragraph{The sign check.}
-We floor each coefficient of $p_2,p_3$ to a multiple of $2^{-125}$ and add
-$\alpha(22\cdot962+3\cdot15)2^{-125}$ to the left side. Since the
-monomials have absolute value at most one, this covers both signs
-of error. The polynomial expansion by recurrence agrees exactly
-with the binomial expansion using all six permutations divided
-by two. The latter uses symmetry of $\mathcal K$ in its first two arguments.
-
 In each variable we use the closed intervals cut out by
-$-1,-.99,1/2,c$. Symmetry gives ten products, each with a polynomial $F$
-equal to the corrected left side minus the right side of
-\eqref{pair:triple}. On $[\ell,h]$ we substitute
-$(\ell s+ht)/(s+t)$ with $s,t\ge0$ and $s+t>0$, and we
-clear denominators to common degrees for $F,G$ in each pair of
-variables. The two resulting forms may be scaled by separate
-positive integers. Strictly negative coefficients of $G$ exclude
-a box, including its boundary. Otherwise we require all coefficients
-of $F+\lambda G$ to be nonpositive for some $\lambda\ge0$. This
-suffices because $G\ge0$ on the desired region. We try $\lambda=0$
-when possible. For each positive $F_i$ we require $G_i<0$, then take
-$\lambda=\max_{F_i>0}F_i/(-G_i)$ and check the remaining coefficients.
-If the tests fail, we subdivide one pair of variables by
-$(s,t)\mapsto(2s+t,t)$ and $(s,t)\mapsto(s,s+2t)$,
-whose images cover the two closed halves.
-
-Four products are excluded immediately. The integer trees for the other
-six have $11\,118$ nodes and $5\,562$ leaves. Of these leaves, $5\,498$
-pass the polynomial test and 64 are excluded by $G$. The ten
-trees in a separate 224-bit ball calculation have $1\,384$ nodes
-and 697 leaves, of which 565 pass and 132 are excluded.
+$-1,-.99,1/2,c$. On each such interval the terms $q_*b$ and $\Delta$ are
+affine, and symmetry reduces the check to the ten sorted products of
+intervals. Four of them contain no point with $G\ge0$. Indeed, two
+cosines at most $-.99$ force the third to be at least $2(.99)^2-1>c$.
+If one cosine is at most $-.99$, the sum of the corresponding vectors
+has length at most $\sqrt{.02}$, which rules out two other cosines
+at least $1/2$. These arguments apply even when $G=0$, since the
+three by three Gram matrix is positive semidefinite whenever its
+principal minors are nonnegative. On each of the other six products
+we map the intervals affinely
+to $[0,1]$ and expand the polynomial part in tensor Bernstein polynomials
+of degree 16 in each variable. These are nonnegative with sum one, so
+the largest coefficient bounds the polynomial on the box. We subdivide
+until the bound is at most $1/800000$, discarding subboxes that contain
+no point with $G\ge0$ by the tests of Section~\ref{stars:bounds}.
 
 \paragraph{Summation over the triples.}
 We now sum \eqref{pair:triple} over the $\binom{24}3=22\cdot92$ unordered
@@ -277,13 +255,16 @@ entry by the Gram matrix from $F_g$ preserves positivity. Thus
 these sums too are nonnegative.
 
 Every pair belongs to $\binom{22}2=231$ quartets. Using
-\eqref{pair:union} and Lemma~\ref{pair:price}, we obtain
+\eqref{pair:union} and Lemma~\ref{pair:price} on each of the
+$\binom{24}4=10626$ quartets, we obtain
 \[
  \begin{aligned}
  q_*\sum_{i<j} b(t_{ij})
-     &\le (1+231\alpha/1600)E+92/800000\\
-     &\le (1+231\alpha/1600)\,9/40000+92/800000
-         <.9452q_* .
+     &\le \Bigl(1+\frac{231\alpha}{1600}\Bigr)E+\frac{92}{800000}
+          +\frac{10626}{10^9}\\
+     &\le \Bigl(1+\frac{231\alpha}{1600}\Bigr)\frac9{40000}
+          +\frac{92}{800000}+\frac{10626}{10^9}
+         <q_* .
  \end{aligned}
 \]
 Two neighbors of one direction both having cosine below $-.99$
@@ -292,7 +273,7 @@ Hence the edges below $-.99$ form a matching of size $n\le12$.
 At the threshold itself the subtracted term in $b$ is zero. Since
 \[
       \sum_{i<j} b(t_{ij})
-          =12-n+100\sum_{\rm matched}(1+t_{ij})<.9452 ,
+          =12-n+100\sum_{\rm matched}(1+t_{ij})<1 ,
 \]
 we have $n=12$ and $\sum_{\rm matched}(1+t_{ij})<.01$.
 
@@ -311,20 +292,23 @@ and $z_i$ the normalized difference $u_i^+-u_i^-$. Then
 \]
 Consequently
 $M=\sum_i\lambda_i=\tfrac12\sum_{\rm matched}(1+t_{ij})<.005$.
-For $c_{ij}=z_i\cdot z_j$, we average the two endpoint dot products
-whose signs have product $\operatorname{sgn}(c_{ij})$, choosing
-either product at zero. The mixed terms cancel, giving
+For $i\ne j$ put $c_{ij}=z_i\cdot z_j$. We average
+$u_i^\epsilon\cdot u_j^{\epsilon'}$ over the two sign choices with
+$\epsilon\epsilon'=\operatorname{sgn}(c_{ij})$, taking either product
+when $c_{ij}=0$. The mixed terms cancel, giving
 \[
  a_i a_j |c_{ij}|\le \tfrac12-m_i\cdot m_j+E_{ij},\qquad
  E_{ij}=\frac{\delta_i^++\delta_i^-+\delta_j^++\delta_j^-}{8}.
 \]
 Thus $E_{ij}\le\sigma/8$ and $\sum_{i<j}E_{ij}=11\sigma/8$.
 
-For any scalar coordinate $b_i$ of $m_i$, the sum of
-$(-b_i b_j)_+$ over unordered pairs is the product of the positive
-sum and the absolute negative sum. This is at most
-$(\sum_i|b_i|)^2/4\le3\sum_i b_i^2$. Summing over coordinates gives
-$\sum_{i<j}(-m_i\cdot m_j)_+\le3M$. Moreover,
+To bound the negative inner products, we use
+\[
+ 4\sum_{i<j}(-m_i\cdot m_j)_+
+ =\sum_{i,j}|m_i\cdot m_j|-\Big|\sum_i m_i\Big|^2
+ \le\Big(\sum_i |m_i|\Big)^2\le12M .
+\]
+Moreover,
 $a_i a_j\ge\sqrt{1-M}>.997$, and rationalizing gives
 $1-a_i a_j\le.501(\lambda_i+\lambda_j)$. It follows that
 \[
@@ -356,7 +340,8 @@ Consequently
  T=\sum_{A\ge0}A(1-A)\ge0 .
  \end{aligned}
 \]
-For $H$ we use $\operatorname{tr}(G^2)\ge36^2/9$. Cancellation gives
+For $H$ we use $\operatorname{tr}(G^2)\ge36^2/9$, since $G$ has rank
+at most nine and trace 36. Cancellation gives
 \[
                      Y+H+T=L_-+Z_-<.119 .
 \]
@@ -376,40 +361,71 @@ The last expression increases in $Y$ on $[0,.119]$ and is below one at
 the right endpoint, so all degrees are three.
 
 \paragraph{The cliques.}
-Let $P$ be a rank-nine orthogonal projection whose range contains
-that of $G$. Write $G_0=3I-D_0$ and $W=G_0-4P$.
-Since $PG=G$ and $\operatorname{tr}G=36$, we have
+Take the coordinates of $h_i$ in an orthonormal basis of the traceless
+symmetric matrices as the rows of a matrix $B$, so that $G=BB^\top$.
+Write $G_0=3I-D_0$, $W=G_0-G=A-D_0$ and
 \[
-   \|G-4P\|_F^2=2H,\qquad
-   \|G-G_0\|_F^2\le2(T+Z_-).
+       X=\|B^\top B-4I\|_F,\qquad Z=\|W\|_F.
 \]
-The second bound uses $\min(a,1-a)^2\le a(1-a)$ on $[0,1]$.
-Thus $\|W\|_F^2\le4(H+T+Z_-)<.49$. In blocks for $P$ and $I-P$,
-the matrix $PW+WP-W$ keeps the two diagonal blocks with opposite
-signs and kills the others. It follows that
+Then
+\[
+ X^2=\operatorname{tr}(G^2)-8\operatorname{tr}(G)+144=2H,
+ \qquad Z^2\le2(T+Z_-),
+\]
+where the second bound uses $\min(a,1-a)^2\le a(1-a)$ on $[0,1]$.
+It follows that $(X+Z)^2\le2(X^2+Z^2)<.484$, so $X+Z<.7$.
+We have $\|B\|_{\rm op}^2\le4+X$ and
+$\|G-2I\|_{\rm op}\le2+X$ since $0\le G\le(4+X)I$. Expanding
+$G_0^2-4G_0$ as
+\[
+ B(B^\top B-4I)B^\top+(G-2I)W+W(G-2I)+W^2
+\]
+therefore gives
 \[
  \begin{aligned}
  \|D_0^2-2D_0-3I\|_F
    &=\|G_0^2-4G_0\|_F\\
-   &=\|W^2+4(PW+WP-W)\|_F<.49+2.8=3.29 .
+   &\le(4+X)X+2(2+X)Z+Z^2\\
+   &=4(X+Z)+(X+Z)^2<3.29 .
  \end{aligned}
 \]
 
-The integer matrix on the left has zero diagonal and zero row sums.
-On edges its entries count common neighbors minus two, and are therefore
-nonpositive because all degrees are three. Elsewhere they are
-nonnegative. The sum of absolute values on ordered edges is
-$72-6\,\#\{\text{triangles}\}$. If this sum is positive, it is at least
-six, and the same total must occur off the edges because the row sums
-vanish. Since the entries are integers, the squared Frobenius norm would
-then be at least twelve, contradicting $3.29^2<12$. Thus every adjacent
-pair has two common neighbors. Consequently the three neighbors of
-each vertex form a triangle and exhaust their degrees, and there are
-three disjoint four-cliques.
+Let $N[i]$ be the closed neighborhood of $i$ in the graph $D_0$, of size
+four. With $K=D_0+I$ we have $D_0^2-2D_0-3I=K^2-4K$, so its entry at
+$(i,j)$ is $|N[i]\cap N[j]|-4K_{ij}$. These integer entries vanish on
+the diagonal and have zero row sums, since $\sum_j|N[i]\cap N[j]|=16$.
+On an edge the entry is at most zero, with equality exactly when
+$N[i]=N[j]$. Call an edge unequal if $N[i]\ne N[j]$. Given such an edge,
+take $k\in N[i]\setminus N[j]$. Since $j\notin N[k]$, the edge $ik$
+is also unequal. Thus any row with an unequal edge has at least two
+negative entries. They contribute at least two to its sum of squares,
+and the positive integer entries contribute at least two more since
+the row sum is zero.
+
+Now each vertex $l\in N[i]$ lies on an unequal edge, either $li$ if
+$N[l]\ne N[i]$, or $lj$ otherwise. These four rows alone would give a
+squared Frobenius norm of at least 16, contradicting the upper bound
+$3.29^2<12$.
+Thus $N[i]=N[j]$ on every edge, and the closed neighborhoods are three
+disjoint four-cliques.
 
 \subsection{Orthogonal alignment}\label{pair:polar}
 We now replace one clique by an exact orthonormal basis and locate the
 other two relative to it.
+
+We will use the following observation twice. Given two finite lists
+$p_i,q_i$ of vectors in $\mathbb R^4$, apply an orthogonal
+transformation to the $p_i$ to minimize $\sum_i|p_i-q_i|^2$.
+Such a transformation exists by compactness.
+At a minimum the sum $\sum_i p_i\cdot q_i$ is maximal. If we now rotate
+the $p_i$ in the coordinate plane $(a,b)$ with cosine $C$ and sine $S$,
+the contribution from these two coordinates becomes $AC+BS$, where
+\[
+ A=\sum_i(p_{ia}q_{ia}+p_{ib}q_{ib}),\qquad
+ B=\sum_i(p_{ia}q_{ib}-p_{ib}q_{ia}).
+\]
+Its maximum $\sqrt{A^2+B^2}$ occurs at $(C,S)=(1,0)$, so $B=0$.
+Thus $\sum_i p_iq_i^\top$ is symmetric.
 
 For each clique we form the matrix with its four $z_i$ as rows. The
 sum over these three matrices of the squared Frobenius errors of
@@ -417,37 +433,55 @@ their row Grams from the identity is
 $\tfrac12\sum_{\rm edges}(1-A_{ij})\le T$, since $A_{ij}>.5$
 on edges. Hence one of these matrices, denoted $V$, satisfies
 $\|VV^\top-I\|_F^2\le T/3<.04$.
-Then $\|VV^\top-I\|_{\rm op}\le\|VV^\top-I\|_F<.2$, so the
-squared singular values of $V$ exceed $.8$. The orthogonal polar
-factor $R_0$ of $V$ therefore satisfies
-\[
-                \|V-R_0\|_F^2\le
-                 \frac{.04}{(1+\sqrt{.8})^2}<.0112 .
-\]
-Indeed, for a singular value $s$ we divide $s^2-1$ by $s+1$ before
-squaring. We stack the remaining two matrices to form $B_0$.
-Each has squared operator norm at most $1+\sqrt{.119}$, so
-$\|B_0\|_{\rm op}^2\le2(1+\sqrt{.119})<2.70$.
 
-Across cliques we have $A_{ij}\le.5$, which gives
+Choose coordinates to minimize $f=\|V-I\|_F$. The observation above,
+applied to the four rows and the standard basis, shows that $V$ is
+symmetric. Reflection across the hyperplane perpendicular to a unit
+vector $x$ changes $f^2$ by $4x^\top Vx$, so $V$ is positive semidefinite.
+Hence $|(V+I)x|\ge |x|$ for all $x$. Applying this to the columns of
+$V-I$ gives $f\le\|V^2-I\|_F<.2$. Now
+\[
+ 2f=\|V^2-I-(V-I)^2\|_F<.2+f^2,
+\]
+so $f<.1058$ and $f^2<.0112$.
+
+We stack the remaining two matrices to form $B_0$. For any unit vector
+$x$ we have
+\[
+ 4\sum_{i=1}^{12}(z_i\cdot x)^2-12
+ =\left\langle\sum_i h_i,2xx^\top-I_4/2\right\rangle_F
+ \le\sqrt{6Y}<1 .
+\]
+Thus $|B_0x|^2+|Vx|^2\le3.25$. Since $\|V^2-I\|_{\rm op}<.2$,
+we have $|Vx|^2>.8$ and $\|B_0\|_{\rm op}^2\le2.5$. In particular,
+\[
+       \|B_0(I-V)^\top\|_F^2\le2.5\cdot.0112=.028 .
+\]
+
+Across cliques we have $A_{ij}\le.5$, so $|c_{ij}|\ge.35$ and
 \[
  (|c_{ij}|-.5)^2=\frac{A_{ij}^2}{(4|c_{ij}|+2)^2}
-                \le\frac{A_{ij}^2}{(2+\sqrt2)^2}.
+                \le\frac{A_{ij}^2}{11.56}.
 \]
 For $0\le A\le.5$ we have $A^2\le A(1-A)$. Thus, with $S$ equal
 to half the entrywise sign matrix of $B_0V^\top$,
 \[
         \|B_0 V^\top-S\|_F^2
-                  \le\frac{T+Z_-}{(2+\sqrt2)^2}<.0104 .
+                  \le\frac{T+Z_-}{11.56}<.0105 .
 \]
-We assign the rows of $R_0$ to the first clique and those of $SR_0$ to
+Adding the two errors entrywise and using
+$(a+b)^2\le1.6 a^2+(8/3)b^2$ gives
+\[
+       \|B_0-S\|_F^2
+          \le1.6\cdot.028+(8/3)\cdot.0105<.073 .
+\]
+We assign the standard basis to the first clique and the rows of $S$ to
 the others. These unit vectors $z_i^0$ satisfy
 \[
  \begin{aligned}
  \sum_i |z_i-z_i^0|^2
-   &=\|V-R_0\|_F^2+\|B_0R_0^\top-S\|_F^2\\
-   &\le .0112+
-       \left(\sqrt{2.70\cdot.0112}+\sqrt{.0104}\right)^2<.088 .
+   &=\|V-I\|_F^2+\|B_0-S\|_F^2\\
+   &< .0112+.073<.088 .
  \end{aligned}
 \]
 
@@ -463,95 +497,132 @@ to the normalized roots of $D_4$.
 
 \subsection{The tangent inequality}\label{pair:tangent}
 The alignment bounds the total squared error by a constant. To improve
-this to $4\sigma^2$, we use a quadratic inequality for tangent vectors
+this to $100\sigma^2$, we use a quadratic inequality for tangent vectors
 at the roots.
 
-Write $R_i=\sqrt2\,v_i$ for the 24 roots in standard coordinates.
-Call $\{i,j\}$ an edge if $R_i\cdot R_j=1$. Given tangent vectors
-$t_i\perp v_i$, let $t_\perp$ be the component of the array $t$
-orthogonal to all arrays $(Av_i)_i$ with $A^\top=-A$.
-We use the following explicit form of the rigidity estimate, whose
-integer weights come from Tomar's certificate \cite{Tomar}.
+Write $R_i=\sqrt2\,v_i$ for the 24 roots in standard coordinates, so
+that $R_i\in\mathbb Z^4$ and $|R_i|^2=2$. Call $\{i,j\}$ an edge if
+$R_i\cdot R_j=1$. Each root lies on eight edges, and $\bar\imath$
+denotes the label of $-R_i$. We say that vectors $z_i$ are stationary if
+$\sum_i z_i v_i^\top$ is a symmetric matrix.
 
 \begin{lemma}[Infinitesimal rigidity]\label{pair:infinitesimal}
-If $\eta_i\ge0$ and
+Let $z_i\perp v_i$ be stationary, and let $\eta_i\ge0$ satisfy
 \[
-          t_i\cdot v_j+v_i\cdot t_j\le (\eta_i+\eta_j)/2
-                   \qquad\text{on every edge},
+          2(z_i\cdot v_j+v_i\cdot z_j)\le \eta_i+\eta_j
+                   \qquad\text{on every edge}.
 \]
-then $\|t_\perp\|^2\le(191/100)(\sum_i\eta_i)^2$.
+Then $\sum_i|z_i|^2\le(17/8)(\sum_i\eta_i)^2$.
 \end{lemma}
 
 \begin{proof}
-We compare the two sides as quadratic forms in the variables
-$x=(\eta,b)\in\mathbb R^{24+96}$ with $b_i\in\mathbb R^4$.
-Set $p_i=2b_i-(b_i\cdot R_i)R_i$. This gives any array
-$p_i=\sqrt2\,t_i$ of interest by taking $b_i=p_i/2$.
-Define $D$ by its 120 components
+Put $p_i=\sqrt2\,z_i$, so that $p_i\perp R_i$ and the edge condition
+reads $R_j\cdot p_i+R_i\cdot p_j\le\eta_i+\eta_j$. To each root we attach
+nine oriented rows, indexed by $j=i$ and by the eight $j$ with
+$R_i\cdot R_j=1$. The row $(i,j)$ has the integer column
+\[
+ c_{ij}=\bigl((R_i\cdot R_j)R_i-2R_j,\;2\bigr)\in\mathbb Z^5 .
+\]
+Its value on $(p_i,\eta_i)$ is $g(i,j)=2(\eta_i-R_j\cdot p_i)$, since
+$p_i\perp R_i$. The reversal of the row $(i,j)$ is $(j,i)$, and each
+singleton row is its own reversal. By hypothesis,
+\begin{equation}\label{pair:rowsign}
+ g(i,j)+g(j,i)\ge0\quad\text{for every row}.
+\end{equation}
+
+The 24 singletons and 96 edges give 120 unoriented rows. We define a
+matrix $\Pi$ on these rows with entries in $\{0,\ldots,24\}$. For
+oriented rows $d,e$, let $(x,y)$ and $(u,w)$ be their pairs of roots,
+repeating the root for a singleton. Put
+\[
+ (a,b,c,h)=(x\cdot u,x\cdot w,y\cdot u,y\cdot w),\qquad
+ n=[x=y]+[u=w],
+\]
+and set $s=a+b+c+h$, $p=ah+bc$ and $q=a^2+b^2+c^2+h^2$.
+We set $\Pi_{d,e}=0$ except for the seven tuples in the following table.
+\[
+ \begin{array}{rrrr@{\qquad}r}
+ n&s&p&q&\Pi_{d,e}\\ \midrule
+ 1& 4& 2& 4&24\\
+ 0&-6& 5&10&18\\
+ 0&-3&-1& 7&17\\
+ 0& 3&-1& 7&11\\
+ 0& 2& 1& 2& 3\\
+ 0&-2& 1& 2& 3\\
+ 0& 0&-1& 2& 2
+ \end{array}
+\]
+Interchanging the rows or reversing either one preserves $n,s,p,q$.
+Thus $\Pi$ is symmetric and $\Pi_{d,e}$ is unchanged when $d$ or $e$
+is reversed. For each pair of roots $i,k$ it satisfies the identity of
+$5\times5$ integer matrices
+\begin{equation}\label{pair:block}
+ \sum_{j,l}\Pi_{(i,j),(k,l)}\,c_{ij}c_{kl}^\top=
+ \begin{pmatrix}
+ T_{ik}&0\\
+ 0&4\kappa(i,k)
+ \end{pmatrix},
+\end{equation}
+where
+\[
+ T_{ik}=8\bigl((R_i\cdot R_k)I-R_kR_i^\top\bigr)-[i=k]\,96(2I-R_iR_i^\top)
+\]
+and $\kappa(i,k)$ is $88$ if $i=k$, $280$ if $k=\bar\imath$, and
+$204$, $84$ or $56$ if $R_i\cdot R_k$ is $1$, $-1$ or $0$, respectively.
+
+Five pairs of roots suffice to check \eqref{pair:block}. An orthogonal
+map $U$ permuting the roots permutes the rows and preserves $\Pi$ and
+$\kappa$ by invariance of inner products. It sends $c_{ij}$ to
+$\operatorname{diag}(U,1)c_{ij}$ and $T_{ik}$ to $UT_{ik}U^\top$, so
+it conjugates both sides by $\operatorname{diag}(U,1)$. Signed coordinate
+permutations relate any two pairs with the same inner product, except
+that orthogonal roots can have equal or disjoint supports. The reflection
+$I-J/2$, where $J$ is the matrix of ones, joins these cases. It fixes
+$e_1-e_2$ and sends $e_1+e_2$ to $-e_3-e_4$, and likewise for all
+coordinate permutations. With $R_i=e_1+e_2$, summing the $9^2$ terms gives
+\eqref{pair:block} for $R_k=R_i,-R_i,e_1+e_3,-e_1+e_3,e_1-e_2$.
+Lean checks all $24^2$ pairs directly.
+
+First, we show that $\sum\Pi_{d,e}\,g(d)g(e)\ge0$, summed over all rows
+$d,e$. Put $f(d)=\sum_e\Pi_{d,e}g(e)$. Since $\Pi$ is invariant under
+reversal of $e$, $f(d)$ is half the sum of
+$\Pi_{d,e}(g(e)+g(\bar e))$, where $\bar e$ is the reversal of $e$. Thus
+$f(d)\ge0$ by \eqref{pair:rowsign}. Similarly, $f(\bar d)=f(d)$, so
+$\sum_d f(d)g(d)$ is half of $\sum_d f(d)(g(d)+g(\bar d))\ge0$.
+
+Next, we contract \eqref{pair:block} with $(p_i,\eta_i)$ and
+$(p_k,\eta_k)$ and sum over $i,k$. Since $p_i\perp R_i$, this gives
 \[
  \begin{aligned}
- (Dx)_{\{i,j\}}&=\eta_i+\eta_j-p_i\cdot R_j-R_i\cdot p_j
-                                        &&\text{on the 96 edges},\\
- (Dx)_{\{i\}}&=2\eta_i                     &&\text{at the 24 vertices}.
+ 0\le{}&4\sum_{i,k}\kappa(i,k)\eta_i\eta_k-192\sum_i|p_i|^2\\
+       &+8\sum_{i,k}\bigl((R_i\cdot R_k)(p_i\cdot p_k)
+                                  -(R_k\cdot p_i)(R_i\cdot p_k)\bigr).
  \end{aligned}
 \]
-By hypothesis all these components are nonnegative. Let $G,J$ be the
-symmetric matrices with $x^\top Gx=\sum_i|p_i|^2$ and
-$x^\top Jx=(\sum_i\eta_i)^2$. Let $Px$ give the six inner products
-of $p$ with the arrays $(A R_i)_i$ for
-$A=e_a e_b^\top-e_b e_a^\top$, $1\le a<b\le4$.
-These arrays are orthogonal with squared norm 24 since
-$\sum_iR_i R_i^\top=12I$. Hence
-\[
-                \|t_\perp\|^2=x^\top(G/2-P^\top P/48)x .
-\]
-
-For each pair of row labels $S,T$ of $D$, we take the lexicographically
-least list of $R_i\cdot R_j$ for $i\in S$, $j\in T$ in row order,
-allowing both orders of each edge and interchange of $S,T$.
-We define $M_{S,T}$ by the following table, with all unlisted values zero.
-\[
-\begin{array}{lr@{\qquad}lr}
- \toprule
- \text{List}&\text{Weight}&\text{List}&\text{Weight}\\
- \midrule
- (-1)&7531369&(-1,-1,0,1)&35876\\
- (0)&13104866&(-1,0,0,-1)&1325415\\
- (-1,-1)&71751&(-1,0,0,1)&835947\\
- (1,1)&5087436&(-1,1,1,2)&4597968\\
- (-2,-1,-1,-2)&7452289&(0,1,1,0)&1254178\\
- (-2,-1,-1,1)&7034059&&\\
- \bottomrule
-\end{array}
-\]
-The 27 distinct lists give 2424 nonzero entries on and above the
-diagonal. Exact integer arithmetic on the symmetric matrix
-\[
-       N=229200000J-60000000G+2500000P^\top P-3D^\top M D
-\]
-gives nonnegative coefficients in $\det(XI+N)$, with a zero of
-order 30 at $X=0$. A negative eigenvalue of $N$ would give a positive
-root of this polynomial, so $N$ is positive semidefinite. Since $M$ is
-entrywise nonnegative, $(Dx)^\top M(Dx)\ge0$ on the required vectors.
-Adding back this term with coefficient three and dividing by
-$120000000$ proves the lemma.
+With $S=\sum_ip_iR_i^\top$ the last sum is
+$\operatorname{tr}(S^\top S)-\operatorname{tr}(S^2)$, which vanishes
+because $S$ is symmetric by stationarity. For the first sum, note that
+$\kappa(i,k)\le204+76[k=\bar\imath]-116[i=k]$ and
+$\sum_i\eta_i\eta_{\bar\imath}\le\sum_i\eta_i^2$. Since $\eta\ge0$, it
+follows that $\sum_{i,k}\kappa(i,k)\eta_i\eta_k\le204(\sum_i\eta_i)^2$.
+Hence $192\sum_i|p_i|^2\le816(\sum_i\eta_i)^2$, and
+$\sum_i|z_i|^2=\frac12\sum_i|p_i|^2\le\frac{17}8(\sum_i\eta_i)^2$.
 \end{proof}
 
 \begin{proof}[Proof of Proposition~\ref{pair:statement}]
-We minimize $y=\sum_i|u_i-v_i|^2$ over orthogonal alignments and
-labelings. A minimum exists by compactness, and $y<.187$ by the
-alignment in Section~\ref{pair:polar}. We work in the minimizing root
-basis and put
+We minimize $y=\sum_i|u_i-v_i|^2$ over orthogonal alignments, with the
+labeling of Section~\ref{pair:polar} fixed. By that section $y<.187$
+and $\sum_i u_iv_i^\top$ is symmetric in the minimizing basis. Put
 \[
-      x_i=u_i-v_i,\qquad q_i=|x_i|^2,\qquad t_i=x_i+q_i v_i/2.
+      x_i=u_i-v_i,\qquad q_i=|x_i|^2,\qquad z_i=x_i+q_i v_i/2.
 \]
-Since $v_i\cdot x_i=-q_i/2$, the $t_i$ are tangent vectors.
-Differentiating the objective along rotations with the labeling
-fixed gives $\sum_i x_i\cdot Av_i=0$ for every skew matrix $A$.
-Hence $t_\perp=t$. On edges,
+Since $v_i\cdot x_i=-q_i/2$, we have $z_i\perp v_i$ and
+$|z_i|^2=q_i-q_i^2/4$. The vectors $z_i$ are stationary, since
+$z_iv_i^\top$ differs from $u_iv_i^\top$ by a multiple of
+$v_iv_i^\top$. On edges,
 \[
  \begin{aligned}
- t_i\cdot v_j+v_i\cdot t_j
+ z_i\cdot v_j+v_i\cdot z_j
    &=u_i\cdot u_j-1/2-x_i\cdot x_j+(q_i+q_j)/4\\
    &\le(\delta_i+\delta_j)/4+3(q_i+q_j)/4 .
  \end{aligned}
@@ -559,10 +630,10 @@ Hence $t_\perp=t$. On edges,
 Thus Lemma~\ref{pair:infinitesimal} with
 $\eta_i=(\delta_i+3q_i)/2$ gives
 \[
- y-y^2/4\le\sum_i(q_i-q_i^2/4)=\|t\|^2
-                       \le\frac{191}{100}\left(\frac{\sigma+3y}{2}\right)^2 .
+ y-y^2/4\le\sum_i|z_i|^2\le\frac{17}8\left(\frac{\sigma+3y}{2}\right)^2
+ \le\frac{9}{16}(\sigma+3y)^2 .
 \]
-Equivalently, $(400-1146\sigma-1819y)y\le191\sigma^2$.
-The parenthesis exceeds 59 for $\sigma\le10^{-4}$ and
-$y<.187$, so $y\le4\sigma^2$ as claimed.
+Rearranging gives $y(16-85y-54\sigma)\le9\sigma^2$. For $y\le.187$
+and $\sigma<10^{-4}$ the parenthesis is at least $.09$, so
+$y\le100\sigma^2$ as claimed.
 \end{proof}

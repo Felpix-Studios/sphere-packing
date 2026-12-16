@@ -1,0 +1,705 @@
+name = "d4packing"
+version = "1.0.0"
+defaultTargets = ["SpherePacking"]
+moreLeanArgs = ["-j1", "-s65536"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+# The first two targets check just the statements. SpherePacking imports the proofs.
+
+[[lean_lib]]
+name = "EndStatement"
+moreLeanArgs = ["-DElab.async=false"]
+
+[[lean_lib]]
+name = "PaperStatements"
+moreLeanArgs = ["-DElab.async=false"]
+
+[[lean_lib]]
+name = "SpherePacking"
+moreLeanArgs = ["-DElab.async=false"]
+
+[[input_file]]
+name = "inputSpinII"
+path = "SpherePacking/Spinors/SpinII.coeff"
+
+[[input_file]]
+name = "inputSpinMass"
+path = "SpherePacking/Spinors/SpinMass.coeff"
+
+[[input_file]]
+name = "inputSpinMatch"
+path = "SpherePacking/Spinors/SpinMatch.coeff"
+
+[[input_file]]
+name = "inputSpinU"
+path = "SpherePacking/Spinors/SpinU.coeff"
+
+[[input_file]]
+name = "inputCountQuartetIIDet4"
+path = "SpherePacking/Gram/data/gram/CountQuartetIIDet4.matrix"
+
+[[input_file]]
+name = "inputCountQuartetIIEm1"
+path = "SpherePacking/Gram/data/gram/CountQuartetIIEm1.matrix"
+
+[[input_file]]
+name = "inputCountQuartetIIEs1"
+path = "SpherePacking/Gram/data/gram/CountQuartetIIEs1.matrix"
+
+[[input_file]]
+name = "inputCountQuartetIIEs2"
+path = "SpherePacking/Gram/data/gram/CountQuartetIIEs2.matrix"
+
+[[input_file]]
+name = "inputCountQuartetIIOne"
+path = "SpherePacking/Gram/data/gram/CountQuartetIIOne.matrix"
+
+[[input_file]]
+name = "inputCountQuartetMassDet4"
+path = "SpherePacking/Gram/data/gram/CountQuartetMassDet4.matrix"
+
+[[input_file]]
+name = "inputCountQuartetMassEm1"
+path = "SpherePacking/Gram/data/gram/CountQuartetMassEm1.matrix"
+
+[[input_file]]
+name = "inputCountQuartetMassEs1"
+path = "SpherePacking/Gram/data/gram/CountQuartetMassEs1.matrix"
+
+[[input_file]]
+name = "inputCountQuartetMassEs2"
+path = "SpherePacking/Gram/data/gram/CountQuartetMassEs2.matrix"
+
+[[input_file]]
+name = "inputCountQuartetMassOne"
+path = "SpherePacking/Gram/data/gram/CountQuartetMassOne.matrix"
+
+[[input_file]]
+name = "inputCountQuartetUDet4"
+path = "SpherePacking/Gram/data/gram/CountQuartetUDet4.matrix"
+
+[[input_file]]
+name = "inputCountQuartetUEm1"
+path = "SpherePacking/Gram/data/gram/CountQuartetUEm1.matrix"
+
+[[input_file]]
+name = "inputCountQuartetUEs1"
+path = "SpherePacking/Gram/data/gram/CountQuartetUEs1.matrix"
+
+[[input_file]]
+name = "inputCountQuartetUEs2"
+path = "SpherePacking/Gram/data/gram/CountQuartetUEs2.matrix"
+
+[[input_file]]
+name = "inputCountQuartetUOne"
+path = "SpherePacking/Gram/data/gram/CountQuartetUOne.matrix"
+
+[[input_file]]
+name = "inputCreditSet1"
+path = "SpherePacking/Gram/data/gram/CreditSet1.matrix"
+
+[[input_file]]
+name = "inputCreditSet10"
+path = "SpherePacking/Gram/data/gram/CreditSet10.matrix"
+
+[[input_file]]
+name = "inputCreditSet11"
+path = "SpherePacking/Gram/data/gram/CreditSet11.matrix"
+
+[[input_file]]
+name = "inputCreditSet2"
+path = "SpherePacking/Gram/data/gram/CreditSet2.matrix"
+
+[[input_file]]
+name = "inputCreditSet3"
+path = "SpherePacking/Gram/data/gram/CreditSet3.matrix"
+
+[[input_file]]
+name = "inputCreditSet4"
+path = "SpherePacking/Gram/data/gram/CreditSet4.matrix"
+
+[[input_file]]
+name = "inputCreditSet5"
+path = "SpherePacking/Gram/data/gram/CreditSet5.matrix"
+
+[[input_file]]
+name = "inputCreditSet6"
+path = "SpherePacking/Gram/data/gram/CreditSet6.matrix"
+
+[[input_file]]
+name = "inputCreditSet7"
+path = "SpherePacking/Gram/data/gram/CreditSet7.matrix"
+
+[[input_file]]
+name = "inputCreditSet8"
+path = "SpherePacking/Gram/data/gram/CreditSet8.matrix"
+
+[[input_file]]
+name = "inputCreditSet9"
+path = "SpherePacking/Gram/data/gram/CreditSet9.matrix"
+
+# Each library lists the bare module names in its source directory.
+# Serial groups also disable asynchronous elaboration.
+
+[[lean_lib]]
+name = "D4AngularRigidity"
+srcDir = "SpherePacking/AngularRigidity"
+roots = [
+  "LineAssign", "LineBest", "LineBound", "LineClique", "LineCost", "LineCov", "LineCross",
+  "LineDebt", "LineEndpoints", "LineFrame", "LineGeometry", "LineLift", "LineMatch",
+  "LineNorm", "LineOperator", "LinePairs", "LinePolar", "LineProduct", "LineResidual",
+  "LineRound", "LineShell", "PinAlignment", "PinAmbient", "PinBlock", "PinChecks", "PinDirect",
+  "PinFinite", "PinHull", "PinPositive", "PinRows", "PinTangent",
+]
+
+[[lean_lib]]
+name = "D4Bernstein"
+srcDir = "SpherePacking/Bernstein"
+roots = [
+  "BernAxis", "BernBlock", "BernCharge011", "BernCharge011Proof", "BernCharge012",
+  "BernCharge012Proof", "BernCharge111", "BernCharge111Proof", "BernCharge112",
+  "BernCharge112Proof", "BernCharge122", "BernCharge122Proof", "BernCharge222",
+  "BernCharge222Proof", "BernCheck", "BernCheckProof", "BernFaces", "BernLanes", "BernPack",
+  "BernPackProof", "BernProof", "BernRegion", "BernStage", "BernTree", "BernValue", "BernWide",
+  "CornerFace", "CornerInequality", "CornerModel", "CountPureBernII", "CountPureBernU",
+  "CountPureForms", "CountPureScalarII", "CountPureScalarU", "CountPureSigns", "CountQ",
+  "CountQBasis", "CountQBasisSound", "CountQPass", "CountQSound", "CountQTab",
+]
+
+[[lean_lib]]
+name = "D4BernsteinSerial"
+srcDir = "SpherePacking/Bernstein"
+moreLeanArgs = ["-DElab.async=false"]
+roots = [
+  "CornerBern0", "CornerBern1", "CornerBern2", "CornerBern3", "CornerBox0", "CornerBox1",
+  "CornerBox2", "CornerBox3", "CornerChunkOpp00", "CornerChunkOpp10", "CornerChunkRow00",
+  "CornerChunkRow01", "CornerChunkRow02", "CornerChunkRow03", "CornerChunkRow04",
+  "CornerChunkRow10", "CornerChunkRow11", "CornerChunkRow12", "CornerChunkRow13",
+  "CornerChunkRow14", "CornerChunkRow20", "CornerChunkRow21", "CornerChunkRow22",
+  "CornerChunkRow23", "CornerChunkRow24", "CornerChunkRow30", "CornerChunkRow31",
+  "CornerChunkRow32", "CornerChunkRow33", "CornerChunkRow34", "CornerPiece000",
+  "CornerPiece001", "CornerPiece010", "CornerPiece011", "CornerPiece100", "CornerPiece101",
+  "CornerPiece110", "CornerPiece111", "CornerRow0", "CornerRow1", "CornerRow2", "CornerRow3",
+  "CornerSOSOpp0", "CornerSOSOpp1", "CornerSOSRow0", "CornerSOSRow1", "CornerSOSRow2",
+  "CornerSOSRow3", "CountPureBoundII", "CountPureBoundU", "CountPureFaceII", "CountPureFaceU",
+  "CountPureFinishII", "CountPureFinishU", "CountPureMatchII", "CountPureMatchU",
+  "CountPurePieceII", "CountPurePieceU", "CountQFace",
+]
+
+[[lean_lib]]
+name = "D4CellInequalities"
+srcDir = "SpherePacking/CellInequalities"
+roots = [
+  "AverageChord", "AverageMoments", "AverageNested", "AverageSum", "AverageTransfer",
+  "AverageWeights", "CellSigns", "ConeCharts", "ConeForm", "ConePolar", "ConeRadial",
+  "ConeRegions", "ConeSlices", "ConeVolume", "ContactAverage", "ContactComparison",
+  "ContactKernel", "ContactSigns", "FanApertures", "FanFrame", "FanPartition", "FanScore",
+  "FiveSiteBound", "FiveSiteSigns", "FlagChain", "FlagPair", "FlagPairCharge",
+  "FlagPairIntegral", "FlagPairMetric", "FlagPairProof", "FlagPairWeight", "FlagResize",
+  "FlagScalar", "FlagSlices", "FourSiteBound", "FourSiteSigns", "LowerArctan", "LowerAxis",
+  "LowerBand", "LowerCap", "LowerCells", "LowerCone", "LowerConeModel", "LowerEdges",
+  "LowerFrame", "LowerFubini", "LowerIntegral", "LowerMiddle", "LowerPair", "LowerPositive",
+  "LowerSigns", "LowerSingleton", "LowerSlice", "LowerTriangle", "LowerVertex",
+  "LowerVertexRay", "LowerWedgeBody", "LowerWedgeFrame", "LowerWedgeModel", "LowerWedgeNormal",
+  "PiBounds", "PolyBi", "PolyBiData", "PolyBiSigns", "PolyBiSound", "PolyCore", "PolyCube",
+  "PolyCubeD0", "PolyCubeD1", "PolyCubeD2", "PolyCubeD3", "PolyCubeD4", "PolyCubeD5",
+  "PolyCubeSigns", "PolyCubeSound", "PolyExpr", "PolyExprSound", "PolyLow", "PolyReal",
+  "PolyTables", "PolyUni", "PolyUniData", "PolyUniSigns", "PolyUniSound", "PyramidFlags",
+  "RegularAngles", "RegularFlag", "RegularGram", "ScalarAssembly", "ScalarAverages",
+  "ScalarComparison", "ScalarIntegrate", "ScalarKernel", "ScalarMain", "ScalarMainSign",
+  "ScalarMean", "ScalarMoments", "ScalarScore", "SplitAngle", "SplitBody", "SplitFrames",
+  "SplitMove", "SplitPair", "SplitPartition", "SplitScore", "StretchChecked",
+  "StretchComparison", "StretchIntegral", "StretchLower", "StretchVertex", "StretchWeight",
+]
+
+[[lean_lib]]
+name = "D4Density"
+srcDir = "SpherePacking/Density"
+roots = [
+  "D4Attainment", "D4Cubes", "D4Grid", "D4Rigidity", "DFourRotation", "DensityAssembly",
+  "DensityAttained", "FinitePatch", "PackingWindow", "PeriodicPatch", "PeriodicRigidity",
+  "RootWalk", "Window", "WindowLimit", "WindowLower",
+]
+
+[[lean_lib]]
+name = "D4Geometry"
+srcDir = "SpherePacking/Geometry"
+roots = [
+  "Account", "AngleLimit", "AngleScale", "AngleSum", "ApexCone", "ApexIdentity",
+  "BallProportion", "BarycentricCone", "CellAngles", "CellCentre", "CellCongruence",
+  "CellDual", "CellLabel", "CellObtuse", "CellPartition", "CellRay", "CellSupport",
+  "CellTransport", "Dihedral", "DistanceShape", "FourDouble", "FourNormals", "GramAngles",
+  "GramAverage", "GramInverse", "GramScore", "GramSigns", "LabelledPoints", "LabelledScore",
+  "OpenSimplex", "PhysicalEdges", "PyramidFrame", "ScoreTables", "SectorAccount",
+  "SectorEndpoint", "SectorMeasurable", "SectorReflection", "SectorScale", "SimplexVolume",
+  "SphereGram", "StandardVolume", "WedgeAngle", "WedgeSplit",
+]
+
+[[lean_lib]]
+name = "D4Gram"
+srcDir = "SpherePacking/Gram"
+needs = [
+  "inputCountQuartetIIDet4", "inputCountQuartetIIEm1", "inputCountQuartetIIEs1",
+  "inputCountQuartetIIEs2", "inputCountQuartetIIOne", "inputCountQuartetMassDet4",
+  "inputCountQuartetMassEm1", "inputCountQuartetMassEs1", "inputCountQuartetMassEs2",
+  "inputCountQuartetMassOne", "inputCountQuartetUDet4", "inputCountQuartetUEm1",
+  "inputCountQuartetUEs1", "inputCountQuartetUEs2", "inputCountQuartetUOne", "inputCreditSet1",
+  "inputCreditSet10", "inputCreditSet11", "inputCreditSet2", "inputCreditSet3",
+  "inputCreditSet4", "inputCreditSet5", "inputCreditSet6", "inputCreditSet7",
+  "inputCreditSet8", "inputCreditSet9",
+]
+roots = [
+  "CountGram", "CountGramCalc", "CountGramDataIIDet4", "CountGramDataIIEm1",
+  "CountGramDataIIEs1", "CountGramDataIIEs2", "CountGramDataIIOne", "CountGramDataMassDet4",
+  "CountGramDataMassEm1", "CountGramDataMassEs1", "CountGramDataMassEs2",
+  "CountGramDataMassOne", "CountGramDataUDet4", "CountGramDataUEm1", "CountGramDataUEs1",
+  "CountGramDataUEs2", "CountGramDataUOne", "CountGramDigits", "CountGramEntry",
+  "CountGramLit", "CountGramRead", "CountGramRootsIIDet4", "CountGramRootsIIEm1",
+  "CountGramRootsIIEs1", "CountGramRootsIIEs2", "CountGramRootsIIOne",
+  "CountGramRootsMassDet4", "CountGramRootsMassEm1", "CountGramRootsMassEs1",
+  "CountGramRootsMassEs2", "CountGramRootsMassOne", "CountGramRootsUDet4",
+  "CountGramRootsUEm1", "CountGramRootsUEs1", "CountGramRootsUEs2", "CountGramRootsUOne",
+  "CountGramSeedIIDet4", "CountGramSeedIIEm1", "CountGramSeedIIEs1", "CountGramSeedIIEs2",
+  "CountGramSeedIIOne", "CountGramSeedMassDet4", "CountGramSeedMassEm1",
+  "CountGramSeedMassEs1", "CountGramSeedMassEs2", "CountGramSeedMassOne", "CountGramSeedUDet4",
+  "CountGramSeedUEm1", "CountGramSeedUEs1", "CountGramSeedUEs2", "CountGramSeedUOne",
+  "CountGramSound", "CountGramSpin", "CountGramStepsIIDet4_00", "CountGramStepsIIEm1_00",
+  "CountGramStepsIIEs1_00", "CountGramStepsIIEs1_01", "CountGramStepsIIEs1_02",
+  "CountGramStepsIIEs2_00", "CountGramStepsIIOne_00", "CountGramStepsIIOne_01",
+  "CountGramStepsIIOne_02", "CountGramStepsIIOne_03", "CountGramStepsIIOne_04",
+  "CountGramStepsIIOne_05", "CountGramStepsIIOne_06", "CountGramStepsMassDet4_00",
+  "CountGramStepsMassEm1_00", "CountGramStepsMassEs1_00", "CountGramStepsMassEs1_01",
+  "CountGramStepsMassEs1_02", "CountGramStepsMassEs2_00", "CountGramStepsMassOne_00",
+  "CountGramStepsMassOne_01", "CountGramStepsMassOne_02", "CountGramStepsMassOne_03",
+  "CountGramStepsMassOne_04", "CountGramStepsMassOne_05", "CountGramStepsMassOne_06",
+  "CountGramStepsUDet4_00", "CountGramStepsUEm1_00", "CountGramStepsUEs1_00",
+  "CountGramStepsUEs1_01", "CountGramStepsUEs1_02", "CountGramStepsUEs2_00",
+  "CountGramStepsUOne_00", "CountGramStepsUOne_01", "CountGramStepsUOne_02",
+  "CountGramStepsUOne_03", "CountGramStepsUOne_04", "CountGramStepsUOne_05",
+  "CountGramStepsUOne_06", "CreditGramCalc", "CreditGramFast", "CreditGramPositive",
+  "CreditMatrixLit", "CreditMatrixSet10G0Small", "CreditMatrixSet10G1Small",
+  "CreditMatrixSet10G2Small", "CreditMatrixSet10G3Small", "CreditMatrixSet10G4Small",
+  "CreditMatrixSet11G0Small", "CreditMatrixSet11G1Small", "CreditMatrixSet11G2Small",
+  "CreditMatrixSet1G0Small", "CreditMatrixSet1G1", "CreditMatrixSet1G1B0",
+  "CreditMatrixSet1G1B13", "CreditMatrixSet1G1B26", "CreditMatrixSet1G1B39",
+  "CreditMatrixSet1G1B52", "CreditMatrixSet1G1B65", "CreditMatrixSet1G2",
+  "CreditMatrixSet1G2B0", "CreditMatrixSet1G2B18", "CreditMatrixSet1G2B27",
+  "CreditMatrixSet1G2B36", "CreditMatrixSet1G2B45", "CreditMatrixSet1G2B54",
+  "CreditMatrixSet1G2B63", "CreditMatrixSet1G2B72", "CreditMatrixSet1G2B81",
+  "CreditMatrixSet1G2B9", "CreditMatrixSet1G2B90", "CreditMatrixSet1G3",
+  "CreditMatrixSet1G3B0", "CreditMatrixSet1G3B15", "CreditMatrixSet1G3B30",
+  "CreditMatrixSet1G3B45", "CreditMatrixSet1G3B60", "CreditMatrixSet1G4",
+  "CreditMatrixSet1G4B0", "CreditMatrixSet1G4B28", "CreditMatrixSet2G0Small",
+  "CreditMatrixSet2G1Small", "CreditMatrixSet2G2Small", "CreditMatrixSet2G3Small",
+  "CreditMatrixSet2G4Small", "CreditMatrixSet3G0Small", "CreditMatrixSet3G1",
+  "CreditMatrixSet3G1B0", "CreditMatrixSet3G1B28", "CreditMatrixSet3G2",
+  "CreditMatrixSet3G2B0", "CreditMatrixSet3G2B22", "CreditMatrixSet3G2B44",
+  "CreditMatrixSet3G3", "CreditMatrixSet3G3B0", "CreditMatrixSet3G3B28",
+  "CreditMatrixSet3G4Small", "CreditMatrixSet4G0Small", "CreditMatrixSet4G1Small",
+  "CreditMatrixSet4G2Small", "CreditMatrixSet4G3Small", "CreditMatrixSet4G4Small",
+  "CreditMatrixSet5G0Small", "CreditMatrixSet5G1Small", "CreditMatrixSet5G2Small",
+  "CreditMatrixSet5G3Small", "CreditMatrixSet5G4Small", "CreditMatrixSet6G0Small",
+  "CreditMatrixSet6G1Small", "CreditMatrixSet6G2Small", "CreditMatrixSet6G3Small",
+  "CreditMatrixSet7G0Small", "CreditMatrixSet7G1Small", "CreditMatrixSet7G2Small",
+  "CreditMatrixSet7G3Small", "CreditMatrixSet8G0Small", "CreditMatrixSet8G1Small",
+  "CreditMatrixSet8G2Small", "CreditMatrixSet8G3Small", "CreditMatrixSet9G0Small",
+  "CreditMatrixSet9G1Small", "CreditMatrixSet9G2Small", "CreditMatrixSet9G3Small",
+  "CreditMatrixSet9G4Small",
+]
+
+[[lean_lib]]
+name = "D4LocalCount"
+srcDir = "SpherePacking/LocalCount"
+roots = [
+  "Angular", "AngularBase", "Bottom", "Count78", "CountAngular", "CountBank", "CountBanks",
+  "CountBase", "CountBasis", "CountBits", "CountBlock", "CountBlocksII", "CountBlocksMass",
+  "CountBlocksU", "CountBottom", "CountChange", "CountCompact", "CountCorners",
+  "CountCornersCheck", "CountCosts", "CountDominance", "CountEdgeII", "CountEdgeU",
+  "CountEndpoint", "CountExpansion", "CountExterior", "CountFaces", "CountFloor", "CountForms",
+  "CountFormula", "CountFree", "CountFreeGrams", "CountFullForms", "CountIncidences",
+  "CountInputs", "CountInterval", "CountJoinForms", "CountJoint", "CountMarked",
+  "CountMixedRows", "CountMixedTotals", "CountOrbitCache", "CountPackedII", "CountPackedMass",
+  "CountPackedU", "CountPairForms", "CountPassMass", "CountPassMass0", "CountPassMass1",
+  "CountPassMass2", "CountPassMass3", "CountPivotForms", "CountRadialData", "CountRadialGap",
+  "CountRadialSigns", "CountRational", "CountReduced", "CountRows", "CountSelector",
+  "CountSingle", "CountSingleton", "CountSpin", "CountSymm", "CountTable", "CountTilt",
+  "CountTuples", "CountWeighted", "Dispersion", "FourZonal", "Marks", "Neighbors",
+  "PhysicalCount", "PhysicalMinors", "PhysicalStar", "PivotKernel", "PivotSums",
+  "PreferredCount", "PriceExpansion", "PriceII", "Radial", "RadialBalance", "RadialCharges",
+  "RadialCorners", "RadialCorrection0", "RadialCorrection1", "RadialData", "RadialFree",
+  "RadialLine", "RadialPanel0", "RadialPanel1", "RadialQ", "RadialQSound", "RadialScalars",
+  "RadialSides", "RadialSplit", "RadialSplitSound", "RadialTab", "RadialTabSound", "RowTwo",
+  "TransverseStar", "ZonalAlgebra", "ZonalGram", "ZonalRecurrence", "ZonalSphere",
+]
+
+[[lean_lib]]
+name = "D4LocalCountSerial"
+srcDir = "SpherePacking/LocalCount"
+moreLeanArgs = ["-DElab.async=false"]
+roots = [
+  "CountAll", "CountColumns", "CountComponents", "CountFourthII", "CountFourthMass",
+  "CountFourthU", "CountLocal", "CountMarkedII", "CountOnlyQuartet", "CountPassII",
+  "CountPassU", "CountPhysical", "CountPointwise", "CountRadialProof", "CountSlack",
+  "RadialConditional", "RadialDiagonal",
+]
+
+[[lean_lib]]
+name = "D4Pairing"
+srcDir = "SpherePacking/Pairing"
+roots = [
+  "CreditAggregate", "CreditBasisD4B0", "CreditBasisD4B1", "CreditBasisD4B2",
+  "CreditBasisD4B3", "CreditBasisD4B4", "CreditBasisD4B5", "CreditBasisD4B6",
+  "CreditBasisD4B7", "CreditBasisD4B8", "CreditBasisD5B0", "CreditBasisD5B1",
+  "CreditBasisD5B2", "CreditBasisD5B3", "CreditBasisD5B4", "CreditBasisD5B5",
+  "CreditBasisD5B6", "CreditBasisD5B7", "CreditBasisD5B8", "CreditBasisD5B9",
+  "CreditBasisD6B0", "CreditBasisD6B1", "CreditBasisD6B2", "CreditBasisD6B3",
+  "CreditBasisD6B4", "CreditBasisD6B5", "CreditBasisD6B6", "CreditBasisD6B7",
+  "CreditBasisD6B8", "CreditBasisD6B9", "CreditBox011", "CreditBox012", "CreditBox111",
+  "CreditBox112", "CreditBox122", "CreditBox222", "CreditBridge", "CreditCenterTab",
+  "CreditChebChain", "CreditChebLine", "CreditChebNatural", "CreditChebOps", "CreditChebProof",
+  "CreditChebStage", "CreditChebSwap", "CreditChebWord", "CreditCode", "CreditCodeOps",
+  "CreditCodeSound", "CreditCrossTab", "CreditData", "CreditDataG1", "CreditDataG10",
+  "CreditDataG11", "CreditDataG2", "CreditDataG3", "CreditDataG4", "CreditDataG5",
+  "CreditDataG6", "CreditDataG7", "CreditDataG8", "CreditDataG9", "CreditDebt",
+  "CreditElementary", "CreditExcluded", "CreditExpansion", "CreditExpressions", "CreditExtras",
+  "CreditFlat10", "CreditFlat11", "CreditFlat2", "CreditFlat4", "CreditFlat5", "CreditFlat6",
+  "CreditFlat7", "CreditFlat8", "CreditFlat9", "CreditFlatTable", "CreditFoldMassCommon",
+  "CreditFoldMatchCommon", "CreditFoldMatchDiag", "CreditFoldMatchMixed",
+  "CreditFoldMatchSingle", "CreditInputs", "CreditInventory", "CreditLineTab", "CreditNatLit",
+  "CreditOrbits", "CreditPanelData", "CreditPanels", "CreditPartition", "CreditPremium",
+  "CreditPrice", "CreditQuoteOps", "CreditQuoteStep", "CreditResidual", "CreditRows",
+  "CreditRunG10B0", "CreditRunG10B1", "CreditRunG10B2", "CreditRunG10B3", "CreditRunG10B4",
+  "CreditRunG10B5", "CreditRunG10B6", "CreditRunG10B7", "CreditRunG10B8", "CreditRunG10B9",
+  "CreditRunG2B0", "CreditRunG2B1", "CreditRunG2B2", "CreditRunG2B3", "CreditRunG2B4",
+  "CreditRunG2B5", "CreditRunG2B6", "CreditRunG2B7", "CreditRunG2B8", "CreditRunG2B9",
+  "CreditRunG4B0", "CreditRunG4B1", "CreditRunG4B2", "CreditRunG4B3", "CreditRunG4B4",
+  "CreditRunG4B5", "CreditRunG4B6", "CreditRunG4B7", "CreditRunG4B8", "CreditRunG4B9",
+  "CreditRunG5B0", "CreditRunG5B1", "CreditRunG5B2", "CreditRunG5B3", "CreditRunG5B4",
+  "CreditRunG5B5", "CreditRunG5B6", "CreditRunG5B7", "CreditRunG5B8", "CreditRunG5B9",
+  "CreditRunG6B0", "CreditRunG6B1", "CreditRunG6B2", "CreditRunG6B3", "CreditRunG6B4",
+  "CreditRunG6B5", "CreditRunG6B6", "CreditRunG6B7", "CreditRunG6B8", "CreditRunG9B0",
+  "CreditRunG9B1", "CreditRunG9B2", "CreditRunG9B3", "CreditRunG9B4", "CreditRunG9B5",
+  "CreditRunG9B6", "CreditRunG9B7", "CreditRunG9B8", "CreditRunG9B9", "CreditS4",
+  "CreditScalarQ", "CreditSet1", "CreditSet10", "CreditSet11", "CreditSet2", "CreditSet3",
+  "CreditSet4", "CreditSet5", "CreditSet6", "CreditSet7", "CreditSet8", "CreditSet9",
+  "CreditShape", "CreditSmoothTab", "CreditSpin", "CreditSum", "CreditSwap", "CreditSymmetric",
+  "CreditSymmetry", "CreditTables", "CreditTag", "CreditThird", "CreditTriangle",
+  "CreditUnion", "CreditWeights", "CreditWindow", "FourCreditFlat1", "FourCreditFlat3",
+  "FourCreditG1C0Eval", "FourCreditG1C0Positive", "FourCreditG1C0Rows", "FourCreditG1C1Eval",
+  "FourCreditG1C1Positive", "FourCreditG1C1Rows", "FourCreditG1C2Eval",
+  "FourCreditG1C2Positive", "FourCreditG1C2Rows", "FourCreditG1C3Eval",
+  "FourCreditG1C3Positive", "FourCreditG1C3Rows", "FourCreditG1C4Eval",
+  "FourCreditG1C4Positive", "FourCreditG1C4Rows", "FourCreditG1C5Data", "FourCreditG1C5Eval",
+  "FourCreditG1C5Positive", "FourCreditG1C5Rows", "FourCreditG1C6Eval",
+  "FourCreditG1C6Positive", "FourCreditG1C6Rows", "FourCreditG1C7Eval",
+  "FourCreditG1C7Positive", "FourCreditG1C7Rows", "FourCreditG1C8Eval",
+  "FourCreditG1C8Positive", "FourCreditG1C8Rows", "FourCreditG1C9Eval",
+  "FourCreditG1C9Positive", "FourCreditG1C9Rows", "FourCreditG3C0Positive",
+  "FourCreditG3C0Run", "FourCreditG3C1Positive", "FourCreditG3C1Run", "FourCreditG3C2Positive",
+  "FourCreditG3C2Run", "FourCreditG3C3Positive", "FourCreditG3C3Run", "FourCreditG3C4Positive",
+  "FourCreditG3C4Run", "FourCreditG3C5Positive", "FourCreditG3C5Run", "FourCreditG3C6Positive",
+  "FourCreditG3C6Run", "FourCreditG3C7Positive", "FourCreditG3C7Run", "FourCreditG3C8Positive",
+  "FourCreditG3C8Run", "FourCreditG3C9Positive", "FourCreditG3C9Run",
+]
+
+[[lean_lib]]
+name = "D4PairingSerial"
+srcDir = "SpherePacking/Pairing"
+moreLeanArgs = ["-DElab.async=false"]
+roots = [
+  "CreditComplete", "CreditDispatch", "CreditFoldIICommon", "CreditFoldIIDiag",
+  "CreditFoldIIMixed", "CreditFoldIISingle", "CreditFoldMassDiag", "CreditFoldUCommon",
+  "CreditFoldUDiag", "CreditLoose0", "CreditLoose1", "CreditLoose10", "CreditLoose11",
+  "CreditLoose12", "CreditLoose13", "CreditLoose14", "CreditLoose15", "CreditLoose16",
+  "CreditLoose17", "CreditLoose18", "CreditLoose2", "CreditLoose3", "CreditLoose4",
+  "CreditLoose5", "CreditLoose6", "CreditLoose7", "CreditLoose8", "CreditLoose9",
+  "CreditOffers", "CreditPanel0", "CreditPanel1", "CreditPanel10", "CreditPanel11",
+  "CreditPanel12", "CreditPanel13", "CreditPanel14", "CreditPanel15", "CreditPanel16",
+  "CreditPanel17", "CreditPanel18", "CreditPanel2", "CreditPanel3", "CreditPanel4",
+  "CreditPanel5", "CreditPanel6", "CreditPanel7", "CreditPanel8", "CreditPanel9",
+  "CreditPhysical", "CreditPriceInit0", "CreditPriceInit1", "CreditPriceInit2",
+  "CreditPriceInit3", "CreditPriceInit4", "CreditPriceInit5", "CreditSpinFold",
+  "CreditSpinSplit", "CreditTolerance",
+]
+
+[[lean_lib]]
+name = "D4Polynomials"
+srcDir = "SpherePacking/Polynomials"
+roots = [
+  "FiveChargeBytes", "FiveChargeII", "FiveChargeII0", "FiveChargeII1", "FiveChargeII2",
+  "FiveChargeII3", "FiveChargeII4", "FiveChargeII5", "FiveChargeII6", "FiveChargeMass",
+  "FiveChargeMass0", "FiveChargeMass1", "FiveChargeMass2", "FiveChargeMass3",
+  "FiveChargeMass4", "FiveChargeMass5", "FiveChargeMass6", "FiveChargeU", "FiveChargeU0",
+  "FiveChargeU1", "FiveChargeU2", "FiveChargeU3", "FiveChargeU4", "FiveChargeU5",
+  "FiveChargeU6", "FiveChargeUDeep", "FiveChargeUFront", "FiveDataII", "FiveDataMass",
+  "FiveDataU", "FiveTargetII", "FiveTargetMass", "FiveTargetU", "FourCreditShortOps",
+  "FourCreditShortProof", "WordBernBridge", "WordBernCalc", "WordBernWeights",
+  "WordMixDoubleBernII", "WordMixLeftBernII", "WordMixRightBernII", "WordMixScalarII",
+  "WordMixedBase", "WordMixedCost", "WordSquareCalc", "WordSquareChunkDoubleII0",
+  "WordSquareChunkDoubleII1", "WordSquareChunkDoubleII2", "WordSquareChunkDoubleII3",
+  "WordSquareChunkDoubleII4", "WordSquareChunkExtraII0", "WordSquareChunkLeftII0",
+  "WordSquareChunkLeftII1", "WordSquareChunkLeftII2", "WordSquareChunkLeftII3",
+  "WordSquareChunkLeftII4", "WordSquareChunkPureII0", "WordSquareChunkPureII1",
+  "WordSquareChunkPureII2", "WordSquareChunkPureII3", "WordSquareChunkPureII4",
+  "WordSquareChunkPureU0", "WordSquareChunkPureU1", "WordSquareChunkPureU2",
+  "WordSquareChunkPureU3", "WordSquareChunkPureU4", "WordSquareChunkRightII0",
+  "WordSquareChunkRightII1", "WordSquareChunkRightII2", "WordSquareChunkRightII3",
+  "WordSquareChunkRightII4", "WordSquareJoin", "WordSquareParts", "WordSquareSetDoubleII",
+  "WordSquareSetExtraII", "WordSquareSetLeftII", "WordSquareSetPureII", "WordSquareSetPureU",
+  "WordSquareSetRightII", "WordSquareSound", "WordSquaresDoubleII", "WordSquaresExtraII",
+  "WordSquaresLeftII", "WordSquaresPureII", "WordSquaresPureU", "WordSquaresRightII",
+]
+
+[[lean_lib]]
+name = "D4PolynomialsSerial"
+srcDir = "SpherePacking/Polynomials"
+moreLeanArgs = ["-DElab.async=false"]
+roots = [
+  "WordFaceII", "WordFaceInput", "WordFaceMass", "WordFaceRawII", "WordFaceRawMass",
+  "WordFaceRawU", "WordFaceSound", "WordFaceStage", "WordFaceSumII", "WordFaceSumMass",
+  "WordFaceSumU", "WordFaceU", "WordMixDoubleBoxII", "WordMixDoubleSignII", "WordMixFinishII",
+  "WordMixHiII", "WordMixLeftBoxII", "WordMixLeftSignII", "WordMixLoII", "WordMixModelII",
+  "WordMixPqII", "WordMixQqII", "WordMixRightBoxII", "WordMixRightSignII",
+]
+
+[[lean_lib]]
+name = "D4Positivity"
+srcDir = "SpherePacking/Positivity"
+roots = [
+  "CountSeedAction", "CountSeedBasis2", "CountSeedBasis3", "CountSeedBasis4", "CountSeedBias",
+  "CountSeedBump", "CountSeedBytes", "CountSeedCode", "CountSeedDataIIDet4",
+  "CountSeedDataIIEm1", "CountSeedDataIIEm2", "CountSeedDataIIEm3", "CountSeedDataIIEm4",
+  "CountSeedDataIIEs10", "CountSeedDataIIEs11", "CountSeedDataIIEs12", "CountSeedDataIIEs2",
+  "CountSeedDataIIEs3", "CountSeedDataIIEs4", "CountSeedDataIIEs5", "CountSeedDataIIEs6",
+  "CountSeedDataIIOne00", "CountSeedDataIIOne10", "CountSeedDataIIOne20",
+  "CountSeedDataIIOne21", "CountSeedDataIIOne30", "CountSeedDataIIOne31",
+  "CountSeedDataIIOne32", "CountSeedDataIIOne40", "CountSeedDataIIOne41",
+  "CountSeedDataIIOne42", "CountSeedDataMassDet4", "CountSeedDataMassEm1",
+  "CountSeedDataMassEm2", "CountSeedDataMassEm3", "CountSeedDataMassEm4",
+  "CountSeedDataMassEs10", "CountSeedDataMassEs11", "CountSeedDataMassEs12",
+  "CountSeedDataMassEs2", "CountSeedDataMassEs3", "CountSeedDataMassEs4",
+  "CountSeedDataMassEs5", "CountSeedDataMassEs6", "CountSeedDataMassOne00",
+  "CountSeedDataMassOne10", "CountSeedDataMassOne20", "CountSeedDataMassOne21",
+  "CountSeedDataMassOne30", "CountSeedDataMassOne31", "CountSeedDataMassOne32",
+  "CountSeedDataMassOne40", "CountSeedDataMassOne41", "CountSeedDataMassOne42",
+  "CountSeedDataUDet4", "CountSeedDataUEm1", "CountSeedDataUEm2", "CountSeedDataUEm3",
+  "CountSeedDataUEm4", "CountSeedDataUEs10", "CountSeedDataUEs11", "CountSeedDataUEs12",
+  "CountSeedDataUEs2", "CountSeedDataUEs3", "CountSeedDataUEs4", "CountSeedDataUEs5",
+  "CountSeedDataUEs6", "CountSeedDataUOne00", "CountSeedDataUOne10", "CountSeedDataUOne20",
+  "CountSeedDataUOne21", "CountSeedDataUOne30", "CountSeedDataUOne31", "CountSeedDataUOne32",
+  "CountSeedDataUOne40", "CountSeedDataUOne41", "CountSeedDataUOne42", "CountSeedDecode",
+  "CountSeedFast", "CountSeedFastProof", "CountSeedFixed", "CountSeedFixedProof",
+  "CountSeedGood", "CountSeedLinear", "CountSeedLiteral", "CountSeedMask", "CountSeedMonomial",
+  "CountSeedNext", "CountSeedPlan", "CountSeedPositive", "CountSeedProposal", "CountSeedRead",
+  "CountSeedReader", "CountSeedRep", "CountSeedRow", "CountSeedRowProof", "CountSeedRun",
+  "CountSeedWords",
+]
+
+[[lean_lib]]
+name = "D4PositivitySerial"
+srcDir = "SpherePacking/Positivity"
+moreLeanArgs = ["-DElab.async=false"]
+roots = [
+  "CountSeedBasis5", "CountSeedBasis6Part0", "CountSeedBasis6Part1", "CountSeedBasis6Part2",
+  "CountSeedBasis7Part0", "CountSeedBasis7Part1", "CountSeedBasis7Part2", "CountSeedBasis800",
+  "CountSeedBasis810", "CountSeedBasis820", "CountSeedBasis821", "CountSeedBasis830",
+  "CountSeedBasis831", "CountSeedBasis832", "CountSeedBasis840", "CountSeedBasis841",
+  "CountSeedBasis842", "CountSeedIIDet4", "CountSeedIIEm1", "CountSeedIIEm2", "CountSeedIIEm3",
+  "CountSeedIIEm4", "CountSeedIIEs10", "CountSeedIIEs11", "CountSeedIIEs12", "CountSeedIIEs2",
+  "CountSeedIIEs3", "CountSeedIIEs4", "CountSeedIIEs5", "CountSeedIIEs6", "CountSeedIIOne00",
+  "CountSeedIIOne10", "CountSeedIIOne20", "CountSeedIIOne21", "CountSeedIIOne30",
+  "CountSeedIIOne31", "CountSeedIIOne32", "CountSeedIIOne40", "CountSeedIIOne41",
+  "CountSeedIIOne42", "CountSeedMassDet4", "CountSeedMassEm1", "CountSeedMassEm2",
+  "CountSeedMassEm3", "CountSeedMassEm4", "CountSeedMassEs10", "CountSeedMassEs11",
+  "CountSeedMassEs12", "CountSeedMassEs2", "CountSeedMassEs3", "CountSeedMassEs4",
+  "CountSeedMassEs5", "CountSeedMassEs6", "CountSeedMassOne00", "CountSeedMassOne10",
+  "CountSeedMassOne20", "CountSeedMassOne21", "CountSeedMassOne30", "CountSeedMassOne31",
+  "CountSeedMassOne32", "CountSeedMassOne40", "CountSeedMassOne41", "CountSeedMassOne42",
+  "CountSeedProductIIDet4", "CountSeedProductIIEm1", "CountSeedProductIIEs10",
+  "CountSeedProductIIEs11", "CountSeedProductIIEs12", "CountSeedProductIIEs2",
+  "CountSeedProductIIOne00", "CountSeedProductIIOne10", "CountSeedProductIIOne20",
+  "CountSeedProductIIOne21", "CountSeedProductIIOne30", "CountSeedProductIIOne31",
+  "CountSeedProductIIOne32", "CountSeedProductIIOne40", "CountSeedProductIIOne41",
+  "CountSeedProductIIOne42", "CountSeedProductMassDet4", "CountSeedProductMassEm1",
+  "CountSeedProductMassEs10", "CountSeedProductMassEs11", "CountSeedProductMassEs12",
+  "CountSeedProductMassEs2", "CountSeedProductMassOne00", "CountSeedProductMassOne10",
+  "CountSeedProductMassOne20", "CountSeedProductMassOne21", "CountSeedProductMassOne30",
+  "CountSeedProductMassOne31", "CountSeedProductMassOne32", "CountSeedProductMassOne40",
+  "CountSeedProductMassOne41", "CountSeedProductMassOne42", "CountSeedProductUDet4",
+  "CountSeedProductUEm1", "CountSeedProductUEs10", "CountSeedProductUEs11",
+  "CountSeedProductUEs12", "CountSeedProductUEs2", "CountSeedProductUOne00",
+  "CountSeedProductUOne10", "CountSeedProductUOne20", "CountSeedProductUOne21",
+  "CountSeedProductUOne30", "CountSeedProductUOne31", "CountSeedProductUOne32",
+  "CountSeedProductUOne40", "CountSeedProductUOne41", "CountSeedProductUOne42",
+  "CountSeedUDet4", "CountSeedUEm1", "CountSeedUEm2", "CountSeedUEm3", "CountSeedUEm4",
+  "CountSeedUEs10", "CountSeedUEs11", "CountSeedUEs12", "CountSeedUEs2", "CountSeedUEs3",
+  "CountSeedUEs4", "CountSeedUEs5", "CountSeedUEs6", "CountSeedUOne00", "CountSeedUOne10",
+  "CountSeedUOne20", "CountSeedUOne21", "CountSeedUOne30", "CountSeedUOne31",
+  "CountSeedUOne32", "CountSeedUOne40", "CountSeedUOne41", "CountSeedUOne42",
+]
+
+[[lean_lib]]
+name = "D4Quartets"
+srcDir = "SpherePacking/Quartets"
+roots = [
+  "PaymentAdd", "PaymentBase", "PaymentBump", "PaymentBumpOps", "PaymentContract",
+  "PaymentContractOps", "PaymentCreditSums", "PaymentDigits", "PaymentFactors",
+  "PaymentFastSwap", "PaymentForms", "PaymentG1", "PaymentKII", "PaymentKMass", "PaymentKU",
+  "PaymentLinear", "PaymentLinearStage", "PaymentNatural", "PaymentNaturalOps", "PaymentNorm",
+  "PaymentPair", "PaymentPairOps", "PaymentPartnerStage", "PaymentPassStage",
+  "PaymentPlanStage", "PaymentProduct", "PaymentShort", "PaymentShortOps", "PaymentStage",
+  "PaymentSym", "PaymentUnsigned", "PaymentWeights",
+]
+
+[[lean_lib]]
+name = "D4QuartetsSerial"
+srcDir = "SpherePacking/Quartets"
+moreLeanArgs = ["-DElab.async=false"]
+roots = [
+  "PaymentAffine", "PaymentAtoms", "PaymentCreditBound", "PaymentCreditG1", "PaymentCreditG10",
+  "PaymentCreditG11", "PaymentCreditG2", "PaymentCreditG3", "PaymentCreditG4",
+  "PaymentCreditG5", "PaymentCreditG6", "PaymentCreditG7", "PaymentCreditG8",
+  "PaymentCreditG9", "PaymentFourth", "PaymentIIAxis0", "PaymentIIAxis1", "PaymentIIAxis2",
+  "PaymentIIAxis3", "PaymentIIAxis4", "PaymentIIAxis5", "PaymentIIAxis6", "PaymentIIAxis7",
+  "PaymentIIBalance", "PaymentIIBound", "PaymentIID0Base", "PaymentIID0Step0",
+  "PaymentIID1Base", "PaymentIIE0Base", "PaymentIIE0Step0", "PaymentIIE0Step1",
+  "PaymentIIE0Step2", "PaymentIIE0Step3", "PaymentIIE0Step4", "PaymentIIE0Step5",
+  "PaymentIIE1Base", "PaymentIIE1Step1", "PaymentIIE1Step2", "PaymentIIE1Step3",
+  "PaymentIIE1Step4", "PaymentIIE1Step5", "PaymentIIE2Base", "PaymentIIE2Step2",
+  "PaymentIIE2Step3", "PaymentIIE2Step4", "PaymentIIE2Step5", "PaymentIIE3Base",
+  "PaymentIIE3Step3", "PaymentIIE3Step4", "PaymentIIE3Step5", "PaymentIIE4Base",
+  "PaymentIIE4Step4", "PaymentIIE4Step5", "PaymentIIE5Base", "PaymentIIE5Step5",
+  "PaymentIIE6Base", "PaymentIILiftFaces", "PaymentIILiftPair", "PaymentIILiftTarget",
+  "PaymentIIM0Base", "PaymentIIM0Step0", "PaymentIIM0Step1", "PaymentIIM0Step2",
+  "PaymentIIM0Step3", "PaymentIIM1Base", "PaymentIIM1Step1", "PaymentIIM1Step2",
+  "PaymentIIM1Step3", "PaymentIIM2Base", "PaymentIIM2Step2", "PaymentIIM2Step3",
+  "PaymentIIM3Base", "PaymentIIM3Step3", "PaymentIIM4Base", "PaymentIISumDet",
+  "PaymentIISumE1", "PaymentIISumE2", "PaymentIISumE3", "PaymentIISumE4", "PaymentIISumE5",
+  "PaymentIISumE6", "PaymentIISumM1", "PaymentIISumM2", "PaymentIISumM3", "PaymentIISumM4",
+  "PaymentIISumOne", "PaymentIITotal", "PaymentIITransformed", "PaymentIIWide",
+  "PaymentKMatch", "PaymentMassBalance", "PaymentMassBound", "PaymentMassD0Base",
+  "PaymentMassD0Step0", "PaymentMassD1Base", "PaymentMassE0Base", "PaymentMassE0Step0",
+  "PaymentMassE0Step1", "PaymentMassE0Step2", "PaymentMassE0Step3", "PaymentMassE0Step4",
+  "PaymentMassE0Step5", "PaymentMassE1Base", "PaymentMassE1Step1", "PaymentMassE1Step2",
+  "PaymentMassE1Step3", "PaymentMassE1Step4", "PaymentMassE1Step5", "PaymentMassE2Base",
+  "PaymentMassE2Step2", "PaymentMassE2Step3", "PaymentMassE2Step4", "PaymentMassE2Step5",
+  "PaymentMassE3Base", "PaymentMassE3Step3", "PaymentMassE3Step4", "PaymentMassE3Step5",
+  "PaymentMassE4Base", "PaymentMassE4Step4", "PaymentMassE4Step5", "PaymentMassE5Base",
+  "PaymentMassE5Step5", "PaymentMassE6Base", "PaymentMassLiftFaces", "PaymentMassLiftPair",
+  "PaymentMassLiftTarget", "PaymentMassM0Base", "PaymentMassM0Step0", "PaymentMassM0Step1",
+  "PaymentMassM0Step2", "PaymentMassM0Step3", "PaymentMassM1Base", "PaymentMassM1Step1",
+  "PaymentMassM1Step2", "PaymentMassM1Step3", "PaymentMassM2Base", "PaymentMassM2Step2",
+  "PaymentMassM2Step3", "PaymentMassM3Base", "PaymentMassM3Step3", "PaymentMassM4Base",
+  "PaymentMassSumDet", "PaymentMassSumE1", "PaymentMassSumE2", "PaymentMassSumE3",
+  "PaymentMassSumE4", "PaymentMassSumE5", "PaymentMassSumE6", "PaymentMassSumM1",
+  "PaymentMassSumM2", "PaymentMassSumM3", "PaymentMassSumM4", "PaymentMassSumOne",
+  "PaymentMassTotal", "PaymentMassTransformed", "PaymentMerge", "PaymentPass",
+  "PaymentPortfolio", "PaymentRestore", "PaymentRoll", "PaymentSettle", "PaymentTarget",
+  "PaymentTurn", "PaymentUAxis0", "PaymentUAxis1", "PaymentUAxis2", "PaymentUAxis3",
+  "PaymentUAxis4", "PaymentUAxis5", "PaymentUAxis6", "PaymentUAxis7", "PaymentUBalance",
+  "PaymentUBound", "PaymentUD0Base", "PaymentUD0Step0", "PaymentUD1Base", "PaymentUE0Base",
+  "PaymentUE0Step0", "PaymentUE0Step1", "PaymentUE0Step2", "PaymentUE0Step3",
+  "PaymentUE0Step4", "PaymentUE0Step5", "PaymentUE1Base", "PaymentUE1Step1", "PaymentUE1Step2",
+  "PaymentUE1Step3", "PaymentUE1Step4", "PaymentUE1Step5", "PaymentUE2Base", "PaymentUE2Step2",
+  "PaymentUE2Step3", "PaymentUE2Step4", "PaymentUE2Step5", "PaymentUE3Base", "PaymentUE3Step3",
+  "PaymentUE3Step4", "PaymentUE3Step5", "PaymentUE4Base", "PaymentUE4Step4", "PaymentUE4Step5",
+  "PaymentUE5Base", "PaymentUE5Step5", "PaymentUE6Base", "PaymentULiftFaces",
+  "PaymentULiftPair", "PaymentULiftTarget", "PaymentUM0Base", "PaymentUM0Step0",
+  "PaymentUM0Step1", "PaymentUM0Step2", "PaymentUM0Step3", "PaymentUM1Base", "PaymentUM1Step1",
+  "PaymentUM1Step2", "PaymentUM1Step3", "PaymentUM2Base", "PaymentUM2Step2", "PaymentUM2Step3",
+  "PaymentUM3Base", "PaymentUM3Step3", "PaymentUM4Base", "PaymentUSumDet", "PaymentUSumE1",
+  "PaymentUSumE2", "PaymentUSumE3", "PaymentUSumE4", "PaymentUSumE5", "PaymentUSumE6",
+  "PaymentUSumM1", "PaymentUSumM2", "PaymentUSumM3", "PaymentUSumM4", "PaymentUSumOne",
+  "PaymentUTotal", "PaymentUTransformed", "PaymentUWide",
+]
+
+[[lean_lib]]
+name = "D4Spinors"
+srcDir = "SpherePacking/Spinors"
+needs = ["inputSpinII", "inputSpinMass", "inputSpinMatch", "inputSpinU"]
+roots = [
+  "SieveAffine", "SieveAffineLine", "SieveAffineOps", "SieveAffineStage", "SievePairBase",
+  "SievePairData", "SievePairII", "SievePairIIStep0", "SievePairIIWide", "SievePairMass",
+  "SievePairMassStep0", "SievePairMassStep1", "SievePairMassStep2", "SievePairMassStep3",
+  "SievePairMassStep4", "SievePairMassStep5", "SievePairMassStep6", "SievePairMassWide",
+  "SievePairMassWord", "SievePairU", "SieveSpinCalc", "SieveSpinII", "SieveSpinMass",
+  "SieveSpinMatch", "SieveSpinPieces", "SieveSpinSound", "SieveSpinStage", "SieveSpinU",
+  "SpinBankII", "SpinBankMass", "SpinBankMatch", "SpinBankU", "SpinBern", "SpinBlock",
+  "SpinBlockProof", "SpinBuckets", "SpinCache", "SpinCalls", "SpinCertIIMix",
+  "SpinCertIIMixBank", "SpinCertIIMixFirst", "SpinCertIIMixLoaded", "SpinCertIIMixMatrix0",
+  "SpinCertIIMixRecords0", "SpinCertIIMixRecords1", "SpinCertIIMixRecords2",
+  "SpinCertIIMixRecords3", "SpinCertIIMixSecond", "SpinCertIIPair", "SpinCertIIPairBank",
+  "SpinCertIIPairFirst", "SpinCertIIPairLoaded", "SpinCertIIPairMatrix0",
+  "SpinCertIIPairMatrix1", "SpinCertIIPairMatrix2", "SpinCertIIPairMatrix3",
+  "SpinCertIIPairMatrix4", "SpinCertIIPairMatrix5", "SpinCertIIPairMatrix6",
+  "SpinCertIIPairRecords0", "SpinCertIIPairRecords1", "SpinCertIIPairRecords2",
+  "SpinCertIIPairRecords3", "SpinCertIIPairRecords4", "SpinCertIIPairSecond", "SpinCertIISelf",
+  "SpinCertIISelfBank", "SpinCertIISelfFirst", "SpinCertIISelfLoaded", "SpinCertIISelfMatrix0",
+  "SpinCertIISelfRecords0", "SpinCertIISelfRecords1", "SpinCertIISelfRecords2",
+  "SpinCertIISelfSecond", "SpinCertMassPair", "SpinCertMassPairBank", "SpinCertMassPairFirst",
+  "SpinCertMassPairLoaded", "SpinCertMassPairMatrix0", "SpinCertMassPairMatrix1",
+  "SpinCertMassPairMatrix2", "SpinCertMassPairMatrix3", "SpinCertMassPairMatrix4",
+  "SpinCertMassPairMatrix5", "SpinCertMassPairMatrix6", "SpinCertMassPairRecords0",
+  "SpinCertMassPairRecords1", "SpinCertMassPairRecords2", "SpinCertMassPairRecords3",
+  "SpinCertMassPairRecords4", "SpinCertMassPairSecond", "SpinCertMatchMix",
+  "SpinCertMatchMixBank", "SpinCertMatchMixFirst", "SpinCertMatchMixLoaded",
+  "SpinCertMatchMixMatrix0", "SpinCertMatchMixRecords0", "SpinCertMatchMixRecords1",
+  "SpinCertMatchMixRecords2", "SpinCertMatchMixRecords3", "SpinCertMatchMixSecond",
+  "SpinCertMatchPair", "SpinCertMatchPairBank", "SpinCertMatchPairFirst",
+  "SpinCertMatchPairLoaded", "SpinCertMatchPairMatrix0", "SpinCertMatchPairMatrix1",
+  "SpinCertMatchPairMatrix2", "SpinCertMatchPairMatrix3", "SpinCertMatchPairMatrix4",
+  "SpinCertMatchPairMatrix5", "SpinCertMatchPairMatrix6", "SpinCertMatchPairRecords0",
+  "SpinCertMatchPairRecords1", "SpinCertMatchPairRecords2", "SpinCertMatchPairRecords3",
+  "SpinCertMatchPairRecords4", "SpinCertMatchPairSecond", "SpinCertMatchSelf",
+  "SpinCertMatchSelfBank", "SpinCertMatchSelfFirst", "SpinCertMatchSelfLoaded",
+  "SpinCertMatchSelfMatrix0", "SpinCertMatchSelfRecords0", "SpinCertMatchSelfRecords1",
+  "SpinCertMatchSelfRecords2", "SpinCertMatchSelfSecond", "SpinCertUPair", "SpinCertUPairBank",
+  "SpinCertUPairFirst", "SpinCertUPairLoaded", "SpinCertUPairMatrix0", "SpinCertUPairMatrix1",
+  "SpinCertUPairMatrix2", "SpinCertUPairMatrix3", "SpinCertUPairMatrix4",
+  "SpinCertUPairMatrix5", "SpinCertUPairMatrix6", "SpinCertUPairRecords0",
+  "SpinCertUPairRecords1", "SpinCertUPairRecords2", "SpinCertUPairRecords3",
+  "SpinCertUPairRecords4", "SpinCertUPairSecond", "SpinCertificate", "SpinChangeProof",
+  "SpinChebRows", "SpinCheck", "SpinColumnProof", "SpinCombined", "SpinContract", "SpinCover",
+  "SpinCross", "SpinData", "SpinDigits", "SpinEmit", "SpinEuler", "SpinExpand",
+  "SpinExpandBase", "SpinFactors", "SpinFeatures", "SpinFold", "SpinForms", "SpinFrame",
+  "SpinGrade", "SpinGram", "SpinGrouping", "SpinHorner", "SpinInjective", "SpinJoin",
+  "SpinLift", "SpinLiftProof", "SpinLiteral", "SpinLiteralII", "SpinLiteralMass",
+  "SpinLiteralMatch", "SpinLiteralU", "SpinMatch", "SpinMirror", "SpinModel", "SpinNodes",
+  "SpinNorm", "SpinNormalize", "SpinOutside", "SpinPack", "SpinPackBank", "SpinPackLists",
+  "SpinPackRows", "SpinPairPoly", "SpinPieceProof", "SpinPolynomial", "SpinPush",
+  "SpinQuaternion", "SpinQuery", "SpinRadix", "SpinRead", "SpinReadZ", "SpinRecCheck",
+  "SpinRecordProof", "SpinRecords", "SpinRect", "SpinRecurrence", "SpinReflection", "SpinRows",
+  "SpinSecond", "SpinSeries", "SpinSix", "SpinSlice", "SpinSlots", "SpinSpan", "SpinSparse",
+  "SpinTable", "SpinTransform", "SpinUnordered", "SpinWeightProof", "SpinWeights",
+]
+
+[[lean_lib]]
+name = "D4SpinorsSerial"
+srcDir = "SpherePacking/Spinors"
+moreLeanArgs = ["-DElab.async=false"]
+needs = ["inputSpinII", "inputSpinMass", "inputSpinMatch", "inputSpinU"]
+roots = [
+  "SievePairIIStep1", "SievePairIIStep2", "SievePairIIStep3", "SievePairIIStep4",
+  "SievePairIIStep5", "SievePairIIStep6", "SievePairIIWord", "SievePairUStep0",
+  "SievePairUStep1", "SievePairUStep2", "SievePairUStep3", "SievePairUStep4",
+  "SievePairUStep5", "SievePairUStep6", "SievePairUWide", "SievePairUWord", "SpinBatch0",
+  "SpinBatch1", "SpinBatch2", "SpinBatch3", "SpinPayload",
+]
+
+[[lean_lib]]
+name = "D4Theorems"
+srcDir = "SpherePacking/Theorems"
+roots = ["FiniteDeletion", "PackingTheorem4"]
+
+[[lean_lib]]
+name = "D4TheoremsSerial"
+srcDir = "SpherePacking/Theorems"
+moreLeanArgs = ["-DElab.async=false"]
+roots = [
+  "AllBalls", "FiniteEstimate", "KernelScope", "OpenStatement", "PackingConventions",
+  "SharpOptimality", "SpherePacking4",
+]

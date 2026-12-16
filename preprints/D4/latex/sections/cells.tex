@@ -2,23 +2,28 @@
 
 For one, two and three sites the signs of the scores admit a direct
 proof, which we give in Sections~\ref{cells:sections} and
-\ref{cells:lower}.  For four and five sites we derive the expressions
-used in the box tests of Section~\ref{sec:signs}.  We use the same
-normalization throughout.  The score is the volume minus twelve times
-the sum of the vertex fractions, plus $w(\ell_e)/3$ times the midpoint
-fraction for each site edge $e$ of length $\ell_e$.  Here a fraction is
-the volume of the entering directions in a unit ball, divided by
-$\pi^2/2$.  Thus we may enlarge a vertex cone and shrink a midpoint cone
-when proving a lower bound.
+\ref{cells:lower}. For four and five sites we compute the score of a
+flag simplex in Section~\ref{cells:flag} and evaluate the regular
+contact case in Section~\ref{cells:contact}. Section~\ref{cells:comparison}
+then proves the comparison inequality of
+Theorem~\ref{signs:comparison}, and Section~\ref{cells:data} gives the
+polynomials and the exact checks of their signs.
+
+We use the same normalization throughout. The score is the volume minus
+twelve times the sum of the vertex fractions, plus $w(\ell_e)/3$ times
+the midpoint fraction for each site edge $e$ of length $\ell_e$. Here a
+fraction is the volume of the entering directions in a unit ball,
+divided by $\pi^2/2$. Thus we may enlarge a vertex cone and shrink a
+midpoint cone when proving a lower bound. In computing these volumes
+we may discard sets of measure zero.
 
 \subsection{Sections of the lower cells}\label{cells:sections}
 
 We derive the lower bounds for two and three sites that are stated in
 Section~\ref{signs:low}, computing volumes and angles by sections.  For
-$0\le s\le1$ and $k\ge0$ put
+$-1\le s\le1$ let $R(s)=\sqrt{1-s^2}$. For $0\le s\le1$ and $k\ge0$ put
 \[
- R(s)=\sqrt{1-s^2},\qquad P_k(s)=\min(ks,R(s)),\qquad
- F_s(p)=(1-s^2)p-p^3/3.
+ P_k(s)=\min(ks,R(s)),\qquad F_s(p)=(1-s^2)p-p^3/3.
 \]
 We use the two elementary integrals
 \begin{align}
@@ -179,12 +184,11 @@ $3\pi(1+b)(1+x^2)^2/(2x^3)$.  By the weight bound it suffices that
 \[
  b(1+b)\big(p^2-18(1+Y)^2Q\big)+p x^3>0,\qquad p=157/50 .
 \]
-Here we decreased $\pi$ to $p$ in positive terms.  The elementary
-inequality $p<\pi$ follows from $\pi/4=4\arctan(1/5)-\arctan(1/239)$ by
-the tangent addition formula and $s-s^3/3\le\arctan s\le s$ for $s\ge0$.
+Here we decreased $\pi$ to $p$ in the positive terms, using the
+bound $p=3.14<\pi$ from Mathlib.
 
 Multiplying the expression to be proved positive by $D_k(1+Z)$, we
-obtain a polynomial $P(x,b)=\sum p_{ij}x^i b^j$.  Define
+obtain a polynomial $P(x,b)$. Define
 \[
  T(u,v)=(1+u)^{10}(1+v)^6 P\big((1+u)^{-1},(1+v)^{-1}\big).
 \]
@@ -193,451 +197,498 @@ We subtract from $T$ the positive polynomial
  10-9v-20v^2+28v^4
    =28(v^2-1/2)^2+8(v-9/16)^2+15/32 .
 \]
-The difference has 74 positive coefficients and all others zero.  For
-each $0\le e\le10$, $0\le f\le6$, the finite rational check computes the
-coefficient before subtraction as
-\[
- [u^ev^f]T=\sum_{i,j}p_{ij}\binom{10-i}{e}\binom{6-j}{f}.
-\]
+The formal proof verifies by polynomial normalization that the
+difference is $C(u,v)/1417500$, where $C$ has 74 nonzero coefficients,
+all positive integers. Thus $T(u,v)>0$ for $u,v\ge0$.
 Taking $u=1/x-1$ and $v=1/b-1$ proves the sign, including at $x=1$ and
 $b=1$.  This finishes the three lower cell inequalities.
 
-\subsection{Simplex values and dihedrals}\label{cells:simplex}
 
-We now express the score at four and five sites through the squared
-distances, using the angular reduction of Section~\ref{signs:high}.
+\subsection{Fractions of a flag simplex}\label{cells:flag}
 
-With four sites the two auxiliary points give mirror pyramids over the
-base tetrahedron.  Their open interiors belong to the full cell, and the
-remaining part lies in their common base, which is null in every test
-ball.  The full score is therefore twice the pyramid score with charges
-only on the base sites and base edges.  With five sites the cell is the
-open simplex.  In either case the closed simplex has the same volumes
-and angular fractions.
-
-Let $f$ denote the score of one such simplex.  Index its five vertices
-by $0,\ldots,4$ and denote the squared distances by $D_{ij}$.  Let
-$\mathcal E$ be the charged edges and put $\lambda_e=w(\sqrt{D_e})$ on
-$\mathcal E$.  For a pyramid let $z$ denote its auxiliary apex.  Let
-$\theta_{ij}$ be the interior dihedral between the facets opposite
-$i,j$.  Set
+In this subsection we prove Lemma~\ref{signs:flag}(b), which expresses
+the score of a flag simplex through the four squared radii. Let $P$ be
+the open simplex with vertices $p,p',c_F,c_T,Z$ of
+Lemma~\ref{signs:flag}, and put $g_1=x_1$ and $g_k=x_k-x_{k-1}$ for
+$k=2,3,4$. By Lemma~\ref{signs:flag}(a) there is an orthonormal basis
+$e_1,\ldots,e_4$ with
 \[
- \Theta=\sum_{i<j}\theta_{ij},\qquad
- S_e=\sum_{\substack{i<j\\\{i,j\}\cap e=\varnothing}}\theta_{ij}.
+ p-c_L=\sqrt{g_1}\,e_1,\quad c_L-c_F=\sqrt{g_2}\,e_2,\quad
+ c_F-c_T=\sqrt{g_3}\,e_3,\quad c_T-Z=\sqrt{g_4}\,e_4 .
 \]
-For the volume we use the Gram matrix of the four differences from
-vertex zero,
+Let $\Gamma$ be the linear map $y\mapsto-\sum_k\sqrt{g_k}\,y_ke_k$ on
+$\R^4$, whose determinant has absolute value
+$\sqrt{g_1g_2g_3g_4}$.
+
+\paragraph{The vertex fractions.}
+The edge vectors $p'-p$, $c_F-p$, $c_T-p$ and $Z-p$ are the images
+under $\Gamma$ of $(2,0,0,0)$, $(1,1,0,0)$, $(1,1,1,0)$ and $(1,1,1,1)$.
+The four coordinate vectors before applying $\Gamma$ have determinant
+two, so $|P|=2\sqrt{g_1g_2g_3g_4}/24$. Their positive linear
+combinations are exactly the vectors $y$ with
+$y_1>y_2>y_3>y_4>0$, with coefficients $(y_1-y_2)/2$, $y_2-y_3$,
+$y_3-y_4$ and $y_4$. Hence the direction cone $D(P,p)$ is the image
+under $\Gamma$ of this set. We substitute
 \[
- G_{ij}=(D_{0i}+D_{0j}-D_{ij})/2\quad(1\le i,j\le4),\qquad
- P=\det G .
+ y=\rho\,(1,z,zu,zuv),\qquad \rho>0,\quad z,u,v\in(0,1),
 \]
-The absolute determinant of these differences is $\sqrt P$, and the
-standard simplex has volume $1/24$ by successive sections.  Using the
-vertex sum $\Theta/(4\pi)-1$ and the midpoint fraction
-$(S_e-\pi)/(4\pi)$, we obtain
-\begin{equation}\label{cells:value}
- f=\frac{\sqrt P}{24}+12-\frac{3\Theta}{\pi}
-       +\sum_{e\in\mathcal E}\lambda_e\frac{S_e-\pi}{12\pi}
-       +A_z .
-\end{equation}
-Here $A_z=12\omega_z$ for a pyramid, with $\omega_z$ the apex fraction.
-This restores the charge subtracted at the auxiliary vertex.  For five
-sites $A_z=0$.
-
-\paragraph{The dihedral angles.}
-We obtain the angles from the Gram matrix of the barycentric gradients.
-Border $\operatorname{adj}G$ by row and column zero to form the
-symmetric matrix $U$ with zero row sums.  The four nonzero-index
-barycentric gradients form the dual basis to the differences, and their
-negative sum is the gradient at index zero.  Hence $U/P$ is the Gram of
-all five gradients.
-
-Write $m$ for the two-ray Gram determinant of the triangle complementary
-to $i,j$.  Changing the origin to a vertex of this triangle is a
-unimodular change of difference basis.  The Schur complement of the
-triangle block has determinant $P/m$, and its inverse is the
-complementary block of the inverse Gram.  Consequently
-\[
- U_{ii}U_{jj}-U_{ij}^2=Pm .
-\]
-The angle of the inward normals is supplementary to $\theta_{ij}$.  With
-$x=-U_{ij}$, $W=Pm$ we therefore get
-\begin{align}
- \theta_{ij}&=\operatorname{atan2}(\sqrt W,x),\label{cells:theta}\\
- T_{ij}:=\sqrt P\,\theta'_{ij}
- &=\frac{xW'-2Wx'}{2\sqrt m\,U_{ii}U_{jj}} .\label{cells:scaled}
-\end{align}
-A prime here and below indicates a partial derivative in one
-\emph{squared} site distance.  The angle in \eqref{cells:theta} is
-$\pi/2-\arctan(x/\sqrt W)$.  When using $\arctan(\sqrt W/x)$ one needs a
-fixed strict sign of $x$ and must add $\pi$ if $x<0$.
-
-\subsection{The apex fraction}\label{cells:apex}
-
-We now write the apex fraction $\omega_z$ in \eqref{cells:value} as a
-Gaussian orthant probability.  This gives an integral for its value and
-a formula for its differential.
-
-In the four-site pyramid each base site is at distance $\sqrt2$ from the
-apex $z$.  Take the four unit rays from $z$ to the base sites as columns
-of a matrix $B$.  Their Gram $C=B^\top B$ has entries
-$C_{ij}=1-D_{ij}/4$.  For an isotropic standard Gaussian $X$, the event
-$B^{-1}X\ge0$ has probability $\omega_z$ by rotational invariance.  The
-coordinate covariance of $B^{-1}X$ is $C^{-1}$.  Standardizing the
-coordinates preserves their signs and gives a correlation matrix $R$.
-Since the rows of $B^{-1}$ point along the inward normals, we have
-$R_{ij}=-\cos\theta_{ij}$ for base indices.
-
-For positive definite correlation $R$, let $\Phi(R)$ be the positive
-orthant probability of $Y$ with centered Gaussian density $p_R$.  We
-differentiate with respect to a symmetric off-diagonal pair.  With
-$Q=R^{-1}$, differentiation of the determinant and exponent gives
-\[
- \partial_{R_{ij}}p_R(y)
-  =\big((Qy)_i(Qy)_j-Q_{ij}\big)p_R(y)
-  =\partial_{y_i}\partial_{y_j}p_R(y).
-\]
-On compact subsets of positive definite matrices a common polynomial
-times a decaying Gaussian dominates these derivatives.  Integrating
-twice on the orthant therefore gives
-\begin{equation}\label{cells:orthant}
- \partial_{R_{ij}}\Phi(R)
-  =\frac{\Pr(Y_k,Y_l\ge0\mid Y_i=Y_j=0)}
-         {2\pi\sqrt{1-R_{ij}^2}},
-\end{equation}
-where $k,l$ are the other two indices.  The reciprocal of the
-denominator is the bivariate density at zero.
-
-\paragraph{The value.}
-For the value we integrate along $R(t)=I+t(R-I)$, which is positive
-definite for $0\le t\le1$.  For each pair write $x_{ij}=tR_{ij}$ off the
-diagonal and set
+whose Jacobian is $\rho^3z^2u$. Then
+$|\Gamma y|^2=\rho^2(x_1+kz^2)$, where $k=k(u,v)$ is as in
+\eqref{signs:phi}. Integrating $\rho^3$ over
+$0<\rho<(x_1+kz^2)^{-1/2}$ gives
 \begin{align*}
- m&=1-x_{ij}^2,\qquad E=m\det R(t),\\
- c&=m x_{kl}-x_{ik}x_{il}-x_{jk}x_{jl}
-                 +x_{ij}(x_{ik}x_{jl}+x_{jk}x_{il}).
+ |D(P,p)\cap B_1(0)|&=\sqrt{g_1g_2g_3g_4}\int_0^1\!\!\int_0^1\!\!\int_0^1
+   \frac{uz^2\,dz\,du\,dv}{4(x_1+kz^2)^2}\\
+ &=3|P|\int_0^1\!\!\int_0^1\!\!\int_0^1\frac{uz^2\,dz\,du\,dv}{(x_1+kz^2)^2}.
 \end{align*}
-By the Schur complement, the conditional covariance multiplied by $m$
-has off-diagonal entry $c$ and determinant $E$.  For two Gaussian linear
-forms with correlation $\rho$, the positive wedge has angle
-$\pi/2+\arcsin\rho$, because the defining normals make angle
-$\arccos\rho$.  Here $\rho/\sqrt{1-\rho^2}=c/\sqrt E$.  Since
-$\Phi(I)=1/16$, integrating \eqref{cells:orthant} gives
-\begin{equation}\label{cells:integral}
- \omega_z=\frac1{16}+\frac1{2\pi}\int_0^1
- \sum_{i<j}\frac{R_{ij}}{\sqrt m}
- \left(\frac14+\frac1{2\pi}\arctan\frac{c}{\sqrt E}\right)\,dt .
-\end{equation}
-The sum has six terms, one for each pair of base indices.
+Dividing by $\pi^2/2$ gives $A(P,p)$. The reflection that changes the
+sign of the $e_1$-component about $c_L$ exchanges $p$ and $p'$ and fixes
+$c_F$, $c_T$ and $Z$. Thus it maps $P$ to itself, and
+$A(P,p')=A(P,p)$.
 
-\paragraph{The differential.}
-At the actual pyramid, conditioning two coordinates to vanish restricts
-$X$ to the plane of the remaining rays, and its conditional law there is
-isotropic, by orthogonal decomposition.  The positive wedge is the cone
-on those rays, of opening
+\paragraph{The edge fraction.}
+At the midpoint $c_L$, an entering direction is the sum of a vector in
+$\R e_1$ and a strictly positive combination of $c_F-c_L$, $c_T-c_L$
+and $Z-c_L$. Indeed, the coefficients at $p,p'$ start at $1/2$ and
+remain positive for a sufficiently short step, while those at the
+other vertices must increase from zero. The last three vectors
+are the images under $\Gamma$ of
+$(0,1,0,0)$, $(0,1,1,0)$ and $(0,1,1,1)$. Hence $D(P,c_L)$ is the sum
+of the line $\R e_1$ and the cone $C$ of the vectors
+$-(\sqrt{g_2}\,y_2e_2+\sqrt{g_3}\,y_3e_3+\sqrt{g_4}\,y_4e_4)$ with
+$y_2>y_3>y_4>0$. In the three-space orthogonal to $e_1$ the
+substitution $(y_2,y_3,y_4)=\rho\,(1,u,uv)$ has Jacobian $\rho^2u$ and
+gives squared length $\rho^2k$. Therefore
 \[
- \psi_{kl}=\arccos(1-D_{kl}/4)
-          =2\arctan\sqrt{D_{kl}/(8-D_{kl})}.
+ |C\cap B_1(0)|=\sqrt{g_2g_3g_4}\int_0^1\!\!\int_0^1\frac{u\,du\,dv}{3k^{3/2}}
+ =\frac{4|P|}{\sqrt{x_1}}\int_0^1\!\!\int_0^1\frac{u\,du\,dv}{k^{3/2}} .
 \]
-Thus the numerator in \eqref{cells:orthant} is $\psi_{kl}/(2\pi)$.
-Since $dR_{ij}=\sin\theta_{ij}\,d\theta_{ij}$, we obtain
+The section of the unit four-ball orthogonal to $e_1$ at height
+$\varsigma$ is a three-ball of radius $\sqrt{1-\varsigma^2}$. Since
+$\int_{-1}^1(1-\varsigma^2)^{3/2}d\varsigma=3\pi/8$, the volume of
+$D(P,c_L)\cap B_1(0)$ is $3\pi/8$ times the volume above, and
 \[
- d\omega_z=\frac{1}{4\pi^2}\sum_{i<j}\psi_{kl}\,d\theta_{ij}
-\]
-with the same complementary indexing.
-
-\subsection{Derivative tests and contact}\label{cells:derivative}
-
-We now compute the partial derivatives in the squared edge lengths,
-whose signs are used in the minimum test of Section~\ref{signs:minimum}.
-Take $u=D_{e_0}$ for a charged edge and set $k=(1+\sqrt2)/2$,
-$h(u)=2+\sqrt2-k\sqrt u$.  Then $\lambda_{e_0}=h(u)^3$ and
-$\lambda'_{e_0}=-3kh(u)^2/(2\sqrt u)$.  By \eqref{cells:value} and
-\eqref{cells:scaled},
-\begin{align}
- \sqrt P\, f'&=H+\sqrt P\,\lambda'_{e_0}
-                              \frac{S_{e_0}-\pi}{12\pi},
-     \label{cells:partial}\\
- H&=\frac{P'}{48}+\sum_{i<j}
-       \frac{T_{ij}}{12\pi}
-       \left(\sum_{\substack{e\in\mathcal E\\e\cap\{i,j\}=\varnothing}}
-                      \lambda_e-36\right)+H_z .\notag
-\end{align}
-Here $H_z=3\sum\psi_{kl}T_{ij}/\pi^2$ over base pairs for the pyramid,
-and $H_z=0$ for five sites.  The midpoint fraction is positive, and its
-three dihedrals are each less than $\pi$.  Thus $0<S_{e_0}-\pi<2\pi$,
-which gives
-\[
- -\sqrt P\,|\lambda'_{e_0}|/6\ \le\ \sqrt P\,f'-H\ \le\ 0 .
-\]
-Consequently a negative upper bound on $H$ excludes a minimum at any
-legal point, even in a box reaching $P=0$.  For a positive derivative
-test one must allow for the cost in the lower bound.  A mean value
-estimate for the score itself uses the ordinary partials including the
-weight derivative, with $\sqrt P$ bounded away from zero along the
-entire comparison path.
-
-\paragraph{Contact.}
-At the four-site contact point, the last case in
-Section~\ref{signs:interface}, all six squared lengths equal four.  One
-pyramid is $\operatorname{conv}(0,a e_1,\ldots,a e_4)$, whose volume is
-$1/6$ and whose apex fraction is $1/16$.  The coordinate facets give six
-angles $\pi/2$, and the remaining four angles are $\pi/3$.  Thus
-$\Theta=13\pi/3$, the base vertex fractions sum to $1/48$ and each base
-edge fraction is $1/24$.  The score is therefore exactly
-\[
- f=\frac16-\frac{12}{48}+\frac6{72}=0 .
+ A(P,c_L)=\frac{3}{4\pi}|C\cap B_1(0)|
+ =\frac{3|P|}{\pi\sqrt{x_1}}\int_0^1\!\!\int_0^1\frac{u\,du\,dv}{k^{3/2}} .
 \]
 
-The first variation also illustrates why the apex correction matters.
-Label the base $0,1,2,3$ and change $D_{01}$ to $4(1+x)$ with the other
-lengths fixed.  Then $P=16(1-x^2)$.  The only nonzero off-diagonal
-correlation is $R_{01}=x$ up to symmetry, so
-$\omega_z=1/16+\arcsin(x)/(8\pi)$.  Among the six base-index dihedrals
-only $\theta_{01}$ varies, with derivative one at zero.  The cosines for
-the pairs of the apex index with $0,1$ and with $2,3$ are respectively
+\paragraph{The score.}
+The edge $pp'$ has length $2\sqrt{x_1}$, and $x_1<x_3<2$, so its
+weight is $w(2\sqrt{x_1})=\omega(x_1)$. Adding the three terms,
 \[
- \sqrt{\frac{1+x}{2(2-x)}}\quad\hbox{and}\quad
- \sqrt{\frac{1-x}{2(2-x)}} .
+ \gamma_L(P)=|P|-24A(P,p)+\tfrac13\,\omega(x_1)A(P,c_L)
+ =|P|\,\varphi(x_1,x_2,x_3,x_4)
 \]
-These follow by normalizing the row sums of $C^{-1}$ against the
-corresponding diagonal and the sum of all entries.  The angle
-derivatives at zero are $-\sqrt3/4$ and $1/(4\sqrt3)$, and hence
-$\Theta$ has derivative $1-1/\sqrt3$.  Each base-index pair contributes
-once to $\sum_{e\in\mathcal E}S_e$ and each pair with the apex index
-contributes three times, giving derivative $1-\sqrt3$.  Since
-$S_{01}-\pi=\pi/6$ at contact, we get
+by \eqref{signs:phi}. This proves Lemma~\ref{signs:flag}(b).
+
+\subsection{The regular contact case}\label{cells:contact}
+
+We show that $\varphi(1,\frac43,\frac32,2)=0$ by computing the
+dihedral angles of one pyramid. Take $T=\{\sqrt2e_i:1\le i\le4\}$ in
+an orthonormal basis and take $Z=0$. The sites are at pairwise distance
+two and at distance $\sqrt2$ from $Z$. The pyramid is
 \[
- \left.\frac{df}{dx}\right|_{0}
-     =\frac{11\sqrt3-17}{12\pi}-\frac{1+\sqrt2}{48}>0
+ \Delta=\{y\in\R^4:\ y_i>0\ \text{for all } i,\ y_1+y_2+y_3+y_4<\sqrt2\},
+ \qquad |\Delta|=\frac{(\sqrt2)^4}{4!}=\frac16 .
 \]
-by $\sqrt3>1.732$, $\sqrt2<1.415$ and $\pi<22/7$.  The zero value at
-contact explains why an increasing partial at the lower endpoint must
-retain the corresponding face.
+Every flag of $T$ has squared radii $1,\frac43,\frac32$, and $x_4=2$.
+Since the barycentric weights sum to one at each step,
+Proposition~\ref{signs:pyramid} gives
+$\gamma_T(\Delta)=\varphi(1,\frac43,\frac32,2)/6$.
 
-\subsection{A lower bound for thin pyramids}\label{cells:thin}
+\paragraph{From pairs of facets to the angle fractions.}
+A direction points into a facet's half-space if its scalar product with
+the inward normal is positive. For a set $J$ of facets, let $S_j(J)$
+be the sum over the $j$-element subsets of $J$ of the fractions of
+directions pointing inward for every facet of the subset. For a pair
+of facets the fraction is the interior dihedral angle divided by
+$2\pi$, by rotation invariance in the plane of their normals.
 
-Near a flat limit some terms of the direct score can be much larger than
-their sum.  We therefore bound the score after extracting a common
-factor proportional to height.  This gives the thin-pyramid bound
-\eqref{cells:bracket} used in Section~\ref{signs:interface}.
+To compute the higher fractions we pair each direction with its
+negative. We can ignore directions parallel to a facet, a null set.
+If a direction points inward for $n$ of the $N$ facets of $J$, the
+two directions together contribute
+\[
+ C_j(n,N)=\binom nj+\binom{N-n}j
+\]
+to the count of $j$-element subsets. For the set $J$ of all five
+facets we have $1\le n\le4$, because the differentials of the five
+barycentric coordinates sum to zero. For these four values of $n$,
+$C_2(n,5)=4+2C_4(n,5)$. Integrating over the unit ball and dividing by
+its volume gives $2S_2(J)=4+4S_4(J)$. Each choice of four facets gives
+the entering directions at their common vertex, so the sum of the five
+vertex fractions is $S_2(J)/2-1$.
 
-Let $T$ be a tetrahedron of sites with center $O$ and radius $r<a$.  Let
-$Z$ be equidistant from the sites at distance $R>r$, and $H=|Z-O|$.  We
-charge only the base vertices and base edges.  If $G_T$ is the three-ray
-difference Gram of $T$ and $d=\operatorname{diag}G_T$, put
+For the three facets $J_e$ containing an edge $e$ we have
+$C_2(n,3)=1+2C_3(n,3)$ for $0\le n\le3$. The directions pointing inward
+for all three facets are precisely those entering at the midpoint.
+Consequently $A(\Delta,m_e)=S_2(J_e)/2-1/4$.
+
+\paragraph{The contact angles.}
+The inward unit normals are the four coordinate vectors and
+$-\tfrac12(1,1,1,1)$. Since the interior dihedral angle is
+the supplement of the angle between inward normals, the six pairs of
+coordinate facets have angle $\pi/2$ and the other four pairs have
+angle $\pi/3$. The sum of the ten angles is $13\pi/3$. Thus the sum
+of the vertex fractions is $(13\pi/3)/(4\pi)-1=1/12$. The apex has
+fraction $1/16$ by the orthant symmetry and carries no charge, leaving
+$1/12-1/16=1/48$ at the four sites together. Each site edge lies in two
+coordinate facets and the remaining, noncoordinate facet. The three
+angles sum to $\pi/2+2\pi/3=7\pi/6$, so its midpoint fraction is
+$(7\pi/6)/(4\pi)-1/4=1/24$. Since $w(2)=1$, we obtain
+\[
+ \gamma_T(\Delta)=\frac16-12\cdot\frac1{48}+\frac13\cdot\frac6{24}=0 .
+\]
+
+\subsection{The comparison inequality}\label{cells:comparison}
+
+In this subsection we prove the inequality of
+Theorem~\ref{signs:comparison}. We first write $\varphi$ as an average
+over two angular parameters. Then we compare the integrand with the
+regular contact case in two steps, first in the variable $x_1$ and then
+in the remaining variables, and finally we average the resulting
+polynomial bounds. The polynomials $B_5$, $B_8$, $W_5$, $P_9$, $G$,
+$\Lambda$, $\Upsilon$, $\pi_A$, $\pi_B$ and $\pi_C$ are listed in
+Section~\ref{cells:data}, which also verifies the signs used below.
+We use the bounds and error tolerance
+\[
+ p_-=3.1415926\le\pi\le p_+=3.1415927,\qquad \varepsilon=1/1250.
+\]
+For $\pi$ the formal proof uses Mathlib's bounds to twenty decimal places.
+
+\paragraph{An angular average.}
+For a function $f$ on $[0,1]^2$ let
+$\mathbb E f=\int_0^1\!\int_0^1 f(u,v)\,2u\,du\,dv$, which is a
+probability average. Put $s=x_1-1$ and
+\[
+ q=q(u,v)=x_2-1+(x_3-x_2)u^2+(x_4-x_3)u^2v^2 ,
+\]
+so that $k=q-s$ and $x_1+kz^2=1+qz^2+s(1-z^2)$. With
+\begin{gather*}
+ J(s,q)=\int_0^1\frac{z^2\,dz}{(1+qz^2+s(1-z^2))^2},\qquad
+ W(s)=\frac{\omega(1+s)}{\sqrt{1+s}},\\
+ K(s,q)=1-\frac{72}{\pi^2}J(s,q)+\frac{W(s)}{2\pi(q-s)^{3/2}},
+\end{gather*}
+the definition \eqref{signs:phi} becomes $\varphi(x)=\mathbb E[K(s,q)]$.
+At the regular contact case $s=0$, and $q$ equals
+$q_0=\frac13+\frac16u^2+\frac12u^2v^2$. For $x\in\mathcal D$ we also
+put
+\[
+ m=\kappa_3(x_2)=\tfrac32x_2-2,\qquad t=\kappa_4(x_3)=2x_3-3,\qquad
+ r=\tfrac52(2-x_4).
+\]
+
+\begin{lemma}[Ranges]\label{cells:ranges}
+Let $x\in\mathcal D$. Then $s,m,t,r\in[0,1]$, and
+$0\le s<q$ and $\frac13\le q\le1$ for all $u,v\in[0,1]$. The last three
+conditions defining $\mathcal D$ are equivalent to
+\[
+ 3m-(2+m)s\ge0,\qquad 4t-(3+t)m\ge0,\qquad 5(1-r)-(5-r)t\ge0 .
+\]
+\end{lemma}
+
+\begin{proof}
+The bounds for $s,m,t,r$ follow from $1\le x_1<2$,
+$\frac43\le x_2\le2$, $\frac32\le x_3\le2$ and $\frac85\le x_4\le2$. The
+function $q$ is a convex combination of $x_2-1$, $x_3-1$ and $x_4-1$,
+so $\frac13\le x_2-1\le q\le x_4-1\le1$, and $q\ge x_2-1>s$. Finally,
 \begin{align*}
- P_T&=\det G_T,\qquad
- Y=\tfrac14d^\top\operatorname{adj}(G_T)d=P_T r^2,\\
- p&=P_T R^2-Y=P_T H^2 .
+ 3m-(2+m)s&=\tfrac32(4x_2-4-x_1x_2),\\
+ 4t-(3+t)m&=3(4x_3-4-x_2x_3),\\
+ 5(1-r)-(5-r)t&=5(4x_4-4-x_3x_4).
 \end{align*}
-The identity for $Y$ follows by solving $G_T v=d/2$ for the center
-coordinates.  Orthogonal projection of $Z$ onto the base gives $O$.
-Thus the pyramid volume is $\sqrt p/24$ and $H/r=\sqrt p/\sqrt Y$.  In a
-subdivision of a five-site simplex this $p$ is the determinant of a
-single pyramid.
+\end{proof}
 
-\subsubsection{Bounding the vertex fractions}
-
-We bound the vertex fractions from above by covering the entering
-directions with cones.  At each base vertex $A$ take the six flags $A\in
-E\subset F\subset T$ of an edge and a triangle.  The successive points
-are $A$, the midpoint of $E$, the center of $F$, $O$, and $Z$.  Their
-four increments have positive lengths $h,q,\ell,H$ and are mutually
-orthogonal.  Indeed, each center projects onto the center of the
-preceding face, and strict centering separates consecutive centers.
-
-The cones on these flags cover every entering direction at $A$.  To see
-this, keep the coefficient of $Z-A$ and express the rest in the rays
-from $A$ to the other sites.  With coefficients $u_j\ge0$ and positive
-barycentric coordinates $d_j$ of the current face center, subtract
-$\min_{j\ne A}u_j/d_j$ times its center ray.  This leaves nonnegative
-coefficients and removes at least one site.  We delete one attaining the
-minimum and repeat down to the edge.  Ties may be included more than
-once.
-
-In orthonormal coordinates along its increments, a flag cone satisfies
+For nonnegative integers $n,j$ we use the moments
 \[
- x/h\ge y/q\ge z/\ell\ge w/H\ge0 .
+ \nu(n,j)=\int_0^1z^n(1-z^2)^j\,dz=\frac{2^jj!}{(n+1)(n+3)\cdots(n+2j+1)},
 \]
-We enlarge the unit ball to $x^2+y^2+z^2\le1$.  Integration in $w$ and
-$z$ then leaves $H/(2\ell)$ times the minimum of $(\ell y/q)^2$ and
-$1-x^2-y^2$.  Set $(x,y)=\rho(\cos\phi,\sin\phi)$ with $0\le\phi\le
-s=\arctan(q/h)$.  For $C=(\ell/q)^2\sin^2\phi$, splitting at
-$\rho^2=1/(1+C)$ gives
+which follow by induction on $j$ from
+$\nu(n,j+1)=\nu(n,j)-\nu(n+2,j)$.
+
+\begin{lemma}[Same angular parameters]\label{cells:stretch}
+If $0\le s<q$ and $\frac13\le q\le1$, then
+$K(s,q)\ge K(0,q)+s\,G(s,q)$.
+\end{lemma}
+
+\begin{proof}
+We first bound the change of the vertex term. On $[0,1]$ the polynomial
+$B_5$ satisfies $0\le B_5(\xi)\le2/(1+\xi)^3$. For $a',b'\ge0$ with
+$a'+b'\le1$ put $\varrho(a',b')=\int_0^1B_5(a'+b'\xi)\,d\xi\ge0$. Then
 \[
- \int_0^1 \rho\min(C\rho^2,1-\rho^2)\,d\rho
-       =\frac{C}{4(1+C)} .
+ \frac1{(1+a')^2}-\frac1{(1+a'+b')^2}
+ =\int_0^1\frac{2b'\,d\xi}{(1+a'+b'\xi)^3}\ge b'\varrho(a',b') .
 \]
-Let $f_F$ be the triangle radius, so $f_F^2=h^2+q^2$ and
-$r^2=f_F^2+\ell^2$.  The tangent volume per flag is bounded by
-$HI/(8\ell)$, where
-\begin{equation}\label{cells:flag}
+We take $a'=qz^2$ and $b'=s(1-z^2)$, whose sum is at most $q\le1$,
+multiply by $z^2$ and integrate over $z$. This gives
+$J(0,q)-J(s,q)\ge s\,V(s,q)$, where
+\begin{align*}
+ V(s,q)&=\int_0^1z^2(1-z^2)\varrho\big(qz^2,s(1-z^2)\big)\,dz\\
+ &=\sum_{n=0}^5 b_n\sum_{i=0}^n\binom ni\frac{s^iq^{n-i}}{i+1}\,
+   \nu(2n-2i+2,i+1)\ \ge0
+\end{align*}
+and $B_5(\xi)=\sum_nb_n\xi^n$.
+
+Next we bound the weight. Put $\xi=\sqrt{1+s}-1$, so that
+$0\le\xi\le\sqrt2-1$ and $s=\xi(2+\xi)$. Multiplying out gives
+$\big(2+\sqrt2-(1+\sqrt2)(1+\xi)\big)\big(1+(\sqrt2-1)\xi\big)=1-s$, and
+therefore
+\[
+ W(s)=\frac{(1-s)^3}{(1+\xi)\big(1+(\sqrt2-1)\xi\big)^3} .
+\]
+The polynomial $W_5$ is nonnegative on $[0,1]$, and
+$(1+\xi)(1+h\xi)^3W_5(\xi(2+\xi))\le1$ for $0\le\xi\le h=0.414214$.
+Since $\sqrt2-1<h$, we obtain $W(s)\ge(1-s)^3W_5(s)$.
+
+Finally, put $y=\sqrt q$ and $\zeta=\sqrt{1-s/q}$, so that
+$0.577\le y\le1$, $0<\zeta\le1$, $s=y^2(1-\zeta^2)$ and
+$q-s=y^2\zeta^2$. The polynomial $G$ is nonnegative on
+$[0,1]\times[\frac13,1]$, and the polynomial
+\[
+ Q_{\mathrm e}(y,\zeta)=p_+(1-s)^3W_5(s)
+   -\zeta^3\Big(p_++sy^3\big(2p_+^2G(s,q)-144V(s,q)\big)\Big)
+\]
+in $y,\zeta$, where $s=y^2(1-\zeta^2)$ and $q=y^2$, is nonnegative on
+$[0.577,1]\times[0,1]$. Since $G,V\ge0$ and $\pi\le p_+$,
+\[
+ \zeta^3\Big(1+sy^3\big(2\pi G-\tfrac{144}{\pi}V\big)\Big)
+ \le\zeta^3\Big(1+sy^3\big(2p_+G-\tfrac{144}{p_+}V\big)\Big)
+ \le(1-s)^3W_5(s)\le W(s).
+\]
+We divide by $2\pi y^3\zeta^3=2\pi(q-s)^{3/2}$. The left side becomes
+$1/(2\pi q^{3/2})+sG-72sV/\pi^2$, and hence
+\[
+ \frac1{2\pi q^{3/2}}+s\,G(s,q)\le\frac{72}{\pi^2}\,s\,V(s,q)
+   +\frac{W(s)}{2\pi(q-s)^{3/2}} .
+\]
+Since $W(0)=1$, adding $1-\frac{72}{\pi^2}J(0,q)$ to both sides and using
+$J(0,q)-sV(s,q)\ge J(s,q)$ proves the lemma.
+\end{proof}
+
+\begin{lemma}[Change of angular parameters]\label{cells:lipschitz}
+For $q,q'\in[\frac13,1]$,
+\[
+ K(0,q)-P_9(q)\ge K(0,q')-P_9(q')-\varepsilon|q-q'| .
+\]
+\end{lemma}
+
+\begin{proof}
+Put $f(q)=K(0,q)-P_9(q)$. For $q>0$ the derivative with respect to $q$
+of the integrand of $J(0,q)$ has absolute value at most $2z^4$.
+Differentiation under the integral sign gives
+\[
+ f'(q)=\frac{72}{\pi^2}\Theta(q)-\frac{3}{4\pi q^{5/2}}-P_9'(q),
+ \qquad \Theta(q)=\int_0^1\frac{2z^4\,dz}{(1+qz^2)^3}
+\]
+for $q>0$. On $[0,1]$ the polynomial $B_8$ satisfies
+$0\le B_8(\xi)\le2/(1+\xi)^3\le B_8(\xi)+1/25000$. We substitute
+$\xi=qz^2$, multiply by $z^4$ and integrate. This gives
+$A_8(q)\le\Theta(q)\le A_8(q)+1/125000$, where
+\[
+ A_8(q)=\int_0^1z^4B_8(qz^2)\,dz=\sum_{i=0}^8\frac{b'_iq^i}{2i+5}\ge0
+\]
+and $B_8(\xi)=\sum_ib'_i\xi^i$. With $y=\sqrt q\in[0.577,1]$, the
+polynomials
+\begin{align*}
+ Q_0(y)&=\big(72A_8(q)-p_+^2(P_9'(q)-\varepsilon)\big)\,4p_-y^5-3p_+^2,\\
+ Q_1(y)&=\big(p_-^2(P_9'(q)+\varepsilon)-72(A_8(q)+\tfrac1{125000})\big)\,
+   4p_+y^5+3p_-^2
+\end{align*}
+are nonnegative on $[0.577,1]$. Dividing them by $4p_-p_+^2y^5$ and
+$4p_+p_-^2y^5$, respectively, and using $p_-\le\pi\le p_+$, we obtain
+\[
+ P_9'-\varepsilon\le\frac{72A_8}{p_+^2}-\frac3{4p_-y^5}
+ \le\frac{72\Theta}{\pi^2}-\frac3{4\pi y^5}
+ \le\frac{72(A_8+\frac1{125000})}{p_-^2}-\frac3{4p_+y^5}
+ \le P_9'+\varepsilon .
+\]
+Thus $|f'|\le\varepsilon$ on $[\frac13,1]$, and the mean value theorem
+proves the lemma.
+\end{proof}
+
+\paragraph{Averages of polynomials.}
+Write $q=B(1-u^2)+u^2\big(C(1-v^2)+Dv^2\big)$ with $B=x_2-1$,
+$C=x_3-1$ and $D=x_4-1$. Expanding $q^n$ binomially, first in $u$ and
+then in $v$, and integrating term by term gives
+\begin{equation}\label{cells:moments}
+ \mathbb E[q^n]=\sum_{i=0}^n\binom niB^i\,2\nu(2n-2i+1,i)
+   \sum_{j=0}^{n-i}\binom{n-i}jC^jD^{n-i-j}\,\nu(2n-2i-2j,j).
+\end{equation}
+Since $B=(1+2m)/3$, $C=(1+t)/2$ and $D=1-2r/5$, averaging sends
+$\mathbb Q[q]$ into $\mathbb Q[m,t,r]$. Moreover,
+\[
+ q-q_0=\tfrac23m(1-u^2)+\tfrac12tu^2(1-v^2)-\tfrac25ru^2v^2 .
+\]
+The three terms have fixed signs on $[0,1]^2$, so $|q-q_0|$ is at most
+the sum $e(u,v)$ of their absolute values, and
+$\mathbb E[e]=m/3+t/6+r/15$.
+
+\begin{proof}[Proof of the inequality in Theorem~\ref{signs:comparison}]
+Let $x\in\mathcal D$. For $u,v\in[0,1]$, Lemmas~\ref{cells:ranges},
+\ref{cells:stretch} and~\ref{cells:lipschitz} give
+\[
+ K(s,q)-K(0,q_0)\ge s\,G(s,q)+P_9(q)-P_9(q_0)-\varepsilon\,e(u,v).
+\]
+Since $\varphi(1,\frac43,\frac32,2)=\mathbb E[K(0,q_0)]$, averaging gives
+$\varphi(x)-\varphi(1,\frac43,\frac32,2)\ge\Psi(s,m,t,r)$, where
+\[
+ \Psi=\mathbb E[P_9(q)]-\mathbb E[P_9(q_0)]+s\,\mathbb E[G(s,q)]
+   -\varepsilon\Big(\frac m3+\frac t6+\frac r{15}\Big).
+\]
+By \eqref{cells:moments}, $\Psi$ is a polynomial of degree five in $s$
+whose coefficients are polynomials in $(m,t,r)$. We express $\tau$,
+$\delta_1$ and $\delta_2$ through $s,m,t,r$ by
+$x_1=1+s$, $x_2=(4+2m)/3$, $x_3=(3+t)/2$ and $x_4=2-2r/5$. Then the
+identity
+\begin{equation}\label{cells:main}
  \begin{aligned}
- \tau&=\ell^2/f_F^2,\qquad u=\sqrt{\sin^2s+\tau},\\
- I&=\int_0^s\frac{C}{1+C}\,d\phi
-       =s-\frac{\sin s}{u}\arctan\frac{u}{\cos s}.
+ \Psi-\tau-\Lambda\,\delta_1-\Upsilon\,\delta_2
+ ={}&\sum_{k=0}^5c_ks^k+s(1-s)\,\pi_A\,\big(3m-(2+m)s\big)\\
+ &+\pi_B\,\big(4t-(3+t)m\big)+\pi_C\,\big(5(1-r)-(5-r)t\big)
  \end{aligned}
 \end{equation}
-The last equality follows by integrating $1/(1+C)$ with $\tan\phi$ as
-variable.
+defines polynomials $c_0,\ldots,c_5$ in $(m,t,r)$. Here
+$\Lambda=\Lambda(m,t,r)$, $\Upsilon=\Upsilon(t,r)$, $\pi_A=\pi_A(m)$,
+$\pi_B=\pi_B(m,t)$ and $\pi_C=\pi_C(t,r)$. We write
+\[
+ \sum_{k=0}^5c_ks^k=\sum_{j=0}^5d_j\binom5js^j(1-s)^{5-j},\qquad
+ d_j=\sum_{k=0}^j\frac{\binom jk}{\binom5k}\,c_k .
+\]
+Section~\ref{cells:data} verifies that $d_0,\ldots,d_5$, $\Lambda$ and
+$\Upsilon$ are nonnegative on $[0,1]^3$. The prices $\pi_A,\pi_B,\pi_C$ are
+nonnegative there by their printed form, and the three slack factors in
+\eqref{cells:main} are nonnegative by Lemma~\ref{cells:ranges}. Hence the
+right side of \eqref{cells:main} is nonnegative. We define
+\[
+ \lambda(x_2,x_3,x_4)=\max\big(0,\Lambda(m,t,r)\big),\qquad
+ \mu(x_3,x_4)=\max\big(0,\Upsilon(t,r)\big)
+\]
+for all real arguments, which agree with $\Lambda$ and $\Upsilon$ on
+$\mathcal D$. Thus
+$\varphi(x)-\varphi(1,\frac43,\frac32,2)\ge\Psi\ge\tau+\lambda\delta_1+\mu\delta_2$.
+\end{proof}
 
-To express this bound in squared lengths, write $a_1,a_2,a_3$ for the
-squared sides of $F$ with $a_3$ on edge $E$, and denote by $F_0$ sixteen
-times the squared area.  The cosine rule and the circumradius formula
-give
+\subsection{The polynomials and their checks}\label{cells:data}
+
+The following tables give the polynomials of
+Section~\ref{cells:comparison}. The coefficients in the tables are the
+integers in the formalization divided by $10^9$. We give the other
+rational coefficients as exact terminating decimals as well. Table~\ref{cells:table1} lists the
+coefficients of
+$B_5(\xi)$, $B_8(\xi)$, $W_5(\xi)$ and $P_9(q)$ in ascending powers.
+
+\begin{table}[ht]
+\caption{Coefficients of $\xi^i$ in $B_5,B_8,W_5$ and of $q^i$ in $P_9$.}
+\label{cells:table1}
+\small
+\begin{tabular}{@{}rllll@{}}
+\toprule
+$i$ & $B_5$ & $B_8$ & $W_5$ & $P_9$\\
+\midrule
+ 0 & 1.996757371 & 1.999968163 & 1 & 0\\
+ 1 & $-5.881424652$ & $-5.997475618$ & $-1.121348973$ & $-83.231381222$\\
+ 2 & 10.477724564 & 11.929982877 & 1.083754507 & 413.660271675\\
+ 3 & $-12.098329221$ & $-19.224868193$ & $-0.918558174$ & $-1253.059216529$\\
+ 4 & 7.966171489 & 25.485485713 & 0.5501063 & 2509.538629517\\
+ 5 & $-2.213187893$ & $-26.076615626$ & $-0.15469482$ & $-3398.908817293$\\
+ 6 &  & 18.584289123 &  & 3087.013294024\\
+ 7 &  & $-7.979808116$ &  & $-1803.668801803$\\
+ 8 &  & 1.529032017 &  & 613.205676731\\
+ 9 &  &  &  & $-92.23942236$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The polynomial $G$ is $G(s,q)=\sum_{k=0}^4s^kG_k(q)$, with the
+coefficients of $G_k$ in Table~\ref{cells:table2}.
+
+\begin{table}[ht]
+\caption{Coefficients of $q^i$ in $G_0,\ldots,G_4$.}
+\label{cells:table2}
+\small
+\begin{tabular}{@{}rlllll@{}}
+\toprule
+$i$ & $G_0$ & $G_1$ & $G_2$ & $G_3$ & $G_4$\\
+\midrule
+ 0 & 9.144211277 & 4.041351202 & $-1.068930984$ & 0.011567744 & 0.007827712\\
+ 1 & $-43.092902952$ & $-10.305256698$ & 3.29197392 & $-0.056308896$ & \\
+ 2 & 80.921050002 & 7.692092712 & $-2.002722048$ &  & \\
+ 3 & $-68.930578584$ & $-1.703249424$ &  &  & \\
+ 4 & 22.319297928 &  &  &  & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The multipliers are
 \begin{align*}
- F_0&=4a_1a_2-(a_1+a_2-a_3)^2,\qquad
- f_F^2=\frac{a_1a_2a_3}{F_0},\qquad
- \tau=\frac{YF_0}{P_T a_1a_2a_3}-1,\\
- \sin s&=\frac{q}{f_F}=\frac{a_1+a_2-a_3}{2\sqrt{a_1a_2}},\qquad
- \cos s=\frac{h}{f_F}=\frac{\sqrt{F_0}}{2\sqrt{a_1a_2}} .
+ \Lambda(m,t,r)={}&0.510303599-0.842310262m-0.368444373t\\
+ &+0.082319496r+0.857696233m^2+0.292616511mt\\
+ &-0.036968003mr+0.331537494t^2-0.004323643tr\\
+ &+0.013910919r^2-0.52558957m^3+0.075827863m^2t\\
+ &-0.036651779m^2r-0.122836245mt^2-0.002885011mtr\\
+ &-0.017708715mr^2-0.196335615t^3+0.002506884t^2r\\
+ &-0.026387592tr^2+0.013821809r^3,\\
+ \Upsilon(t,r)={}&0.058864982-0.040953839t+0.002319271r\\
+ &-0.014717534t^2+0.045547455tr+0.012578347r^2\\
+ &+0.026847853t^3-0.058160711t^2r-0.011085269tr^2\\
+ &-0.013647579r^3,
 \end{align*}
-In fact $s$ is the complement of the angle opposite $E$, which is acute
-since $a_i\in[4,8)$.  Also $h\ge1$ and $f_F<\sqrt2$ give $s<\pi/4$.
-
-Each incidence $E\subset F$ occurs at two endpoints.  Summing the flag
-bounds and dividing by the unit ball volume gives
-\begin{equation}\label{cells:mass}
- \sum_{A\in T}\omega_A\le\frac{H}{2\pi^2 r}M,\qquad
- M=\sum_{F\subset T}\frac r\ell\sum_{E\subset F} I,\qquad
- \frac r\ell=\sqrt{\frac{1+\tau}{\tau}} .
-\end{equation}
-Here and below the face sums run over the four triangular faces and the
-inner sums over their three edges.
-
-For small $\ell$ one can avoid cancellation in \eqref{cells:flag}.  The
-inequalities $0\le C/(1+C)\le C$ imply
-\[
- 0\le I\le\tau\,g_0(s),\qquad
- g_0(s)=\int_0^s\frac{\sin^2\phi}{\sin^2s}\,d\phi
-       =\frac{s-\sin s\cos s}{2\sin^2s}
-       \le\frac{s}{3(1-s^2/6)^2}.
-\]
-The last bound follows from $\sin\phi\le\phi$ and $\sin s\ge s-s^3/6$,
-and it increases on $0<s<1$.  In \eqref{cells:mass} any face
-contribution can therefore be replaced by the upper bound
-$\sqrt{\tau(1+\tau)}\sum_{E\subset F}g_0(s)$.
-
-There is also a bound using only the maximum over faces.  Let $v_F$ be
-the barycentric coordinate of $O$ at the vertex opposite $F$.  The
-tetrahedral altitude there is $\ell/v_F$, so
-$\sqrt{P_T}=\sqrt{F_0}\,\ell/(2v_F)$.  It follows that
-\[
- \frac{r\tau}{\ell\sqrt Y}=\frac{\ell}{f_F^2\sqrt{P_T}}
-       =v_F\frac{2\sqrt{F_0}}{a_1a_2a_3} .
-\]
-Since the $v_F$ are positive and sum to one, this identity and the
-preceding bound for $I$ give
-\begin{equation}\label{cells:facemax}
- \frac{M}{\sqrt Y}\le
- \max_{F\subset T}\left(\frac{2\sqrt{F_0}}{a_1a_2a_3}
-                      \sum_{E\subset F}g_0(s)\right).
-\end{equation}
-
-\subsubsection{Retaining edge contributions}\label{cells:edges}
-
-Edge contributions are nonnegative, so a lower bound may omit any of
-them.  We now bound the retained ones from below.
-
-For a base edge $E$ let $b$ be the vector to its second endpoint from
-its first and write $e=|b|^2$.  Let $p_i$, $1\le i\le3$, be the three
-other rays from the same origin, including the apex ray.  Project these
-rays perpendicular to $b$ and scale by $\sqrt e$.  Their Gram matrix and
-determinant are
-\[
- J_{ij}=e(p_i\cdot p_j)-(p_i\cdot b)(p_j\cdot b),
- \qquad \det J=e^2p .
-\]
-Indeed, $J/e$ is the Schur complement of the edge entry, hence positive
-definite.  Denote the projected and scaled lengths by $A,B,C$ and put
+and the prices are
 \begin{align*}
- x&=J_{23}/(BC),\quad y=J_{31}/(CA),\quad z=J_{12}/(AB),\\
- d_0&=\frac{e\sqrt p}{ABC}>0,\qquad
- d_0^2=1-x^2-y^2-z^2+2xyz,\\
- N&=1+x+y+z,\qquad \Xi=ABC\,N .
+ \pi_A(m)&=2\big(0.054190335\cdot2m(1-m)+0.042653766\,m^2\big),\\
+ \pi_B(m,t)&=2m(1-m)\big(0.009819621(1-t)^2+0.029342476\cdot2t(1-t)\big)\\
+ &\quad+m^2\big(0.097097627(1-t)^2+0.039922328\cdot2t(1-t)
+   +0.046645173\,t^2\big),\\
+ \pi_C(t,r)&=t^2\big(0.003571487\cdot2r(1-r)+0.005994503\,r^2\big).
 \end{align*}
-The three dihedrals at the edge are the angles of the spherical triangle
-of the normalized rays.  We add them as arguments of complex numbers.
-At the first ray, project the other two to its tangent plane.  The
-cosine and positive sine of the angle give the complex number
-\[
- \frac{x-yz+\mathrm{i}d_0}{\sqrt{1-y^2}\sqrt{1-z^2}} .
-\]
-The other two factors follow by cyclic permutation.  Expanding the
-product of the three numerators and using the formula for $d_0^2$ gives
-\[
- -\tfrac12(1-x)(1-y)(1-z)(N+\mathrm{i}d_0)^2 .
-\]
-All denominators are positive, and subtracting $\pi$ from the angle sum
-removes the minus sign.  Since $0<S_E-\pi<2\pi$ and $d_0>0$, we have
-$(S_E-\pi)/2=\arg(N+\mathrm{i}d_0)$ in $(0,\pi)$.
 
-We retain an edge only when $\Xi>0$.  In that case
-$S_E-\pi=2\arctan(\sqrt p\,\kappa_E)$ with $\kappa_E=e/\Xi$.  The sign
-test is necessary for this choice of branch.  For example, a Gram of
-three unit vectors with pair products $-2/5$ is positive definite but
-has $N=-1/5$.  By $\arctan t\ge t-t^3/3$ for $t\ge0$ the retained credit
-is at least
-\[
- \frac{\sqrt p}{6\pi}\lambda_E\kappa_E(1-p\kappa_E^2/3).
-\]
-Every omitted edge contributes at least zero.
+\paragraph{The sign checks.}
+We apply the interval sign test of Section~\ref{stars:sites} in each
+variable. The power used to clear the denominator can be any integer
+at least as large as the degree in that variable. On each piece we use the
+Bernstein degrees in Table~\ref{cells:checks}.
 
-Combining volume, \eqref{cells:mass} with $H/r=\sqrt p/\sqrt Y$, and the
-retained credits gives
-\begin{equation}\label{cells:bracket}
- f\ \ge\ \sqrt p\left[\frac1{24}-\frac6{\pi^2}U+
-       \frac1{6\pi}\sum_{E\ {\rm retained}}\!
-       \lambda_E\kappa_E(1-p\kappa_E^2/3)\right].
-\end{equation}
-Here $U$ is any upper bound on $M/\sqrt Y$ from the face sum with the
-allowed replacements, or from \eqref{cells:facemax}.  One may take the
-better of two valid lower bounds.  The sum uses each retained unordered
-edge once.
+\begin{table}[ht]
+\caption{Polynomials checked for nonnegativity, with Bernstein degrees
+and interior subdivision points. Here $h=0.414214$.}
+\label{cells:checks}
+\small
+\renewcommand{\arraystretch}{1.34}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcl@{}}
+\toprule
+Polynomial & Degree & Subdivision points\\
+\midrule
+$B_5,\ B_8,\ W_5$ & $5,\ 8,\ 5$ & None\\
+$2-(1+\xi)^3B_5$ & $8$ & $\tfrac1{16},\tfrac18,\tfrac14,\tfrac12,\tfrac34$\\
+$2-(1+\xi)^3B_8$ & $11$ & $\tfrac1{32},\tfrac1{16},\tfrac18,\tfrac14,\tfrac12,\tfrac34$\\
+$(1+\xi)^3(B_8+\tfrac1{25000})-2$ & $11$ & $\tfrac18,\tfrac14,\tfrac12,\tfrac34$\\
+$1-(1+\xi)(1+h\xi)^3 W_5(\xi(2+\xi))$ & $14$ & $h/2$\\
+$Q_0(y)$ & $21$ & $Y=\tfrac14,\tfrac12$\\
+$Q_1(y)$ & $21$ & $Y=\tfrac18,\tfrac14,\tfrac12$\\
+$G(s,q)$ & $(4,4)$ & None\\
+$Q_{\mathrm e}(y,\zeta)$ & $(16,16)$ & See text\\
+$d_0,\ldots,d_5$ & $(16,16,16)$ & None\\
+$\Lambda$ & $(3,3,3)$ & None\\
+$\Upsilon$ & $(3,3)$ & None\\
+\bottomrule
+\end{tabular}
+\end{table}
 
-\subsubsection{Applying the bound to full cells}\label{cells:fan}
+The first four rows use $[0,1]$, and the fifth uses $[0,h]$.
+The interval for $y$ is $[0.577,1]$. We specify its cuts in the
+coordinate $Y=(y-0.577)/0.423$. The domain for $(s,q)$ is
+$[0,1]\times[\frac13,1]$. We expand $d_0,\ldots,d_5$ and $\Lambda$ on
+the cube $(m,t,r)\in[0,1]^3$. Since $\Upsilon$ is independent of $m$,
+we need only the square $(t,r)\in[0,1]^2$ for its expansion.
+For $Q_{\mathrm e}$ we divide the unit square in $(Y,\zeta)$ into ten
+rectangles. On $0\le\zeta\le1/2$ we cut at $Y=1/2$, and on
+$1/2\le\zeta\le1$ we cut at $Y=1/4,1/2,3/4$. We split each of the
+first three of these upper strips at $\zeta=3/4$ and finally split
+$[0,1/4]\times[3/4,1]$ at $Y=1/8$.
 
-With four sites we take $R^2=2$ and double the pyramid bound.  With five
-sites let $c$ be the common center and $R<a$ its radius, and cone each
-of the five facets to $c$.  Each resulting pyramid has positive height
-by strict centering.  If an interior point has coordinates $b_i$ and $c$
-has coordinates $v_i>0$, subtract $\min_i b_i/v_i$ times the coordinates
-of $c$.  A unique minimizing index places the point inside the pyramid
-on the opposite facet, while ties give lower dimensional pieces.  Thus
-these pyramids partition volume in every ball up to null sets.
-
-It remains to check that the angular fractions add as well.  The closure
-of a piece missing a site in its base misses that site and every open
-edge incident to it.  Indeed, a positive coefficient at $c$ gives
-positive coordinates at all sites, and a zero coefficient leaves the
-missing coordinate zero.  Compactness then excludes such a piece from
-sufficiently small test balls there.  Consequently the site and midpoint
-fractions add on incident pieces, and only base sites and base edges are
-counted.  It therefore suffices to certify \eqref{cells:bracket}
-separately on all five bases, using the same squared radius $R^2$ in
-every call.
-
-To enclose this radius, write $x_i$ for the five vertices.  Summing the
-centered products gives
-\[
- 0\le\left|\sum_i(x_i-c)\right|^2
-     =25R^2-\sum_{i<j} D_{ij}\le25R^2-40 ,
-\]
-so $R^2\ge8/5$.  Also $R^2\ge D_e/4$ for every edge and $R^2\ge f_F^2$
-for every triangle by projection.  The triangle bound is valid at the
-lower corner of the squared-length box.  Indeed, on $[4,8]^3$ the
-partials of $F_0$ are nonnegative, so $F_0\ge48$, and
-\[
- \partial_{a_1}\log f_F^2
-     =\frac{a_1^2-(a_2-a_3)^2}{a_1F_0}\ge0
-\]
-with the same property for the other two coordinates.
-
-The lower bound $8/5$ is exact.  Its nearest binary64 number is slightly
-larger, so we use the preceding binary64 number $8/5-3/(5\cdot2^{52})$
-as a lower bound.  In the five-site thin test the lower endpoint must
-exceed the stored value of $1.9$, so an edge or triangle bound supplies
-that endpoint.  The strict positivity of $p$ is needed only at the
-represented legal pyramid.  A box may reach zero height when testing the
-expression in brackets.
+All the Bernstein coefficients are nonnegative. For $G$, $\Lambda$
+and $\Upsilon$ the formal proof verifies the expansions directly as
+polynomial identities. For the other rows it checks the coefficient
+identities and signs by integer arithmetic after clearing positive
+denominators.

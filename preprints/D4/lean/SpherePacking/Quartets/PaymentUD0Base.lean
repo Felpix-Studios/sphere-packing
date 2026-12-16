@@ -1,0 +1,16 @@
+import PaymentPass
+
+namespace D4.Quartet.CertU
+open Seed Six Six.Frac
+set_option maxHeartbeats 180000000
+set_option maxRecDepth 65536
+set_option exponentiation.threshold 4096
+noncomputable section
+
+namespace D0Base
+def raw : ℤ := Int.ofNat 0
+theorem value (y : Point) : Rep 896 y.list 16 0 raw (((20337130291512201092501405926943301331664428436917318339600220123261167006760537445822762663636870013441000000000000000000:ℕ):ℝ)*0) :=
+  Rep.free 896 16 20337130291512201092501405926943301331664428436917318339600220123261167006760537445822762663636870013441000000000000000000 y
+end D0Base
+end
+end D4.Quartet.CertU
